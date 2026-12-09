@@ -697,7 +697,13 @@
             "With a clear method, about two weeks is enough for most agencies. Spend the first days defining your needs and cutting the list to three systems. Then run demos with the same scenario, score each system, call references and test the leading option with a sample of your own data. Leave the last days for prices, contract terms and e-invoicing dates. Implementation comes after the decision and needs its own plan."
           ]
         ]
-      }
+      },
+      "tags": [
+        "Travel Agency Software",
+        "Travel ERP",
+        "Software Comparison",
+        "Travel Technology"
+      ]
     },
     {
       "slug": "uae-e-invoicing-travel-agency",
@@ -1303,7 +1309,14 @@
             "TravelSuite ERP is adding UAE e-invoicing on the Business plan. It creates invoices and credit notes in PINT AE, sends them through the Accredited Service Provider you appoint, checks TRNs and shows delivery and reporting status on each invoice. The feature is not live yet, so ask our team for the go-live date and book a free demo to see how it fits your invoicing."
           ]
         ]
-      }
+      },
+      "tags": [
+        "E-invoicing",
+        "UAE",
+        "Peppol",
+        "VAT",
+        "Travel Agency Compliance"
+      ]
     },
     {
       "slug": "tour-management-software-travel-agency",
@@ -1887,7 +1900,14 @@
           ]
         ]
       },
-      "metaDescription": "Tour management software explained: features to look for, how to cost a tour package, fixed departures, pricing models and how to choose the right system."
+      "metaDescription": "Tour management software explained: features to look for, how to cost a tour package, fixed departures, pricing models and how to choose the right system.",
+      "tags": [
+        "Tour Management Software",
+        "Tour Packages",
+        "Fixed Departures",
+        "Tour Operators",
+        "Package Pricing"
+      ]
     },
     {
       "slug": "visa-processing-software-travel-agency",
@@ -2446,7 +2466,13 @@
           ]
         ]
       },
-      "metaDescription": "Visa processing software for travel agencies: the visa file lifecycle, must-have features, pricing and profit, data protection and a 30-day rollout plan."
+      "metaDescription": "Visa processing software for travel agencies: the visa file lifecycle, must-have features, pricing and profit, data protection and a 30-day rollout plan.",
+      "tags": [
+        "Visa Processing",
+        "Visa Software",
+        "Travel Agency Software",
+        "Document Management"
+      ]
     },
     {
       "slug": "myinvois-e-invoicing-travel-agency",
@@ -3062,7 +3088,14 @@
           ]
         ]
       },
-      "metaDescription": "MyInvois e-invoicing for travel agencies in 2027: LHDN timeline, RM3 million exemption, end of relaxation, consolidated e-invoices and a readiness plan."
+      "metaDescription": "MyInvois e-invoicing for travel agencies in 2027: LHDN timeline, RM3 million exemption, end of relaxation, consolidated e-invoices and a readiness plan.",
+      "tags": [
+        "E-invoicing",
+        "Malaysia",
+        "MyInvois",
+        "LHDN",
+        "Travel Agency Compliance"
+      ]
     },
     {
       "slug": "zatca-e-invoicing-travel-agency",
@@ -3673,7 +3706,14 @@
           ]
         ]
       },
-      "metaDescription": "ZATCA e-invoicing for travel agencies: the Wave 25 deadline of 1 February 2027, clearance vs reporting, credit notes, Umrah deposits and a FATOORA checklist."
+      "metaDescription": "ZATCA e-invoicing for travel agencies: the Wave 25 deadline of 1 February 2027, clearance vs reporting, credit notes, Umrah deposits and a FATOORA checklist.",
+      "tags": [
+        "E-invoicing",
+        "Saudi Arabia",
+        "ZATCA",
+        "FATOORA",
+        "Travel Agency Compliance"
+      ]
     },
     {
       "slug": "iata-accreditation-travel-agency",
@@ -4450,7 +4490,13 @@
           ]
         ]
       },
-      "metaDescription": "IATA accreditation for travel agencies explained: GoLite, GoStandard, GoGlobal and TIDS, eligibility, documents, the application steps and BSP basics."
+      "metaDescription": "IATA accreditation for travel agencies explained: GoLite, GoStandard, GoGlobal and TIDS, eligibility, documents, the application steps and BSP basics.",
+      "tags": [
+        "IATA Accreditation",
+        "Airline Ticketing",
+        "BSP",
+        "Travel Agency Licensing"
+      ]
     },
     {
       "slug": "gds-integration-travel-agency",
@@ -5016,7 +5062,14 @@
           ]
         ]
       },
-      "metaDescription": "GDS integration for travel agencies explained: Amadeus, Sabre and Travelport, direct vs consolidator vs NDC, what you need, Bangladesh steps, a checklist."
+      "metaDescription": "GDS integration for travel agencies explained: Amadeus, Sabre and Travelport, direct vs consolidator vs NDC, what you need, Bangladesh steps, a checklist.",
+      "tags": [
+        "GDS Integration",
+        "Amadeus",
+        "Sabre",
+        "Travelport",
+        "Flight Booking"
+      ]
     },
     {
       "slug": "travel-agency-software-buyers-guide",
@@ -5903,7 +5956,13 @@
             "Usually yes, with planning. Clean your data first, decide what to import and what to archive, test with a sample, and run both systems side by side for a short time. Ask any vendor exactly which data they import, in which format, and who does the work."
           ]
         ]
-      }
+      },
+      "tags": [
+        "Travel Agency Software",
+        "Travel ERP",
+        "Software Buying Guide",
+        "Travel CRM"
+      ]
     },
     {
       "slug": "digitize-hajj-umrah-agency",
@@ -6474,7 +6533,13 @@
           ]
         ]
       },
-      "metaDescription": "Move your agency to Hajj and Umrah management software: pilgrim files, packages, rooms, instalments and supplier bills, with a 6 to 8 week plan."
+      "metaDescription": "Move your agency to Hajj and Umrah management software: pilgrim files, packages, rooms, instalments and supplier bills, with a 6 to 8 week plan.",
+      "tags": [
+        "Hajj & Umrah",
+        "Hajj Software",
+        "Umrah Software",
+        "Pilgrim Management"
+      ]
     },
     {
       "slug": "b2b-agent-commission-payouts",
@@ -7092,7 +7157,13 @@
           ]
         ]
       },
-      "metaDescription": "A practical guide to B2B travel agent commission: set rules, record it per booking, handle cancellations, pay sub-agents on time and close the month."
+      "metaDescription": "A practical guide to B2B travel agent commission: set rules, record it per booking, handle cancellations, pay sub-agents on time and close the month.",
+      "tags": [
+        "B2B Travel",
+        "Agent Commission",
+        "Travel Consolidators",
+        "Agent Payouts"
+      ]
     },
     {
       "slug": "travel-agency-profit-and-loss",
@@ -7734,7 +7805,13 @@
           ]
         ]
       },
-      "metaDescription": "Travel agency profit and loss explained: gross vs net revenue, a worked P&L, margin by service, cash vs accrual and a monthly close checklist."
+      "metaDescription": "Travel agency profit and loss explained: gross vs net revenue, a worked P&L, margin by service, cash vs accrual and a monthly close checklist.",
+      "tags": [
+        "Travel Agency Accounting",
+        "Profit and Loss",
+        "Finance",
+        "Travel Agency Management"
+      ]
     },
     {
       "slug": "whatsapp-for-travel-agencies",
@@ -8353,7 +8430,13 @@
           ]
         ]
       },
-      "metaDescription": "WhatsApp for travel agencies: Business app vs API, a shared inbox, chat-to-booking workflow, reply templates, metrics and a 30-day setup plan."
+      "metaDescription": "WhatsApp for travel agencies: Business app vs API, a shared inbox, chat-to-booking workflow, reply templates, metrics and a 30-day setup plan.",
+      "tags": [
+        "WhatsApp Business",
+        "Travel Sales",
+        "Customer Messaging",
+        "Omnichannel"
+      ]
     },
     {
       "slug": "ai-trip-planners",
@@ -8993,7 +9076,13 @@
           ]
         ]
       },
-      "metaDescription": "An honest guide to the AI trip planner for travel agencies: what AI does well, its limits, a human-in-the-loop workflow, risks and a 30-day rollout plan."
+      "metaDescription": "An honest guide to the AI trip planner for travel agencies: what AI does well, its limits, a human-in-the-loop workflow, risks and a 30-day rollout plan.",
+      "tags": [
+        "AI in Travel",
+        "AI Trip Planner",
+        "Travel Technology",
+        "Itinerary Builder"
+      ]
     },
     {
       "slug": "choosing-a-travel-erp",
@@ -9689,7 +9778,13 @@
           ]
         ]
       },
-      "metaDescription": "What a travel ERP is, how it differs from booking engines and accounting software, a readiness checklist and 10 scored questions to ask vendors."
+      "metaDescription": "What a travel ERP is, how it differs from booking engines and accounting software, a readiness checklist and 10 scored questions to ask vendors.",
+      "tags": [
+        "Travel ERP",
+        "Travel Agency Software",
+        "Software Buying Guide",
+        "Checklist"
+      ]
     }
   ]
 }

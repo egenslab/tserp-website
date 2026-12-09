@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
 import { MAPS, SITE, SOCIAL, TRUSTPILOT, type Faq } from "./content";
 
-type PageMeta = { title: string; description: string; path: string; keywords?: string; image?: string; imageSize?: [number, number]; imageAlt?: string; article?: boolean };
+type PageMeta = { title: string; description: string; path: string; keywords?: string; image?: string; imageSize?: [number, number]; imageAlt?: string; article?: boolean; published?: string; tags?: string[] };
 
 /** Page metadata with canonical URL and Open Graph / Twitter cards. */
-export function pageMeta({ title, description, path, keywords, image = "/assets/img/og-image.png", imageSize = [1200, 630], imageAlt = "TravelSuite ERP", article }: PageMeta): Metadata {
+export function pageMeta({ title, description, path, keywords, image = "/assets/img/og-image.png", imageSize = [1200, 630], imageAlt = "TravelSuite ERP", article, published, tags }: PageMeta): Metadata {
   return {
     title: { absolute: title },
     description,
-    keywords: keywords || undefined,
+    keywords: keywords || tags?.join(", ") || undefined,
     alternates: { canonical: path },
-    openGraph: { title, description, url: path, images: [{ url: image, width: imageSize[0], height: imageSize[1], alt: imageAlt }], type: article ? "article" : "website", siteName: "TravelSuite ERP" },
+    openGraph: { title, description, url: path, images: [{ url: image, width: imageSize[0], height: imageSize[1], alt: imageAlt }], siteName: "TravelSuite ERP",
+      ...(article ? { type: "article" as const, ...(published && { publishedTime: published }), ...(tags?.length && { tags }) } : { type: "website" as const }) },
     twitter: { card: "summary_large_image", title, description, images: [image] },
   };
 }

@@ -59,6 +59,7 @@ export type Block =
 export type Post = {
   slug: string; cat: string; icon: string; color: string; cover?: string; date: string; read: number;
   title: string; seoTitle?: string; metaDescription?: string; excerpt: string; body: Block[];
+  tags?: string[]; // topic tags: shown under the article, used as meta keywords and article:tag
   extra: { takeaways?: string[]; blocks?: Block[]; faqs?: Faq[] };
 };
 export type LegalDoc = { slug: string; title: string; intro: string; updated: string; keyPoints: string[]; sections: [string, string[]][] };

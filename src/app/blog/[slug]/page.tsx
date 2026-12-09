@@ -16,7 +16,7 @@ export const generateStaticParams = () => POSTS.map((p) => ({ slug: p.slug }));
 
 export async function generateMetadata({ params }: Props) {
   const p = postBySlug((await params).slug)!;
-  return pageMeta({ title: p.seoTitle ?? (p.title.length > 45 ? p.title : `${p.title} — TravelSuite ERP`), description: p.metaDescription ?? p.excerpt, path: `/blog/${p.slug}`, article: true,
+  return pageMeta({ title: p.seoTitle ?? (p.title.length > 45 ? p.title : `${p.title} — TravelSuite ERP`), description: p.metaDescription ?? p.excerpt, path: `/blog/${p.slug}`, article: true, published: ISO_DATES[p.slug], tags: p.tags,
     ...(p.cover && { image: p.cover, imageSize: imageSize(p.cover) ?? undefined, imageAlt: p.title }),
   });
 }
@@ -61,7 +61,8 @@ export default async function PostPage({ params }: Props) {
       <JsonLd data={[
         {
           "@context": "https://schema.org", "@type": "BlogPosting", headline: p.title, description: p.excerpt, ...(images.length && { image: images }),
-          datePublished: ISO_DATES[p.slug] ?? "", wordCount: words, articleSection: p.cat,
+          datePublished: ISO_DATES[p.slug] ?? "", dateModified: ISO_DATES[p.slug] ?? "", wordCount: words, articleSection: p.cat, inLanguage: "en",
+          ...(p.tags?.length && { keywords: p.tags.join(", ") }),
           author: { "@type": "Organization", name: "TravelSuite ERP" },
           publisher: { "@type": "Organization", name: "TravelSuite ERP", logo: { "@type": "ImageObject", url: `${SITE}/assets/img/logo.png` } },
           mainEntityOfPage: url,
@@ -96,6 +97,7 @@ export default async function PostPage({ params }: Props) {
               )}
               {blocks.map((b, i) => <BlockView key={i} block={b} />)}
               {faqs.length > 0 && <><h2 id="post-faq">Frequently asked questions</h2><FaqList faqs={faqs} /></>}
+              {p.tags?.length ? <div className="post-tags" aria-label="Topics"><span className="pl-h">Topics</span><ul>{p.tags.map((t) => <li key={t}>{t}</li>)}</ul></div> : null}
             </article>
             <div className="author-box">
               <img src="/assets/img/favicon.png" alt="TravelSuite ERP" width={56} height={56} />
