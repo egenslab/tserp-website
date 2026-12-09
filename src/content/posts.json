@@ -9,6 +9,644 @@
   ],
   "items": [
     {
+      "slug": "travel-agency-technology-trends-2027",
+      "cat": "AI",
+      "icon": "i-trend",
+      "color": "#3c2a7a",
+      "cover": "/assets/img/blog/travel-agency-technology-trends-2027-guide.jpg",
+      "date": "9 December 2026",
+      "title": "Travel agency technology trends 2027: what to prepare for now",
+      "seoTitle": "Travel agency technology trends 2027: what to prepare for",
+      "metaDescription": "Travel agency technology trends for 2027: AI agents, NDC, e-invoicing deadlines, EES, ETIAS and UK ETA, WhatsApp and Nusuk, with a 90-day plan.",
+      "excerpt": "AI agents, NDC, e-invoicing deadlines and digital travel checks will shape 2027. Here is what each trend means for your agency and what to do first.",
+      "tags": [
+        "Travel Technology",
+        "AI in Travel",
+        "NDC",
+        "E-invoicing",
+        "WhatsApp Business",
+        "Hajj & Umrah",
+        "Travel Authorisations",
+        "Travel Agency Software"
+      ],
+      "body": [
+        [
+          "p",
+          "Travel agency technology trends for 2027 are less about shiny tools and more about deadlines, channels and data. AI assistants are moving from chat windows into real booking and back-office work, airlines keep shifting sales to NDC, tax authorities across the Gulf and Asia are switching on e-invoicing, and Europe and the UK now check travellers digitally before they fly. Each of these changes how an agency sells, invoices and serves customers."
+        ],
+        [
+          "p",
+          "This guide is for owners and managers of travel agencies, Hajj and Umrah operators and B2B consolidators. For each trend you get a short definition, why it matters in 2027 and what to do now, followed by a summary table and a 90-day plan."
+        ],
+        [
+          "p",
+          "The short answer: in 2027, agencies that keep clean customer and booking data in one system, answer on WhatsApp quickly and meet their e-invoicing date will be in a strong position. Agencies that still run on spreadsheets and shared phones will feel every one of these changes as extra manual work."
+        ],
+        [
+          "note",
+          "This article is general information based on official sources available in December 2026. It is not legal or tax advice. Dates and rules can change, so confirm your position with the relevant authority or a qualified adviser."
+        ],
+        [
+          "h2",
+          "What are the biggest travel agency technology trends for 2027?"
+        ],
+        [
+          "p",
+          "Eight trends stand out for agencies in our markets. Some are commercial choices, such as using AI or WhatsApp. Others are rules you cannot opt out of, such as e-invoicing and digital travel authorisations. The checklist below names them, and the table gives a one-line summary of each that you can share with your team."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-technology-trends-2027-trends.jpg",
+          "Checklist of eight travel agency technology trends for 2027, from AI agents to AI search",
+          "Eight technology trends travel agencies should prepare for in 2027."
+        ],
+        [
+          "ul",
+          [
+            "AI assistants and AI agents for booking, service and back office.",
+            "NDC and modern airline retailing based on offers and orders.",
+            "E-invoicing deadlines in Saudi Arabia, the UAE, Malaysia and Oman.",
+            "Digital travel authorisations: EES, ETIAS and the UK ETA.",
+            "WhatsApp and conversational commerce.",
+            "Digital Hajj and Umrah through the Nusuk platform.",
+            "Payment security and data protection.",
+            "Visibility in AI search and answer engines."
+          ]
+        ],
+        [
+          "table",
+          [
+            "Trend",
+            "What changes",
+            "First step"
+          ],
+          [
+            [
+              "AI assistants and agents",
+              "AI drafts replies, itineraries and tasks",
+              "Pick one task and keep a person in charge"
+            ],
+            [
+              "NDC and offers and orders",
+              "Airlines sell richer offers outside classic GDS fares",
+              "Ask your suppliers which NDC content you can reach"
+            ],
+            [
+              "E-invoicing",
+              "Invoices must reach the tax authority in a set format",
+              "Confirm your country's date and clean tax data"
+            ],
+            [
+              "EES, ETIAS and UK ETA",
+              "Travellers need digital checks before travel",
+              "Add an authorisation check to every booking"
+            ],
+            [
+              "WhatsApp commerce",
+              "Chat becomes the main sales channel",
+              "Move to a shared inbox linked to your CRM"
+            ],
+            [
+              "Digital Hajj and Umrah",
+              "Pilgrims can book services directly on Nusuk",
+              "Compete on service, groups and support"
+            ],
+            [
+              "Payments and data protection",
+              "Stricter card and personal data rules",
+              "Remove card numbers and passports from chats"
+            ],
+            [
+              "AI search visibility",
+              "Travellers ask AI tools which agency to use",
+              "Publish clear FAQs and service pages"
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "How will AI assistants and agentic AI change travel agencies?"
+        ],
+        [
+          "lp",
+          "What it is.",
+          "An AI assistant answers questions and drafts text, such as a reply or an itinerary. Agentic AI goes a step further: it can carry out a sequence of tasks inside your systems, such as collecting trip details, creating a lead, preparing a quote draft and reminding a consultant to follow up."
+        ],
+        [
+          "lp",
+          "Why it matters in 2027.",
+          "Customers now expect an answer within minutes, at any hour. AI can give the first reply and gather the details, so consultants start each conversation with a complete brief. In the back office, AI can sort documents, draft follow-ups and summarise long chat threads."
+        ],
+        [
+          "lp",
+          "What to do now.",
+          "Choose one narrow task, such as first replies to package enquiries, and measure it against your current response time. Keep prices, availability, visa advice and refunds with your consultants. Write down what the AI may and may not say, and never paste passport data into public AI tools."
+        ],
+        [
+          "p",
+          "AI is useful in three parts of an agency. The examples below are realistic starting points, each with a person checking the result before it reaches the customer or the accounts."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Booking:",
+              "collecting dates, travellers and budget, then drafting an itinerary or package shortlist."
+            ],
+            [
+              "Service:",
+              "answering baggage, document and payment questions, and summarising long chats for the next staff member."
+            ],
+            [
+              "Back office:",
+              "reading passport scans into forms, drafting follow-up messages and flagging unpaid invoices."
+            ]
+          ]
+        ],
+        [
+          "read",
+          "AI trip planner for travel agencies: what it can and can't do",
+          "/blog/ai-trip-planners"
+        ],
+        [
+          "h3",
+          "Being found in AI search"
+        ],
+        [
+          "p",
+          "Many travellers now ask an AI assistant which agency to use for an Umrah package or a Schengen visa before they open a search engine. These tools favour pages that answer questions clearly, state facts plainly and show real service details. An agency website with vague slogans and no prices or FAQs gives them little to work with."
+        ],
+        [
+          "p",
+          "Start with your ten most common customer questions. Answer each one on your website in plain language, with a clear page for every service you sell, your licence details where relevant and honest reviews from real customers. Keep the content current, because an outdated page can be quoted back to customers as if it were true."
+        ],
+        [
+          "h2",
+          "NDC and modern airline retailing: what changes with offers and orders?"
+        ],
+        [
+          "lp",
+          "What it is.",
+          "NDC (New Distribution Capability) is a data standard launched by IATA that lets airlines send their own offers to agencies, including branded fares, bundles, seats and baggage. It is part of IATA's wider Modern Airline Retailing programme, which aims to replace separate PNRs, e-tickets and EMDs with a single order record over time."
+        ],
+        [
+          "lp",
+          "Why it matters in 2027.",
+          "More airlines put their best content or extra products on NDC channels. An agency that only sees classic GDS fares may miss options that customers find on the airline's own website. Servicing also changes, because changes and refunds follow the airline's order rules."
+        ],
+        [
+          "lp",
+          "What to do now.",
+          "Ask your GDS, consolidator or aggregator which NDC content you can already access and on what terms. Check how your booking system records NDC bookings, ancillaries and refunds in your accounts. Train ticketing staff on the difference between a fare and an offer, and keep watching IATA's guidance as orders mature."
+        ],
+        [
+          "p",
+          "For B2B consolidators, NDC also raises a commercial question. Sub-agents will expect the same airline offers they see elsewhere, with your markup and commission applied correctly. Before you sell NDC content to partners, agree how ancillaries, changes and refunds are priced, invoiced and settled, so that each sale lands in the right agent balance."
+        ],
+        [
+          "read",
+          "GDS integration for travel agencies: Amadeus, Sabre, Travelport explained",
+          "/blog/gds-integration-travel-agency"
+        ],
+        [
+          "h2",
+          "Which e-invoicing deadlines in 2027 affect travel agencies?"
+        ],
+        [
+          "lp",
+          "What it is.",
+          "E-invoicing means your invoices are created in a structured format set by the tax authority and sent to its platform, directly or through an accredited provider, instead of being issued only as a PDF or on paper."
+        ],
+        [
+          "lp",
+          "Why it matters in 2027.",
+          "2027 is a heavy year for e-invoicing in the Gulf and Asia. Travel agencies issue many invoices, credit notes and refunds, often for mixed services, so a late start means pressure on finance teams in the middle of a busy season."
+        ],
+        [
+          "table",
+          [
+            "Country",
+            "System",
+            "Key 2027 date"
+          ],
+          [
+            [
+              "Saudi Arabia",
+              "ZATCA FATOORA, Phase 2 Wave 25",
+              "Integration by 1 February 2027"
+            ],
+            [
+              "UAE",
+              "Peppol through an Accredited Service Provider",
+              "1 January 2027 (Phase 1) and 1 July 2027 (Phase 2)"
+            ],
+            [
+              "Malaysia",
+              "MyInvois by LHDN",
+              "Phase 4 interim relaxation runs until 31 December 2027"
+            ],
+            [
+              "Oman",
+              "Fawtara over Peppol",
+              "Mandatory phases begin from 1 April 2027"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "In Saudi Arabia, Wave 25 covers taxpayers whose revenue subject to VAT exceeded SAR 187,500 in any year from 2022 to 2025. In the UAE, businesses with revenue below AED 50 million must appoint an Accredited Service Provider by 31 March 2027 and go live on 1 July 2027. In Malaysia, businesses below RM3 million in annual turnover are exempt, and others should use the relaxation period to move to full compliance."
+        ],
+        [
+          "p",
+          "In Oman, the Tax Authority's Fawtara FAQs say that larger businesses above its supply threshold must implement e-invoicing from 1 April 2027 and the remaining businesses from 1 October 2027. The authority has updated its schedule before, so check the latest FAQ for your position."
+        ],
+        [
+          "lp",
+          "What to do now.",
+          "Confirm which date applies to you, list every invoice type you issue, clean customer and supplier tax numbers, and ask your software vendor for a written go-live plan."
+        ],
+        [
+          "read",
+          "ZATCA e-invoicing for travel agencies: Wave 25 and the 2027 deadline",
+          "/blog/zatca-e-invoicing-travel-agency"
+        ],
+        [
+          "cta",
+          "Facing an e-invoicing date in 2027?",
+          "Book a free demo and see how your bookings, refunds and invoices would flow in TravelSuite ERP, and ask us for the go-live date for your country."
+        ],
+        [
+          "h2",
+          "Digital travel authorisations: what do EES, ETIAS and the UK ETA mean for agents?"
+        ],
+        [
+          "lp",
+          "What it is.",
+          "Europe and the UK now check many visitors digitally before or at the border. The EU's Entry/Exit System (EES) records non-EU travellers' entries and exits electronically instead of stamping passports. ETIAS is a separate travel authorisation for visa-exempt visitors to most European countries. The UK Electronic Travel Authorisation (ETA) is required for visitors who do not need a visa for a short stay."
+        ],
+        [
+          "lp",
+          "Why it matters in 2027.",
+          "According to the European Commission, the EES started progressively on 12 October 2025 and has been fully operational since 10 April 2026. The Commission has said ETIAS will cost EUR 20 and was scheduled to start in the last quarter of 2026, followed by a transitional period. The UK started enforcing the ETA on 25 February 2026, and airlines can refuse boarding to passengers without the right permission."
+        ],
+        [
+          "lp",
+          "What to do now.",
+          "Add a travel authorisation check to every Europe and UK booking, record who is responsible for applying, and send customers the official links. Warn travellers about scam sites that charge extra. Check the official websites for current ETIAS dates and the UK ETA fee before you advise customers."
+        ],
+        [
+          "p",
+          "These schemes do not replace visas. Travellers who need a Schengen visa or a UK visa still apply for one, and ETIAS and the UK ETA apply to visitors who are visa-exempt. For agencies in Bangladesh, Indonesia or the Gulf, the practical rule is simple: check each traveller's nationality and passport, then record which document they need on the booking."
+        ],
+        [
+          "h2",
+          "Conversational commerce and digital Hajj and Umrah"
+        ],
+        [
+          "h3",
+          "WhatsApp and conversational commerce"
+        ],
+        [
+          "lp",
+          "What it is.",
+          "Conversational commerce means selling and serving customers inside chat, from the first question to the payment link and the travel documents. For most agencies in South Asia, Southeast Asia and the Gulf, that chat happens on WhatsApp."
+        ],
+        [
+          "lp",
+          "Why it matters in 2027.",
+          "Customers expect to ask, book and pay without leaving the chat. When chats sit on one staff member's phone, enquiries get lost, managers cannot see response times and customer history leaves with the employee."
+        ],
+        [
+          "lp",
+          "What to do now.",
+          "Move from personal phones to a shared team inbox connected to your CRM. Write templates for common answers, set business hours and after-hours replies, and send payment links instead of asking for card details in chat."
+        ],
+        [
+          "quote",
+          "Thank you for your message. Our team is offline now and will reply by 10 am tomorrow. To prepare your quote, please share your travel dates, number of travellers and departure city."
+        ],
+        [
+          "read",
+          "WhatsApp for travel agencies: how to turn chats into bookings",
+          "/blog/whatsapp-for-travel-agencies"
+        ],
+        [
+          "h3",
+          "Digital Hajj and Umrah through Nusuk"
+        ],
+        [
+          "lp",
+          "What it is.",
+          "Nusuk is the official Saudi platform for Hajj and Umrah. Pilgrims use it for permits, and the Ministry of Hajj and Umrah has launched a Nusuk Umrah service that lets pilgrims outside the Kingdom apply for an Umrah visa and book services directly."
+        ],
+        [
+          "lp",
+          "Why it matters in 2027.",
+          "Direct booking changes the role of the operator. Pilgrims who can book a visa and hotel themselves will choose an agency for guidance, group management, reliable transport and support on the ground, not only for access."
+        ],
+        [
+          "lp",
+          "What to do now.",
+          "Make your service visible: clear packages, complete pilgrim files, on-time document updates and fast answers during the journey. Follow the Ministry's official channels for the rules that apply to Umrah companies and their partner agents in your country."
+        ],
+        [
+          "read",
+          "How to digitize your Hajj & Umrah agency before the next season",
+          "/blog/digitize-hajj-umrah-agency"
+        ],
+        [
+          "h2",
+          "Payments, security and data protection: what should agencies tighten?"
+        ],
+        [
+          "lp",
+          "What it is.",
+          "Agencies hold card payments, passport scans, national ID numbers and travel histories. Card security is governed by PCI DSS, and personal data by national laws such as Saudi Arabia's Personal Data Protection Law and Malaysia's amended Personal Data Protection Act."
+        ],
+        [
+          "lp",
+          "Why it matters in 2027.",
+          "PCI DSS v4.0.1 is the current version of the card security standard, and the requirements that were future-dated became mandatory after 31 March 2025, including controls on scripts running on payment pages. Data protection laws in our markets now expect clear consent, limited access and prompt action after a breach."
+        ],
+        [
+          "lp",
+          "What to do now.",
+          "Use these checks as a starting point and ask your payment provider and a data protection adviser what applies to you."
+        ],
+        [
+          "ul",
+          [
+            "Never take card numbers by chat, email or phone notes.",
+            "Use payment links or hosted payment pages from your provider.",
+            "Store passport scans in one system, not in chat galleries.",
+            "Give each staff member their own login and only the access they need.",
+            "Remove leavers' access on their last day.",
+            "Write a short plan for what to do if data is lost or leaked."
+          ]
+        ],
+        [
+          "p",
+          "Data protection also covers your suppliers. If a software vendor, payment provider or messaging service holds customer data for you, ask where the data is stored, who can access it and how they will tell you about an incident. Keep their answers on file with your contract."
+        ],
+        [
+          "h2",
+          "A 90-day plan to act on travel agency technology trends"
+        ],
+        [
+          "p",
+          "Travel agency digital transformation does not need a two-year project. The difference between an agency that struggles in 2027 and one that is ready is mostly a matter of where its data lives and how its team works."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-technology-trends-2027-versus.jpg",
+          "Comparison of a travel agency in 2024 and a travel agency ready for 2027",
+          "How an agency ready for 2027 differs from a typical agency in 2024."
+        ],
+        [
+          "table",
+          [
+            "Area",
+            "Agency in 2024",
+            "Agency ready for 2027"
+          ],
+          [
+            [
+              "Customer chats",
+              "Personal phones",
+              "Shared inbox linked to CRM"
+            ],
+            [
+              "Invoices",
+              "PDF or paper",
+              "E-invoices to the tax platform"
+            ],
+            [
+              "Flight content",
+              "GDS fares only",
+              "GDS, NDC and low-cost fares"
+            ],
+            [
+              "First replies",
+              "When staff are free",
+              "AI drafts, people approve"
+            ],
+            [
+              "Passenger data",
+              "Scattered in chats",
+              "One file with access control"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The plan below fits a small or mid-sized agency. Adjust the order to your own deadlines, and put e-invoicing first if your date is close."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-technology-trends-2027-roadmap.jpg",
+          "Five-step 90-day roadmap for a travel agency preparing for 2027",
+          "A 90-day roadmap to prepare your agency for 2027."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Days 1 to 15, audit:",
+              "list your tools, spreadsheets, phones and inboxes, and where customer, booking and invoice data lives."
+            ],
+            [
+              "Days 16 to 30, deadlines:",
+              "confirm your e-invoicing date, check travel authorisation rules for your top routes and note supplier NDC plans."
+            ],
+            [
+              "Days 31 to 60, channels:",
+              "move WhatsApp and social chats into a shared inbox, add templates and connect chats to customer records."
+            ],
+            [
+              "Days 61 to 75, AI pilot:",
+              "test AI first replies or itinerary drafts on one channel, with a consultant approving every answer."
+            ],
+            [
+              "Days 76 to 90, review:",
+              "compare response times and errors with your starting point, tighten data access and plan the next quarter."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Keep the plan visible. Name one owner for each step, review progress every two weeks and write down what you learn, so the next quarter starts from facts rather than guesses."
+        ],
+        [
+          "h2",
+          "How TravelSuite ERP helps you prepare"
+        ],
+        [
+          "p",
+          "TravelSuite ERP keeps bookings, customers, invoices and accounts in one system, which is the base every trend in this guide depends on. Here is what it covers today."
+        ],
+        [
+          "ul",
+          [
+            [
+              "AI Automation:",
+              "AI replies to common questions, qualifies enquiries and prepares AI trip planner drafts for consultant review. AI agents and the AI trip planner are on the Business plan."
+            ],
+            [
+              "Omnichannel Inbox:",
+              "WhatsApp, Facebook Messenger and Instagram in one shared inbox, with assignment, templates, after-hours automations and contacts linked to CRM leads."
+            ],
+            [
+              "Flight Tickets:",
+              "GDS, NDC and low-cost fares in one search, with ticketing, reissues and refunds posted to accounts. GDS API integrations are on the Enterprise plan."
+            ],
+            [
+              "E-invoicing:",
+              "we are adding e-invoicing for Saudi Arabia, the UAE, Oman, Egypt, Jordan, Türkiye, Malaysia and Indonesia on the Business plan. Ask our team for the go-live date for your country."
+            ],
+            [
+              "Hajj & Umrah:",
+              "pilgrim registration, packages, group and room allocation, visa and document status per pilgrim, and instalment payments."
+            ],
+            [
+              "Document Intelligence:",
+              "OCR reads passports and ID cards and proposes form values that staff review before applying."
+            ],
+            [
+              "Website CMS:",
+              "pages, FAQs and SEO-ready blog posts with a search preview, so your answers are easy to find."
+            ]
+          ]
+        ],
+        [
+          "cta",
+          "Want to see your agency ready for 2027?",
+          "Book a free demo and we will walk through your own enquiries, bookings and invoices, from WhatsApp to accounts."
+        ],
+        [
+          "links",
+          [
+            [
+              "AI Automation",
+              "/features/ai"
+            ],
+            [
+              "Omnichannel Inbox",
+              "/features/omnichannel"
+            ],
+            [
+              "Flight Tickets",
+              "/features/flights"
+            ],
+            [
+              "Hajj & Umrah",
+              "/features/hajj"
+            ],
+            [
+              "E-invoicing",
+              "/e-invoicing"
+            ],
+            [
+              "Hajj & Umrah operators",
+              "/solutions/hajj-umrah"
+            ],
+            [
+              "B2B consolidators",
+              "/solutions/b2b-consolidators"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "sources",
+          [
+            [
+              "IATA: Airline Retailing",
+              "https://www.iata.org/en/programs/airline-distribution/retailing/"
+            ],
+            [
+              "ZATCA: Criteria for selecting taxpayers in Wave 25 of the Integration Phase",
+              "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx"
+            ],
+            [
+              "Ministry of Finance UAE: eInvoicing initiative and guidelines",
+              "https://mof.gov.ae/en/about-ministry/mof-initiatives/einvoicing/"
+            ],
+            [
+              "LHDN: e-Invoice Implementation Timeline",
+              "https://www.hasil.gov.my/en/e-invois/pelaksanaan-e-invois-di-malaysia/garis-masa-pelaksanaan-e-invois/"
+            ],
+            [
+              "Oman Tax Authority: Fawtara FAQs",
+              "https://tms.taxoman.gov.om/portal/web/taxportal/fawtara-faqs"
+            ],
+            [
+              "European Commission: Entry/Exit System",
+              "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en"
+            ],
+            [
+              "Travel to Europe: Revised timeline for the EES and ETIAS",
+              "https://travel-europe.europa.eu/en/etias/about-etias/news-corner/revised-timeline-ees-and-etias"
+            ],
+            [
+              "GOV.UK: UK enforces digital permission to travel",
+              "https://www.gov.uk/government/news/uk-enforces-digital-permission-to-travel"
+            ],
+            [
+              "PCI Security Standards Council: Just published PCI DSS v4.0.1",
+              "https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1"
+            ],
+            [
+              "Ministry of Hajj and Umrah: Nusuk Umrah service launch",
+              "https://haj.gov.sa/en/Media-Center/Ministry-News/Ministry-of-Hajj-and-Umrah-launches-Nusuk-Umrah-service-to-enable-pilgrims-from-outside-the-Kingdom"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The trends for 2027 reward agencies that act early and keep their data in one place. If you want to see how AI replies, a shared WhatsApp inbox, NDC content and e-invoicing would fit your own agency, click Book a free demo and we will build the session around your bookings."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Keep customer, booking and invoice data in one system",
+          "Let AI draft first replies, with consultants approving",
+          "Confirm your 2027 e-invoicing date now",
+          "Check EES, ETIAS and UK ETA rules on every Europe and UK booking",
+          "Move WhatsApp chats into a shared inbox linked to your CRM"
+        ],
+        "faqs": [
+          [
+            "What are the biggest travel technology trends for 2027?",
+            "For travel agencies, the main trends are AI assistants and agents, NDC and airline offers and orders, e-invoicing deadlines in Saudi Arabia, the UAE, Malaysia and Oman, digital travel authorisations such as EES, ETIAS and the UK ETA, WhatsApp commerce, digital Hajj and Umrah through Nusuk, payment and data protection rules, and visibility in AI search. Most of them depend on keeping customer, booking and invoice data in one system."
+          ],
+          [
+            "Will AI replace travel agents?",
+            "No. AI is good at first replies, collecting trip details and drafting itineraries, but it cannot take responsibility for prices, visa advice, complex groups or a customer stranded at an airport. Agencies that use AI well let it handle repetitive work while consultants focus on customers ready to book, supplier relationships and judgement calls. The agent's role shifts towards advice and service rather than disappearing."
+          ],
+          [
+            "What is agentic AI in travel?",
+            "Agentic AI refers to AI that can carry out a series of steps towards a goal, not only answer a question. In a travel agency, that might mean collecting trip details on WhatsApp, creating a lead, preparing a quote draft and setting a follow-up reminder. Because it acts inside your systems, it needs clear limits, and a consultant should approve prices, bookings and any advice before the customer sees them."
+          ],
+          [
+            "What is NDC and does it matter for small travel agencies?",
+            "NDC is a data standard launched by IATA that lets airlines send their own offers, such as branded fares, bundles, seats and baggage, to travel sellers. It matters to small agencies because some airlines put their best content or extra products on NDC channels. You do not need to connect to every airline yourself; ask your GDS, consolidator or aggregator which NDC content you can already reach."
+          ],
+          [
+            "Do travel agencies need e-invoicing in 2027?",
+            "In several markets, yes. Saudi Arabia's Wave 25 taxpayers must integrate with FATOORA by 1 February 2027, UAE businesses go live on 1 January or 1 July 2027 depending on revenue, Oman's mandatory phases begin from 1 April 2027, and Malaysia's interim relaxation for the Phase 4 group runs until 31 December 2027. Check the official tax authority guidance for your country and revenue band, and ask an adviser where you are unsure."
+          ],
+          [
+            "How can a travel agency prepare for 2027?",
+            "Start with a 90-day plan. In the first month, list your tools and data and confirm your e-invoicing date. In the second, move customer chats into a shared inbox linked to your CRM and remove card and passport data from personal phones. In the third, pilot AI first replies on one channel with consultants approving answers, then review the results and plan the next quarter."
+          ]
+        ]
+      },
+      "read": 16
+    },
+    {
       "slug": "best-travel-agency-software",
       "cat": "Guides",
       "icon": "i-star",

@@ -91,6 +91,7 @@ export const groupTitle = (id: string) => FEATURE_GROUPS.find((g) => g.id === id
 
 // Blog publication dates for structured data
 export const ISO_DATES: Record<string, string> = {
+  "travel-agency-technology-trends-2027": "2026-12-09",
   "best-travel-agency-software": "2026-12-04",
   "uae-e-invoicing-travel-agency": "2026-11-27",
   "tour-management-software-travel-agency": "2026-11-27",
