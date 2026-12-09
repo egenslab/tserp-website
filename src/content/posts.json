@@ -9,6 +9,647 @@
   ],
   "items": [
     {
+      "slug": "flight-booking-api-travel-agency",
+      "cat": "Guides",
+      "icon": "i-plane",
+      "color": "#0b4f6c",
+      "cover": "/assets/img/blog/flight-booking-api-travel-agency-guide.jpg",
+      "date": "9 December 2026",
+      "title": "Flight booking API for travel agencies: GDS vs NDC vs LCC compared",
+      "seoTitle": "Flight booking API for travel agencies: GDS vs NDC vs LCC",
+      "metaDescription": "Flight booking API guide for travel agencies: GDS vs NDC vs LCC compared, which mix fits your agency, servicing, BSP and a checklist before you choose.",
+      "excerpt": "GDS, NDC or low-cost carrier APIs? Here is how each flight content source works, which mix fits your agency and how every ticket should reach your accounts.",
+      "tags": [
+        "Flight Booking API",
+        "GDS",
+        "NDC",
+        "Low-Cost Carriers",
+        "Airline Distribution",
+        "BSP",
+        "B2B Travel Portal",
+        "Travel Agency Software"
+      ],
+      "body": [
+        [
+          "p",
+          "A flight booking API is the connection that lets your website, B2B portal or counter system search airline fares, create bookings and issue tickets without logging in to a separate airline or GDS screen. For travel agencies in 2027, the real question is no longer whether to use a flight booking API, but which mix of GDS, NDC and low-cost carrier (LCC) content to connect, and how each one reaches your accounts."
+        ],
+        [
+          "p",
+          "This guide compares the three sources side by side. You will see what each one is good at, where it creates extra work, which mix fits a walk-in agency, an online travel agency (OTA), a B2B consolidator or a Hajj and Umrah operator, and what to check before you sign with a supplier."
+        ],
+        [
+          "p",
+          "The short answer: most agencies need all three. A GDS gives you the widest schedule and the most mature after-sales tools, NDC gives you the airline's own fares, bundles and extras, and LCC APIs give you budget airlines that are often missing elsewhere. The winning setup puts all three into one search and one set of books."
+        ],
+        [
+          "h2",
+          "What is a flight booking API?"
+        ],
+        [
+          "p",
+          "An API (application programming interface) is a set of rules that lets two systems talk to each other. A flight booking API lets your booking system send a search request, receive fares and availability, price a chosen itinerary, create a booking and issue a ticket, all as structured data rather than screens."
+        ],
+        [
+          "p",
+          "Without an API, staff search in one tool, copy the fare into a quote, book in another tool and then type the ticket into the accounts. Every copy is a chance for a wrong name, a missed fee or a ticket that never reaches the ledger. With an API, the booking system does these steps in one flow."
+        ],
+        [
+          "h3",
+          "What a complete flight booking API covers"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Shopping:",
+              "search fares and availability for one-way, return and multi-city trips."
+            ],
+            [
+              "Pricing:",
+              "confirm the final price, taxes, baggage and fare rules before payment."
+            ],
+            [
+              "Booking:",
+              "create the reservation and hold it until the airline's time limit."
+            ],
+            [
+              "Ticketing:",
+              "issue the e-ticket and any extras such as seats or baggage."
+            ],
+            [
+              "Servicing:",
+              "change, reissue, refund or void after the sale."
+            ],
+            [
+              "Notifications:",
+              "receive schedule changes and other airline messages."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "When you compare suppliers, check every one of these steps. Many APIs are strong at shopping and booking but weak at servicing, and servicing is where most manual work and most losses come from."
+        ],
+        [
+          "h2",
+          "GDS vs NDC vs LCC: a quick comparison"
+        ],
+        [
+          "p",
+          "Before going deeper, here is the comparison most agency owners ask for. The table summarises how the three flight content sources differ in practice. Details vary by airline, market and supplier, so treat it as a starting point for your own questions."
+        ],
+        [
+          "image",
+          "/assets/img/blog/flight-booking-api-travel-agency-compare.jpg",
+          "Comparison of GDS, NDC and low-cost carrier flight booking APIs for travel agencies",
+          "How GDS, NDC and LCC flight content differ for a travel agency."
+        ],
+        [
+          "table",
+          [
+            "Point",
+            "GDS",
+            "NDC",
+            "LCC API"
+          ],
+          [
+            [
+              "Who runs it",
+              "Amadeus, Sabre, Travelport",
+              "The airline, using the IATA standard",
+              "The low-cost airline or an aggregator"
+            ],
+            [
+              "Airline coverage",
+              "Very wide, many airlines",
+              "Airlines that offer NDC",
+              "Budget and regional airlines"
+            ],
+            [
+              "Fares and extras",
+              "Published fares, some extras",
+              "Airline's own offers and bundles",
+              "Base fare plus paid extras"
+            ],
+            [
+              "Booking record",
+              "PNR and e-ticket",
+              "Order, often with a ticket",
+              "Airline booking reference"
+            ],
+            [
+              "After-sales",
+              "Mature, well known",
+              "Improving, varies by airline",
+              "Often limited, airline rules"
+            ],
+            [
+              "Payment",
+              "Usually BSP for accredited agents",
+              "BSP or other agreed methods",
+              "Often card or prepaid deposit"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "General comparison for planning. Airline participation, fees and payment terms differ by market and change over time, so confirm them with each supplier."
+        ],
+        [
+          "h2",
+          "GDS flight booking API: strengths and limits"
+        ],
+        [
+          "p",
+          "A global distribution system (GDS) is a large network that collects schedules, fares and availability from many airlines and lets agencies book them. The best known are Amadeus, Sabre and Travelport. For decades, the GDS was the default way agencies sold flights, and it is still the backbone of most counters."
+        ],
+        [
+          "lp",
+          "Strengths.",
+          "One connection gives you a very wide range of airlines and routes. Booking records (PNRs), ticketing, queues for schedule changes, reissues and refunds follow well-known processes that experienced staff already understand. Most consolidators and IATA agencies in our markets already have GDS access."
+        ],
+        [
+          "lp",
+          "Limits.",
+          "Some airlines put their best fares, bundles or extras only in their own channels, and some charge extra for bookings made through the classic GDS path. Many low-cost airlines are not in the classic GDS display at all. A GDS contract also brings its own fees, segment targets and certification work."
+        ],
+        [
+          "lp",
+          "Who needs it.",
+          "Almost every agency that sells international full-service airlines, issues tickets under its own IATA code or works with a consolidator. If you sell to corporate clients, Hajj and Umrah groups or B2B sub-agents, GDS content is usually the base layer."
+        ],
+        [
+          "p",
+          "GDS providers are also adding NDC and low-cost content to their own platforms. Amadeus says agents can compare NDC and non-NDC airline content on one screen, and Sabre and Travelport describe multi-source marketplaces that combine traditional, NDC and low-cost carrier content in one workflow. In practice, your GDS may become one of your routes to NDC, not a competitor to it."
+        ],
+        [
+          "read",
+          "GDS integration for travel agencies: Amadeus, Sabre, Travelport explained",
+          "/blog/gds-integration-travel-agency"
+        ],
+        [
+          "h2",
+          "NDC flight booking API: what changes for agencies"
+        ],
+        [
+          "p",
+          "NDC (New Distribution Capability) is a programme led by IATA that created an XML-based data standard for selling airline products. IATA describes it as a data exchange standard, not a booking portal, and it is open to any airline, agency or technology provider to implement. With NDC, the airline builds the offer itself instead of relying only on fares filed for the GDS."
+        ],
+        [
+          "lp",
+          "What you gain.",
+          "Access to the airline's own content: branded fares, bundles, seats, extra baggage and sometimes prices that are not available elsewhere. Rich content such as photos and fare family descriptions helps customers understand what they are buying, which can raise the value of each sale."
+        ],
+        [
+          "lp",
+          "What gets harder.",
+          "Each airline implements NDC in its own way, and servicing features such as exchanges and refunds vary by airline and by provider. NDC bookings may also look different in your back office, because the airline works with orders and offers rather than only classic PNRs."
+        ],
+        [
+          "lp",
+          "Where it is heading.",
+          "IATA's wider programme for modern airline retailing aims to move the industry to offers and orders. Its ONE Order standard plans to replace separate booking records, e-tickets and EMDs with a single order record over time. Agencies that keep clean data and flexible systems will adapt more easily."
+        ],
+        [
+          "h3",
+          "Three ways to reach NDC content"
+        ],
+        [
+          "ol",
+          [
+            [
+              "Through your GDS:",
+              "the simplest route for agencies that already use Amadeus, Sabre or Travelport, if your target airlines are live there."
+            ],
+            [
+              "Through an aggregator:",
+              "one API that connects many NDC airlines, often with simpler onboarding."
+            ],
+            [
+              "Direct with the airline:",
+              "the most control, but each airline needs its own contract, certification and maintenance."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Start with the airlines that matter most to your sales. For example, if most of your tickets are on three carriers, check how each of those three offers NDC in your market before you plan anything wider."
+        ],
+        [
+          "h2",
+          "LCC API: adding low-cost airline fares"
+        ],
+        [
+          "p",
+          "Low-cost carriers sell a basic fare and charge separately for bags, seats, meals and changes. Many of them sell mainly through their own websites and APIs, so their fares are often missing or incomplete in a classic GDS search. For customers on short and regional routes, they are frequently the cheapest option."
+        ],
+        [
+          "lp",
+          "Why it matters.",
+          "If your search shows only GDS fares, customers who compare prices online may find a cheaper budget flight elsewhere and leave. Showing LCC fares next to full-service fares keeps the customer with you and lets staff explain the real difference, such as baggage, change rules and arrival times."
+        ],
+        [
+          "lp",
+          "What to watch.",
+          "Payment often works differently: many low-cost airlines settle by card or a prepaid deposit with the airline or aggregator instead of through BSP. Change and refund rules are usually strict, and some changes can only be made through the airline itself. Prices also move quickly, so always re-price before you take payment."
+        ],
+        [
+          "lp",
+          "How to connect.",
+          "You can connect a low-cost airline's own API, use an aggregator that bundles many of them, or use a GDS or marketplace that includes LCC content. Aggregators save the most work when you need many airlines; direct connections can make sense for one or two airlines that carry most of your traffic."
+        ],
+        [
+          "ul",
+          [
+            "Show the total price with bags and seats, not only the base fare.",
+            "Display change and refund rules before payment.",
+            "Track each airline deposit or card payment separately.",
+            "Keep the airline booking reference on the customer file.",
+            "Set alerts for schedule changes the airline sends."
+          ]
+        ],
+        [
+          "cta",
+          "Losing customers to cheaper fares online?",
+          "Book a free demo and see GDS, NDC and low-cost fares in one search, with your markup applied and every ticket posted to accounts."
+        ],
+        [
+          "h2",
+          "Which flight booking API mix fits your agency?"
+        ],
+        [
+          "p",
+          "There is no single best flight API. The right mix depends on who you sell to and how. Use the profiles below as a starting point and adjust them to your routes and airlines."
+        ],
+        [
+          "lp",
+          "Walk-in and phone agency.",
+          "A GDS, directly or through a consolidator, plus the NDC content of your top airlines. Add LCC content if customers ask for regional budget flights. Staff need fast servicing more than a huge catalogue."
+        ],
+        [
+          "lp",
+          "Online travel agency (OTA).",
+          "A wide mix: GDS for coverage, NDC for competitive fares and extras, and LCC content for price-sensitive searches. Search speed, price accuracy and automatic ticketing matter most, because there is no consultant to fix mistakes."
+        ],
+        [
+          "lp",
+          "B2B consolidator.",
+          "Several GDS connections with priority and fallback, NDC from the main airlines in your market and LCC content for sub-agents. Sub-agents need their own markup, credit limits and the ability to issue tickets from their portal."
+        ],
+        [
+          "lp",
+          "Hajj and Umrah operator.",
+          "GDS and NDC content for the main airlines on your routes, group bookings and name changes, and tight control of deposits and time limits. Group seats and payments must stay linked to each pilgrim's file."
+        ],
+        [
+          "h3",
+          "Direct, aggregator or consolidator: how to connect"
+        ],
+        [
+          "p",
+          "Each content source can reach you in more than one way. The right route depends on your accreditation, your volume and how much technical work you can take on. The table compares the three common routes."
+        ],
+        [
+          "table",
+          [
+            "Route",
+            "Best for",
+            "What you need",
+            "Trade-off"
+          ],
+          [
+            [
+              "Direct GDS or airline",
+              "IATA agencies with steady volume",
+              "Contracts, credentials, certification",
+              "Most control, most work"
+            ],
+            [
+              "Aggregator API",
+              "OTAs and agencies that need many airlines fast",
+              "An account with the aggregator",
+              "Simpler start, extra fees"
+            ],
+            [
+              "Consolidator API",
+              "Smaller and non-IATA agencies",
+              "An agreement with a ticketing partner",
+              "Lowest barrier, shared margin"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Many agencies start with a consolidator or aggregator and add direct contracts as volume grows. That path works best when your booking system lets you connect several suppliers at once and switch their order without rebuilding your website or B2B portal."
+        ],
+        [
+          "read",
+          "IATA accreditation for travel agencies: a step-by-step guide",
+          "/blog/iata-accreditation-travel-agency"
+        ],
+        [
+          "read",
+          "B2B travel agent commission: tracking sales from booking to payout",
+          "/blog/b2b-agent-commission-payouts"
+        ],
+        [
+          "h2",
+          "After the booking: ticketing, servicing and accounts"
+        ],
+        [
+          "p",
+          "Most comparisons of GDS, NDC and LCC stop at the search screen. For an agency, the expensive part comes after the sale: tickets that never reach the invoice, refunds that are not posted, airline debit memos that arrive weeks later and deposits that do not match. A flight booking API is only as good as the way its results reach your accounts."
+        ],
+        [
+          "image",
+          "/assets/img/blog/flight-booking-api-travel-agency-flow.jpg",
+          "Six steps from flight search to accounts across GDS, NDC and low-cost carrier APIs",
+          "What should happen to every flight booking, whatever its source."
+        ],
+        [
+          "flow",
+          [
+            "Search all sources",
+            "Re-price the fare",
+            "Create the booking",
+            "Take payment",
+            "Issue the ticket",
+            "Post to accounts"
+          ],
+          "Every flight booking should follow the same path from search to ledger, whichever API it came from."
+        ],
+        [
+          "h3",
+          "What good back-office handling looks like"
+        ],
+        [
+          "ul",
+          [
+            [
+              "One customer file:",
+              "the ticket, the payment and the invoice sit on the same booking."
+            ],
+            [
+              "Automatic invoice:",
+              "issuing the ticket creates the invoice and ledger entries, with no retyping."
+            ],
+            [
+              "Supplier payable:",
+              "the amount owed to the GDS, airline or aggregator is recorded at the same time."
+            ],
+            [
+              "After-sales in one place:",
+              "reissues, refunds and voids post penalties and service fees to accounts."
+            ],
+            [
+              "BSP matching:",
+              "sales, refunds and debit memos are recorded per airline and billing period."
+            ],
+            [
+              "Deposit tracking:",
+              "balances held with low-cost airlines and aggregators are visible every day."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The IATA Billing and Settlement Plan (BSP) is the system that handles sales reporting, payment and settlement between airlines and IATA-accredited agents. If your NDC and GDS tickets settle through BSP while your LCC tickets settle by card or deposit, your system needs to keep both streams clear, or month-end reconciliation becomes a manual job."
+        ],
+        [
+          "read",
+          "Sales are not profit: how to read your travel agency profit and loss",
+          "/blog/travel-agency-profit-and-loss"
+        ],
+        [
+          "h2",
+          "Flight booking API checklist: questions to ask before you choose"
+        ],
+        [
+          "p",
+          "Use this checklist when you talk to a GDS, an aggregator, a consolidator or a booking software vendor. Ask for a live demonstration of each step with real searches, not only slides."
+        ],
+        [
+          "image",
+          "/assets/img/blog/flight-booking-api-travel-agency-checklist.jpg",
+          "Checklist of questions to ask before choosing a flight booking API for a travel agency",
+          "Questions to ask any flight booking API supplier before you sign."
+        ],
+        [
+          "ol",
+          [
+            "Which airlines and routes in my market are available through GDS, NDC and LCC content?",
+            "Can I see all sources in one search, with my own markup?",
+            "Are fares re-priced before payment, and what happens if the price changes?",
+            "Which servicing tasks work through the API: reissue, refund, void, name change?",
+            "How are schedule changes and airline messages delivered?",
+            "Which payment methods does each source use: BSP, card or deposit?",
+            "What are the fees: per booking, per segment, per search or monthly?",
+            "Can I use my own credentials and contracts, or must I use yours?",
+            "How does each ticket reach my invoices, ledger and supplier accounts?",
+            "What happens if one supplier is down during a search?"
+          ]
+        ],
+        [
+          "p",
+          "Write down the answers for each supplier in one table. The differences in servicing, payment and accounting usually matter more than small differences in fare coverage."
+        ],
+        [
+          "h3",
+          "Common mistakes to avoid"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Choosing on fare coverage alone:",
+              "a supplier with more airlines but weak refunds can cost more than it earns."
+            ],
+            [
+              "Showing base fares only:",
+              "low-cost fares without bags and seats look cheap and cause disputes later."
+            ],
+            [
+              "Skipping re-pricing:",
+              "fares change between search and payment, and the agency pays the difference."
+            ],
+            [
+              "Keeping deposits in a spreadsheet:",
+              "balances with airlines and aggregators drift and are found only at month end."
+            ],
+            [
+              "Hard-coding one supplier:",
+              "if your website or portal depends on one API, changing supplier means rebuilding."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP is travel agency software with a built-in flight module for agencies, OTAs and B2B consolidators. It brings GDS, NDC and low-cost carrier fares into one search, so counter staff, online customers and sub-agents book from the same content with your markup applied automatically."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Multi-GDS:",
+              "connect Amadeus, Sabre, Travelport and Galileo with your own credentials and choose the order they are searched in."
+            ],
+            [
+              "Fallback:",
+              "if one GDS does not respond, the next one in your list is searched automatically."
+            ],
+            [
+              "NDC and LCC:",
+              "branded fares, seat maps and extra baggage, with low-cost airlines shown next to GDS fares."
+            ],
+            [
+              "Aggregators:",
+              "add an aggregator or consolidator such as Duffel or TBO with your own supplier contracts."
+            ],
+            [
+              "After-sales:",
+              "reissue, refund, void and name changes on the same booking, with penalties posted to accounts."
+            ],
+            [
+              "Accounts:",
+              "issuing a ticket creates the e-ticket, invoice and ledger entries, and BSP sales, refunds and ADMs are recorded per airline and billing period."
+            ],
+            [
+              "B2B:",
+              "sub-agents book and issue from their portal using their wallet or credit limit, with agent-wise markup and commission."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "GDS API integrations are part of the Enterprise plan. GDS and supplier fees are not included: Amadeus, Sabre, Travelport and other suppliers charge their own fees under your contract with them, and connecting and maintaining each integration is quoted separately. You can also start by selling through a consolidator's API and add your own IATA and GDS credentials later."
+        ],
+        [
+          "figure",
+          "plans"
+        ],
+        [
+          "cta",
+          "Want one search for GDS, NDC and low-cost fares?",
+          "Book a free demo and we will show the flight module with your airlines, your markup and your accounts, from search to e-ticket."
+        ],
+        [
+          "links",
+          [
+            [
+              "Flight Tickets",
+              "/features/flights"
+            ],
+            [
+              "B2B & B2C Booking",
+              "/features/b2b"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "Invoice & Payment",
+              "/features/invoices"
+            ],
+            [
+              "Agency Website",
+              "/features/website"
+            ],
+            [
+              "B2B consolidators",
+              "/solutions/b2b-consolidators"
+            ],
+            [
+              "Online travel agencies",
+              "/solutions/online-travel-agencies"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "sources",
+          [
+            [
+              "IATA: Distribution with Offers & Orders (NDC)",
+              "https://www.iata.org/en/programs/airline-distribution/retailing/ndc/"
+            ],
+            [
+              "IATA: Industry group adopts foundation standard for New Distribution Capability",
+              "https://www.iata.org/pressroom/pr/Pages/2012-10-19-02.aspx"
+            ],
+            [
+              "IATA: Fulfilment with Orders (ONE Order)",
+              "https://www.iata.org/en/programs/airline-distribution/retailing/one-order/"
+            ],
+            [
+              "IATA: Billing and Settlement Plan (BSP)",
+              "https://www.iata.org/en/services/finance/bsp/"
+            ],
+            [
+              "Amadeus: New Distribution Capability (NDC)",
+              "https://amadeus.com/ndc"
+            ],
+            [
+              "Sabre: Mosaic Marketplace for agencies",
+              "https://www.sabre.com/agency-mosaic/"
+            ],
+            [
+              "Travelport: NDC content with Travelport+",
+              "https://www.travelport.com/products/ndc"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The best flight booking API setup is the one your team can sell, service and reconcile without retyping. If you want to see GDS, NDC and low-cost fares working together with your own airlines and accounts, book a free demo with TravelSuite ERP and bring your toughest booking scenario."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Most agencies need GDS, NDC and LCC content together",
+          "Compare suppliers on servicing, not only on search",
+          "Low-cost airlines often settle by card or deposit, not BSP",
+          "Your GDS can be one of your routes to NDC",
+          "Every ticket should reach invoices and ledgers automatically"
+        ],
+        "faqs": [
+          [
+            "What is a flight booking API for travel agencies?",
+            "A flight booking API is a connection that lets a travel agency's website, B2B portal or counter system search airline fares, price them, create bookings and issue tickets automatically. Instead of working in separate airline or GDS screens, staff and customers use one system. The API can come from a GDS such as Amadeus, Sabre or Travelport, from an airline through NDC, from a low-cost airline or from an aggregator that combines many sources."
+          ],
+          [
+            "What is the difference between GDS and NDC?",
+            "A GDS collects schedules and fares from many airlines and lets agencies book them through one network, using booking records called PNRs and e-tickets. NDC is an IATA data standard that lets the airline build and sell its own offers, such as branded fares, bundles and extras, through any channel. Many agencies use both, and GDS providers now offer NDC content on their own platforms too."
+          ],
+          [
+            "Are low-cost airlines available in a GDS?",
+            "Some are and many are not, or only with part of their content. Many low-cost airlines sell mainly through their own websites and APIs, so agencies often add them through the airline's API, an aggregator or a marketplace that includes low-cost carrier content. Check which budget airlines on your routes are available through each supplier before you decide."
+          ],
+          [
+            "Do I need IATA accreditation to use a flight booking API?",
+            "Not always. Agencies without IATA accreditation can usually sell through a consolidator's or ticketing partner's API, which issues tickets on their behalf. Direct GDS ticketing under your own code and BSP settlement normally require accreditation. Many agencies start with a partner and add their own IATA and GDS credentials as volume grows."
+          ],
+          [
+            "Is NDC replacing the GDS?",
+            "Not in the near term. NDC changes how airlines build and sell offers, but GDS providers are adding NDC content to their own platforms, so for many agencies the GDS becomes one route to NDC. IATA's wider plan for offers and orders will take years. Most agencies will run a mix of GDS, NDC and low-cost content for a long time."
+          ],
+          [
+            "How should flight API bookings reach my accounts?",
+            "Every ticket, whatever its source, should create the invoice, the customer receipt and the supplier payable automatically. Reissues, refunds and voids should post penalties and service fees, and BSP sales, refunds and debit memos should be recorded per airline and billing period. Payments to low-cost airlines by card or deposit need their own tracking so month-end reconciliation stays simple."
+          ]
+        ]
+      },
+      "read": 15
+    },
+    {
       "slug": "travel-agency-technology-trends-2027",
       "cat": "AI",
       "icon": "i-trend",
@@ -5589,6 +6230,11 @@
         [
           "p",
           "Write the answers down in one place. A vendor who can show voids, refunds and the ledger impact in a demo is usually a safer choice than one with a longer feature list."
+        ],
+        [
+          "read",
+          "Flight booking API for travel agencies: GDS vs NDC vs LCC compared",
+          "/blog/flight-booking-api-travel-agency"
         ],
         [
           "h2",
