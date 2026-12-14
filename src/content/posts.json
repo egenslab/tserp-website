@@ -9,6 +9,704 @@
   ],
   "items": [
     {
+      "slug": "ai-agents-travel-agency",
+      "cat": "AI",
+      "icon": "i-bot",
+      "color": "#34306e",
+      "cover": "/assets/img/blog/ai-agents-travel-agency-guide.jpg",
+      "date": "14 December 2026",
+      "title": "AI agents for travel agencies: what they can actually do in 2027",
+      "seoTitle": "AI agents for travel agencies: a practical 2027 guide",
+      "metaDescription": "AI agents for travel agencies explained: seven jobs they can do, what to keep with people, WhatsApp and AI disclosure rules and a 60-day rollout plan.",
+      "excerpt": "AI agents can answer first questions, qualify leads and draft trips for your consultants. Here is what they can do in a travel agency, what they should never do alone and how to start.",
+      "tags": [
+        "AI Agents",
+        "AI in Travel",
+        "Travel Agency Automation",
+        "WhatsApp Business",
+        "Travel CRM",
+        "Travel Agency Software"
+      ],
+      "body": [
+        [
+          "p",
+          "AI agents for travel agencies are software assistants that do more than chat: they read an enquiry, look up the information they are allowed to see, take a defined next step and hand the work to a person when it matters. Used well, they answer customers faster, prepare drafts and keep follow-ups on time. Used badly, they quote wrong prices, promise things your team cannot deliver and break the rules of the channels you depend on."
+        ],
+        [
+          "p",
+          "This guide explains what an AI agent actually is, the seven jobs it can do in a travel agency today, what it should never do on its own, the rules on WhatsApp and AI disclosure you need to know, and a 60-day plan to put agents to work. It is written for owners and managers of travel agencies, Hajj and Umrah operators and B2B consolidators who want practical results, not hype."
+        ],
+        [
+          "h2",
+          "What is an AI agent for a travel agency?"
+        ],
+        [
+          "p",
+          "An AI agent is a system that combines a language model with tools and rules. It can understand a message in plain language, decide which step comes next, use the tools it has been given, such as your CRM or package list, and record what it did. The important word is tools: an agent acts inside your systems, within limits you set."
+        ],
+        [
+          "p",
+          "It helps to separate three things that are often sold under the same name. They work best together, but they are not the same."
+        ],
+        [
+          "table",
+          [
+            "Type",
+            "What it does",
+            "Example in an agency"
+          ],
+          [
+            [
+              "Chatbot",
+              "Answers questions from a script or a knowledge base",
+              "Replies with your office hours and visa document list"
+            ],
+            [
+              "Automation",
+              "Runs a fixed rule when something happens",
+              "Creates a CRM lead when an enquiry arrives"
+            ],
+            [
+              "AI agent",
+              "Understands the request, chooses a step and uses tools",
+              "Collects trip details, checks packages, drafts a quote for review"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Automation is predictable and cheap: the same trigger always gives the same result. An AI agent is flexible: it can handle a message that does not fit any form. The best setups let automation handle the fixed steps and let the agent handle the messy, human part, with a person approving anything that costs money or creates a promise."
+        ],
+        [
+          "h3",
+          "Why AI agents matter for travel agencies in 2027"
+        ],
+        [
+          "p",
+          "Travel enquiries arrive at all hours, in several languages and across WhatsApp, Messenger, Instagram, email and your website. Many are incomplete: no dates, no number of travellers, no budget. A large share of staff time goes into asking the same questions before real selling can start. This first part of the conversation is exactly where an AI agent helps most."
+        ],
+        [
+          "read",
+          "Travel agency technology trends 2027: what to prepare for now",
+          "/blog/travel-agency-technology-trends-2027"
+        ],
+        [
+          "h2",
+          "Seven jobs AI agents can do in a travel agency"
+        ],
+        [
+          "p",
+          "Think of AI agents as junior team members with narrow job descriptions. Each one has a clear task, access to only the data it needs and a rule for when to hand over. These seven roles cover most of the value for a typical agency."
+        ],
+        [
+          "image",
+          "/assets/img/blog/ai-agents-travel-agency-roles.jpg",
+          "Seven AI agent roles in a travel agency, from enquiry to back office",
+          "Seven practical jobs for AI agents in a travel agency."
+        ],
+        [
+          "h3",
+          "1. Front-desk enquiry agent"
+        ],
+        [
+          "p",
+          "This agent gives the first reply on your messaging channels and website. It answers common questions about office hours, payment methods, documents and package inclusions, using only content you have approved. When a question goes beyond that content, it says a consultant will reply and passes the conversation on."
+        ],
+        [
+          "h3",
+          "2. Qualification agent"
+        ],
+        [
+          "p",
+          "This agent turns a vague message into a usable lead. It asks for the destination, travel dates, number of adults and children, departure city and budget range, one question at a time. The result is a short brief your consultant can act on, instead of a long chat to read."
+        ],
+        [
+          "h3",
+          "3. Itinerary drafting agent"
+        ],
+        [
+          "p",
+          "Given a brief, this agent prepares a first itinerary or package proposal from the products and content in your system. The draft goes to a consultant, who checks availability, prices and supplier terms before anything reaches the customer."
+        ],
+        [
+          "read",
+          "AI trip planner for travel agencies: what it can and can't do",
+          "/blog/ai-trip-planners"
+        ],
+        [
+          "h3",
+          "4. Document agent"
+        ],
+        [
+          "p",
+          "Visa, Umrah and hotel files need passport details typed into forms. A document agent reads passports and ID cards and proposes the values for each field. Staff review and correct the result before it is saved, which turns typing into checking."
+        ],
+        [
+          "h3",
+          "5. Follow-up agent"
+        ],
+        [
+          "p",
+          "Many lost sales are simply forgotten follow-ups. This agent reminds the assigned consultant, suggests a short message based on the conversation history and flags leads that have gone quiet. It never sends offers with prices on its own."
+        ],
+        [
+          "h3",
+          "6. Booking status agent"
+        ],
+        [
+          "p",
+          "After a sale, customers ask the same things: is my visa ready, what time is my flight, where is my hotel voucher. A status agent can answer from the booking record, within strict limits, and pass any change, complaint or refund request to a person."
+        ],
+        [
+          "h3",
+          "7. Back-office assistant"
+        ],
+        [
+          "p",
+          "Managers spend time searching for numbers. A back-office assistant can summarise today's open leads, overdue follow-ups or unpaid invoices from your reports. It reads and summarises; it does not post entries, approve payments or change records."
+        ],
+        [
+          "h2",
+          "What AI agents should never do on their own"
+        ],
+        [
+          "p",
+          "The fastest way to lose trust in AI is to let it act where a mistake costs money or breaks a promise. Set permission levels for each agent before you switch it on, and write them down so every team member knows the rules."
+        ],
+        [
+          "image",
+          "/assets/img/blog/ai-agents-travel-agency-permissions.jpg",
+          "Permission levels for AI agents in a travel agency: let AI act, AI drafts and a person approves, people only",
+          "Decide in advance what AI may do alone, what it may draft and what stays with people."
+        ],
+        [
+          "table",
+          [
+            "Permission level",
+            "What the agent may do",
+            "Examples"
+          ],
+          [
+            [
+              "Act alone",
+              "Low-risk replies and data capture",
+              "Office hours, document lists, collecting trip details"
+            ],
+            [
+              "Draft for approval",
+              "Prepare work a person checks and sends",
+              "Itineraries, quotes, follow-up messages, form values"
+            ],
+            [
+              "People only",
+              "Anything that commits money or a legal promise",
+              "Issuing tickets, refunds, payments, visa advice, complaints"
+            ]
+          ]
+        ],
+        [
+          "ul",
+          [
+            [
+              "Final prices:",
+              "fares and hotel rates change by the minute, so a person confirms every price before it is quoted."
+            ],
+            [
+              "Ticketing and payments:",
+              "issuing, voiding or refunding tickets and taking payments stay with authorised staff."
+            ],
+            [
+              "Visa and entry rules:",
+              "requirements change and depend on nationality, so the agent points to official sources and a consultant."
+            ],
+            [
+              "Complaints and emergencies:",
+              "a delayed flight, a lost passport or an unhappy pilgrim needs a person straight away."
+            ],
+            [
+              "Card details:",
+              "an agent should never ask customers to type card numbers or security codes into a chat."
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "A simple test.",
+          "If a wrong answer would make you call the customer to apologise, the agent should draft, not decide."
+        ],
+        [
+          "cta",
+          "Want AI agents that know when to hand over?",
+          "Book a free demo and see how AI replies, trip drafts and automatic follow-ups work in TravelSuite ERP, with your consultants approving every price."
+        ],
+        [
+          "h2",
+          "Rules to check: WhatsApp, AI disclosure and customer data"
+        ],
+        [
+          "p",
+          "AI agents talk to real customers on channels you do not own, using personal data you are responsible for. Check these rules before you go live, and ask your software provider how their setup meets them."
+        ],
+        [
+          "h3",
+          "WhatsApp's rules for AI"
+        ],
+        [
+          "p",
+          "Meta updated its WhatsApp Business Solution Terms in January 2026. The terms restrict providers of general-purpose AI assistants from using the WhatsApp Business Platform where that assistant is the main thing being offered, with limited exceptions where Meta is legally required to allow it. An agent that answers questions about your own agency's services and bookings is a different use case from a general-purpose assistant, but read the current terms and the WhatsApp Business Policy, and confirm with your provider that your setup complies."
+        ],
+        [
+          "h3",
+          "Telling customers they are talking to AI"
+        ],
+        [
+          "p",
+          "If you serve customers in the European Union, Article 50 of the EU AI Act requires that people are told when they are interacting with an AI system, unless it is obvious. These transparency obligations apply from 2 August 2026, and the European Commission has published guidelines on them. Even outside the EU, a short line such as \"You are chatting with our AI assistant; a consultant will join when needed\" is good practice and builds trust."
+        ],
+        [
+          "h3",
+          "Passports, personal data and card details"
+        ],
+        [
+          "p",
+          "Travel files hold passport numbers, dates of birth and family details. Give each agent access only to the data its job needs, keep a log of what it read and did, and follow the data protection law in each country where your customers live. For card payments, PCI DSS rules limit how card data may be handled and stored, which is one more reason to keep payments out of chat and use a secure payment link."
+        ],
+        [
+          "note",
+          "General information, not legal advice. Platform terms and regulations change, so check the official sources and take advice for your markets."
+        ],
+        [
+          "h2",
+          "Example: how an AI agent handles an Umrah enquiry"
+        ],
+        [
+          "p",
+          "Here is how the roles work together on a single enquiry. The names and details are invented to show the flow."
+        ],
+        [
+          "note",
+          "Example data."
+        ],
+        [
+          "flow",
+          [
+            "Message on WhatsApp",
+            "AI asks trip details",
+            "Lead created and assigned",
+            "Package draft prepared",
+            "Consultant approves and sends"
+          ],
+          "One Umrah enquiry, from first message to a reviewed offer."
+        ],
+        [
+          "ol",
+          [
+            [
+              "10:42 pm:",
+              "Customer 01 writes on WhatsApp asking about Umrah in February for a family of four. The office is closed, so the front-desk agent replies, says it is an AI assistant and asks a few questions."
+            ],
+            [
+              "10:45 pm:",
+              "The qualification agent collects the departure city, preferred dates, two adults and two children, and a preference for a hotel close to the Haram."
+            ],
+            [
+              "10:46 pm:",
+              "An automation creates a CRM lead with the source WhatsApp and assigns it to the Umrah team."
+            ],
+            [
+              "10:47 pm:",
+              "The itinerary agent prepares a draft from two matching packages in the system and attaches it to the lead for review."
+            ],
+            [
+              "9:15 am:",
+              "The consultant checks availability and prices, adjusts the hotel, sends the offer and sets a follow-up for two days later."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The customer had an answer within minutes, the consultant started the day with a complete brief and a draft, and no price went out without a person checking it. That is the balance to aim for."
+        ],
+        [
+          "read",
+          "WhatsApp for travel agencies: how to turn chats into bookings",
+          "/blog/whatsapp-for-travel-agencies"
+        ],
+        [
+          "h2",
+          "How to roll out AI agents in 60 days"
+        ],
+        [
+          "p",
+          "Start small, measure and expand. Agencies that switch on every feature at once usually switch most of them off again a month later."
+        ],
+        [
+          "image",
+          "/assets/img/blog/ai-agents-travel-agency-rollout.jpg",
+          "A 60-day plan to roll out AI agents in a travel agency",
+          "A step-by-step plan to put AI agents to work without losing control."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Week 1, pick one job:",
+              "choose the role with the most repetitive work, usually first replies and qualification on one channel."
+            ],
+            [
+              "Week 1, write the content:",
+              "approve the answers the agent may give: hours, documents, payment methods, package inclusions and handover wording."
+            ],
+            [
+              "Week 2, set permissions:",
+              "decide what the agent may do alone, what it drafts and when it hands over, and who receives each handover."
+            ],
+            [
+              "Weeks 3 and 4, test internally:",
+              "let staff send real past enquiries to the agent and correct every weak answer before customers see it."
+            ],
+            [
+              "Weeks 5 and 6, go live in a limited way:",
+              "start after hours or on one channel only, and review conversations every day."
+            ],
+            [
+              "Weeks 7 and 8, measure and expand:",
+              "compare results with your starting point, then add the next role, such as follow-ups or document reading."
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Which AI agent role to start with"
+        ],
+        [
+          "table",
+          [
+            "Your agency",
+            "Start with",
+            "Why"
+          ],
+          [
+            [
+              "Many WhatsApp enquiries",
+              "Front-desk and qualification agents",
+              "Most time goes into first replies and basic questions"
+            ],
+            [
+              "Hajj and Umrah operator",
+              "Document agent",
+              "Passport data entry for large groups takes hours"
+            ],
+            [
+              "Tour and holiday sales",
+              "Itinerary drafting agent",
+              "Consultants rebuild similar proposals every day"
+            ],
+            [
+              "B2B consolidator",
+              "Booking status agent",
+              "Sub-agents ask the same status questions all day"
+            ],
+            [
+              "Small team with lost leads",
+              "Follow-up agent",
+              "Sales slip away between the first reply and the offer"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Choose the role where your team loses the most hours each week. A visible win in the first month makes it much easier to get your staff behind the next step."
+        ],
+        [
+          "h3",
+          "Who should own your AI agents"
+        ],
+        [
+          "p",
+          "Name one person, usually a senior consultant or operations manager, as the owner. They approve content changes, review handovers and failed runs each week and decide when to add a new role. Without an owner, answers go out of date and nobody notices until a customer complains."
+        ],
+        [
+          "read",
+          "Travel agency automation: 15 workflows to automate from enquiry to invoice",
+          "/blog/travel-agency-automation"
+        ],
+        [
+          "h2",
+          "How to measure whether your AI agents are working"
+        ],
+        [
+          "p",
+          "Measure before you start, so you have something to compare with. Use your own numbers from your CRM and inbox reports, and review them monthly."
+        ],
+        [
+          "table",
+          [
+            "Measure",
+            "What it tells you",
+            "Where to find it"
+          ],
+          [
+            [
+              "Time to first reply",
+              "Whether customers wait less, especially after hours",
+              "Inbox and conversation reports"
+            ],
+            [
+              "Leads with complete details",
+              "Whether qualification saves consultant time",
+              "CRM leads by stage"
+            ],
+            [
+              "Lead to booking rate",
+              "Whether faster replies turn into sales",
+              "CRM conversion reports"
+            ],
+            [
+              "Overdue follow-ups",
+              "Whether reminders are being acted on",
+              "CRM follow-up dashboard"
+            ],
+            [
+              "Handover rate",
+              "How often the agent needs a person, and why",
+              "Conversation history"
+            ],
+            [
+              "Failed automation runs",
+              "Whether rules break silently",
+              "Automation report"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Read a sample of conversations every week as well. Numbers tell you whether something changed; transcripts tell you why. Look for wrong answers, awkward wording and handovers that came too late."
+        ],
+        [
+          "h3",
+          "Common mistakes with AI agents"
+        ],
+        [
+          "ul",
+          [
+            [
+              "No approved content:",
+              "an agent without clear source material fills gaps with guesses."
+            ],
+            [
+              "Hiding that it is AI:",
+              "customers feel misled when they find out, and some markets require disclosure."
+            ],
+            [
+              "No handover rule:",
+              "customers get stuck in loops when they want a person."
+            ],
+            [
+              "Too many roles at once:",
+              "problems are harder to find and fix."
+            ],
+            [
+              "Nobody reviewing:",
+              "outdated prices and policies stay in answers for months."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Questions to ask an AI agent vendor"
+        ],
+        [
+          "p",
+          "Many products now call themselves AI agents. Use these questions to see what a vendor's agent can really do in your agency, and ask for a demo with your own enquiries."
+        ],
+        [
+          "image",
+          "/assets/img/blog/ai-agents-travel-agency-checklist.jpg",
+          "Checklist of questions to ask an AI agent vendor for a travel agency",
+          "Questions to ask before you choose AI agents for your agency."
+        ],
+        [
+          "ol",
+          [
+            "Which tasks can the agent do alone, and which only as drafts for approval?",
+            "Does it work from my packages, prices and content, or from general internet knowledge?",
+            "Can I choose the channels, hours and topics where it replies?",
+            "How does it hand a conversation to a person, and with what history?",
+            "Does it create and assign CRM leads automatically?",
+            "Which languages does it support for my customers?",
+            "How does the setup follow WhatsApp's current terms for AI?",
+            "What logs and reports show what the agent did and where it failed?",
+            "Is it part of my travel software, or a separate tool that needs syncing?"
+          ]
+        ],
+        [
+          "p",
+          "The last question matters more than it looks. An agent that lives outside your booking system has to copy data back and forth, and every copy is a chance for errors. An agent inside the system works from the same customers, packages and bookings your team uses."
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP includes AI and automation inside the same system as your CRM, inbox, bookings and accounts. The AI agents and the AI trip planner are part of the Business plan."
+        ],
+        [
+          "ul",
+          [
+            [
+              "AI replies:",
+              "AI can answer common customer questions and collect the destination, dates and number of travellers, only where you switch it on."
+            ],
+            [
+              "Warm handover:",
+              "qualified leads pass to a consultant with the conversation history."
+            ],
+            [
+              "AI trip planner:",
+              "prepares itinerary drafts from the products and content in your account, and a consultant edits and approves them before sending."
+            ],
+            [
+              "Automatic leads:",
+              "CRM settings can create leads from customer enquiries, assign them to staff and send follow-up reminders by email or SMS."
+            ],
+            [
+              "Omnichannel inbox:",
+              "WhatsApp, Facebook Messenger and Instagram in one inbox, with business hours and after-hours automations."
+            ],
+            [
+              "Document Intelligence:",
+              "OCR reads passports, national ID cards and driving licences and proposes form values in Visa, Hotel, Tour and CRM, with staff review before they apply."
+            ],
+            [
+              "Reports:",
+              "conversation reports include an automation report with executed, successful and failed runs."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Language support depends on your setup, so tell us which languages your customers use and we will confirm in the demo. Most agencies go live in 7 to 14 days, and our team helps set up your content, rules and channels."
+        ],
+        [
+          "figure",
+          "plans"
+        ],
+        [
+          "cta",
+          "See AI agents working on your own enquiries",
+          "Book a free demo, bring a few real customer messages and watch how AI replies, qualifies and drafts while your consultants stay in charge."
+        ],
+        [
+          "links",
+          [
+            [
+              "AI Automation",
+              "/features/ai"
+            ],
+            [
+              "Omnichannel Inbox",
+              "/features/omnichannel"
+            ],
+            [
+              "CRM",
+              "/features/crm"
+            ],
+            [
+              "Document Intelligence (OCR)",
+              "/features/document-intelligence"
+            ],
+            [
+              "Tasks & Workflows",
+              "/features/tasks"
+            ],
+            [
+              "Hajj & Umrah",
+              "/features/hajj"
+            ],
+            [
+              "Travel agencies",
+              "/solutions/travel-agencies"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "sources",
+          [
+            [
+              "WhatsApp Business Solution Terms",
+              "https://www.whatsapp.com/legal/business-solution-terms"
+            ],
+            [
+              "Meta for Developers: Pricing policy for AI Providers on the WhatsApp Business Platform",
+              "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers"
+            ],
+            [
+              "WhatsApp Business Policy",
+              "https://business.whatsapp.com/policy"
+            ],
+            [
+              "European Commission: Transparency obligations under Article 50 of the AI Act",
+              "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+            ],
+            [
+              "European Commission: Guidelines on transparency obligations for providers and deployers of AI systems",
+              "https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems"
+            ],
+            [
+              "PCI Security Standards Council: PCI data storage do's and don'ts",
+              "https://listings.pcisecuritystandards.org/pdfs/pci_fs_data_storage.pdf"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "AI agents will not replace a good travel consultant, but they can make sure no customer waits overnight for a first reply and no lead is forgotten. If you want to see how that works with your own packages and channels, book a free demo with TravelSuite ERP."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "An AI agent uses tools and rules, not just a script",
+          "Give each agent one clear job and a handover rule",
+          "Keep prices, tickets, payments and visa advice with people",
+          "Check WhatsApp's AI terms and tell customers they are chatting with AI",
+          "Start with one role, measure, then expand"
+        ],
+        "faqs": [
+          [
+            "What is an AI agent for a travel agency?",
+            "An AI agent is software that combines a language model with tools and rules. It understands customer messages in plain language, takes a defined next step such as collecting trip details or drafting an itinerary, and hands the work to a person when needed. Unlike a simple chatbot, it works inside your systems, such as the CRM and package list, within limits you set."
+          ],
+          [
+            "Can AI agents replace travel consultants?",
+            "No. AI agents are best at the repetitive first part of an enquiry: answering common questions, collecting details and preparing drafts. Consultants still confirm prices and availability, build trust, handle complex trips and solve problems. Agencies get the most value when AI agents give consultants complete, organised leads, so they spend more time selling and less time asking basic questions."
+          ],
+          [
+            "Is it allowed to use AI agents on WhatsApp?",
+            "Meta's WhatsApp Business Solution Terms, updated in January 2026, restrict providers of general-purpose AI assistants on the WhatsApp Business Platform, with limited exceptions. A business using AI to answer questions about its own services is a different use case, but you should read the current terms and policy and confirm with your WhatsApp provider that your setup complies."
+          ],
+          [
+            "Do I have to tell customers they are chatting with AI?",
+            "In the European Union, Article 50 of the AI Act requires people to be told when they interact with an AI system, unless it is obvious, from 2 August 2026. Rules differ in other countries, but telling customers clearly is good practice everywhere. A short opening line that names the AI assistant and explains how to reach a consultant is usually enough."
+          ],
+          [
+            "What should AI agents not do in a travel agency?",
+            "AI agents should not confirm final prices, issue or refund tickets, take payments, give visa or entry decisions, or handle complaints and emergencies on their own. These tasks commit money or legal promises. Let the agent draft and collect information, and keep the final decision with authorised staff. Never let an agent ask for card numbers in a chat."
+          ],
+          [
+            "How long does it take to set up AI agents?",
+            "A focused first agent, such as first replies and qualification on one channel, can be planned, tested and live within a few weeks. The main work is writing approved answers, setting permissions and testing with real past enquiries. Add more roles one at a time after you have measured the first, rather than switching everything on at once."
+          ]
+        ]
+      },
+      "read": 16
+    },
+    {
       "slug": "sabre-api-pricing",
       "cat": "Guides",
       "icon": "i-coins",
@@ -1383,6 +2081,11 @@
           "cta",
           "Want to see these workflows with your own data?",
           "Book a free demo and we will walk through your enquiries, bookings and invoices, and show which steps TravelSuite ERP can automate for you."
+        ],
+        [
+          "read",
+          "AI agents for travel agencies: what they can actually do in 2027",
+          "/blog/ai-agents-travel-agency"
         ],
         [
           "links",
@@ -11786,6 +12489,11 @@
           "read",
           "Travel agency automation: 15 workflows to automate from enquiry to invoice",
           "/blog/travel-agency-automation"
+        ],
+        [
+          "read",
+          "AI agents for travel agencies: what they can actually do in 2027",
+          "/blog/ai-agents-travel-agency"
         ],
         [
           "links",
