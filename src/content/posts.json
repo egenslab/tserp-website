@@ -9,6 +9,652 @@
   ],
   "items": [
     {
+      "slug": "sabre-api-pricing",
+      "cat": "Guides",
+      "icon": "i-coins",
+      "color": "#0e4a7a",
+      "cover": "/assets/img/blog/sabre-api-pricing-guide.jpg",
+      "date": "14 December 2026",
+      "title": "Sabre API price: what it really costs a travel agency in 2027",
+      "seoTitle": "Sabre API price: what a travel agency really pays",
+      "metaDescription": "Sabre API price explained for travel agencies: free sandbox, Sabre fees, integration and hidden costs, how to get a PCC and what to ask before you sign.",
+      "excerpt": "Sabre does not publish a public price list. Here is what makes up the real cost of a Sabre API connection for a travel agency, and what to ask before you sign.",
+      "tags": [
+        "Sabre API",
+        "GDS Pricing",
+        "GDS",
+        "Flight Booking API",
+        "IATA",
+        "Travel Agency Software"
+      ],
+      "body": [
+        [
+          "p",
+          "If you are searching for the Sabre API price, here is the honest answer first: Sabre does not publish a public price list for production API access. Testing in the Sabre developer sandbox is free, but live access depends on a commercial agreement with Sabre, and the total cost for a travel agency is made up of Sabre's own fees plus the cost of building, certifying and running the integration."
+        ],
+        [
+          "p",
+          "This guide explains each part of that cost, what Sabre gives you for free, what you need before Sabre will issue production credentials, the costs most agencies miss and the questions to ask before you sign. It is written for owners and managers of travel agencies, OTAs and B2B consolidators who want a realistic budget, not a sales pitch."
+        ],
+        [
+          "note",
+          "General information based on Sabre's public developer documentation available in December 2026. Sabre's commercial terms are agreed case by case and can change, so confirm every fee with your Sabre account manager."
+        ],
+        [
+          "h2",
+          "How much does the Sabre API cost?"
+        ],
+        [
+          "p",
+          "There is no single Sabre API price, because Sabre agrees commercial terms with each customer. What you pay depends on your business model, your market, the APIs and content you need, your booking volume and whether you connect directly or through a partner. That is why online figures vary so widely: they describe someone else's contract."
+        ],
+        [
+          "p",
+          "It helps to split the Sabre API cost into three buckets. Looking at them separately makes quotes easier to compare and stops one large number from hiding what you are actually paying for."
+        ],
+        [
+          "table",
+          [
+            "Cost bucket",
+            "What it covers",
+            "Who you pay"
+          ],
+          [
+            [
+              "Sabre fees",
+              "Agreement, implementation and usage terms for the APIs",
+              "Sabre"
+            ],
+            [
+              "Integration",
+              "Building, testing and certifying the connection",
+              "Your developers or software vendor"
+            ],
+            [
+              "Running costs",
+              "Hosting, support, upgrades and staff time",
+              "Your vendor, your team or both"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Many agencies budget only for the first bucket and are surprised by the other two. In practice, the integration and running costs often decide whether a direct Sabre connection is worth it for your volume."
+        ],
+        [
+          "h3",
+          "Why online Sabre API price estimates vary so much"
+        ],
+        [
+          "p",
+          "Figures you find online usually mix different things: one quote includes a booking engine, another only Sabre's setup fee, a third a developer's hourly rate. They also come from different markets, years and volumes. Use them as a reminder of which costs exist, never as a budget. The only reliable Sabre API price for your agency is the one in your own written agreement, next to your vendor's written quote."
+        ],
+        [
+          "h2",
+          "What you can use for free: the Sabre developer sandbox"
+        ],
+        [
+          "p",
+          "Sabre offers free test credentials through its developer hub. Anyone can create an account and use those credentials to get a token and call a subset of Sabre's REST APIs. This is the right place to explore the APIs before you talk about money."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Try it Out:",
+              "limited to testing and searching, for a first look at responses."
+            ],
+            [
+              "CERT:",
+              "the certification environment, where customers with Sabre API credentials test full workflows."
+            ],
+            [
+              "PROD:",
+              "the live environment for real bookings, available only under a Sabre agreement."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Free access has limits. Some REST APIs need a Sabre-provisioned account, SOAP APIs require contacting Sabre, and some services, such as certain shopping options, need to be activated by your Sabre account representative. Tokens are also tied to their environment: a token from certification does not work in production."
+        ],
+        [
+          "lp",
+          "What this means for your budget.",
+          "The sandbox costs nothing in fees, but it is not free in time. A developer still needs days or weeks to understand the search, booking and ticketing flows, even before production access is discussed."
+        ],
+        [
+          "h3",
+          "What to test in the sandbox before you talk about price"
+        ],
+        [
+          "ul",
+          [
+            "Search a few of your busiest routes and compare the results with what your staff see today.",
+            "Check how fares, taxes, baggage and fare rules come back in the response.",
+            "Follow a booking from search to a held reservation, as far as the sandbox allows.",
+            "Note which APIs need activation or a provisioned account for your use case.",
+            "Estimate how much development work the full flow would need, including after-sales."
+          ]
+        ],
+        [
+          "p",
+          "These notes turn a vague conversation about the Sabre API price into a specific one. You can show Sabre and your vendor exactly which flows and content you need."
+        ],
+        [
+          "h2",
+          "What makes up Sabre API pricing"
+        ],
+        [
+          "p",
+          "When you ask Sabre and a software vendor for quotes, these are the items to look for. Not every contract has every item, and Sabre may structure its own fees differently for your market."
+        ],
+        [
+          "image",
+          "/assets/img/blog/sabre-api-pricing-costs.jpg",
+          "The main cost components of a Sabre API integration for a travel agency",
+          "The cost items that make up a Sabre API budget for a travel agency."
+        ],
+        [
+          "table",
+          [
+            "Cost item",
+            "What it is",
+            "One-time or ongoing"
+          ],
+          [
+            [
+              "Sabre agreement and API fees",
+              "Commercial terms for using Sabre APIs in production",
+              "Agreed with Sabre"
+            ],
+            [
+              "Implementation fee",
+              "Sabre's setup charge for an API product, where it applies",
+              "Usually one-time"
+            ],
+            [
+              "Usage-based terms",
+              "Charges or targets linked to bookings, segments or transactions",
+              "Ongoing, ask Sabre"
+            ],
+            [
+              "Development",
+              "Building search, booking, ticketing and after-sales flows",
+              "One-time, then changes"
+            ],
+            [
+              "Certification and testing",
+              "Proving the integration works in CERT before going live",
+              "One-time per major change"
+            ],
+            [
+              "Booking software",
+              "Licence for a booking engine, B2B portal or ERP",
+              "One-time or yearly"
+            ],
+            [
+              "Hosting and monitoring",
+              "Servers, logs and alerts for a live connection",
+              "Ongoing"
+            ],
+            [
+              "Upgrades",
+              "Moving to new API versions before old ones are retired",
+              "Ongoing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "As one public example, a sample Sabre API addendum on the Sabre Marketplace shows a one-time implementation fee of USD 1,000 for that API product. Treat it as an illustration of how Sabre lists such fees, not as your price: the items and amounts in your own agreement may differ."
+        ],
+        [
+          "h3",
+          "Sabre's own fees"
+        ],
+        [
+          "p",
+          "These are set in your agreement with Sabre. Depending on your market and account type, they can include a setup or implementation fee for an API product and terms linked to usage, such as bookings or segments. GDS contracts can also include volume targets or incentives. Ask Sabre to list every item in writing, including what happens if your volume is lower or higher than planned."
+        ],
+        [
+          "h3",
+          "Integration costs"
+        ],
+        [
+          "p",
+          "This is the work needed to connect Sabre to your website, B2B portal or counter system. It covers search, pricing, booking, ticketing, after-sales, payment and accounting, plus testing and certification. A developer team building from scratch carries all of it. A ready-made booking system has already built most of these flows, so the cost is mainly configuration and testing with your credentials."
+        ],
+        [
+          "h3",
+          "Running costs"
+        ],
+        [
+          "p",
+          "Once live, the connection needs hosting, monitoring, support and updates. Sabre releases new API versions and retires older ones, so someone has to keep the integration current. Staff time also counts: if tickets do not reach your accounts automatically, the cost shows up every month as manual reconciliation."
+        ],
+        [
+          "h2",
+          "What you need before Sabre gives production access"
+        ],
+        [
+          "p",
+          "Price is only one part of the decision. Sabre's documentation describes a clear path to live access, and each step takes time. Plan for it in your launch date as well as your budget."
+        ],
+        [
+          "image",
+          "/assets/img/blog/sabre-api-pricing-steps.jpg",
+          "Five steps from Sabre sandbox to production API access for a travel agency",
+          "The usual path from free Sabre testing to a live API connection."
+        ],
+        [
+          "flow",
+          [
+            "Test in the sandbox",
+            "Agree commercial terms",
+            "Receive SC Code and PCC",
+            "Certify in CERT",
+            "Go live in PROD"
+          ],
+          "The usual path from free testing to live Sabre API access."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Agree the commercial terms:",
+              "Sabre says you first accept its commercial terms and, depending on your account type, sign the documents before your first order."
+            ],
+            [
+              "Receive your codes:",
+              "your account comes with an SC Code linked to your contract and a PCC (pseudo city code), the identifier for your Sabre workspace."
+            ],
+            [
+              "Get production credentials:",
+              "your Sabre account manager provides the client ID and secret for production, which uses OAuth v3."
+            ],
+            [
+              "Certify your integration:",
+              "test complete workflows in CERT with your own credentials before switching to production."
+            ],
+            [
+              "Go live and monitor:",
+              "switch to production tokens and watch errors, timeouts and ticketing closely in the first weeks."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "You will also need a way to issue tickets. IATA-accredited agencies usually ticket under their own code and settle through BSP. Agencies without accreditation often work through a consolidator or host agency, which changes both the cost and the contract."
+        ],
+        [
+          "read",
+          "IATA accreditation for travel agencies: a step-by-step guide",
+          "/blog/iata-accreditation-travel-agency"
+        ],
+        [
+          "cta",
+          "Planning a Sabre connection for 2027?",
+          "Book a free demo and see how Sabre, other GDSs, NDC and low-cost fares work in one booking system, with every ticket posted to your accounts."
+        ],
+        [
+          "h2",
+          "Hidden costs most agencies miss"
+        ],
+        [
+          "p",
+          "The Sabre API price on paper is rarely the full cost. These items do not always appear in the first quote, but they show up in the first year."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Version upgrades:",
+              "Sabre supports a limited number of versions of each API and retires old ones, so your integration needs regular updates."
+            ],
+            [
+              "Service activation:",
+              "some APIs and options need to be activated for your account, which can add steps and sometimes cost."
+            ],
+            [
+              "After-sales flows:",
+              "reissues, refunds, voids and schedule changes take longer to build than search and booking."
+            ],
+            [
+              "Content beyond the GDS:",
+              "NDC and low-cost carrier content may need separate agreements or connections."
+            ],
+            [
+              "Reconciliation:",
+              "tickets that do not flow into invoices and BSP reports create hours of manual work every month."
+            ],
+            [
+              "Staff training:",
+              "counter staff and sub-agents need to learn the new booking flow."
+            ],
+            [
+              "Card data security:",
+              "if you take card payments, your setup has to meet PCI DSS rules for handling card data."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Ask every vendor which of these items are included in their quote, and which are charged separately or left to your team."
+        ],
+        [
+          "h3",
+          "How to keep Sabre API costs under control"
+        ],
+        [
+          "ul",
+          [
+            "Start with the flows you sell every day and add rarer ones later.",
+            "Use ready-made booking software instead of building common flows yourself.",
+            "Connect with your own PCC so you can change software without changing your Sabre contract.",
+            "Make sure every ticket, refund and debit memo posts to accounts automatically.",
+            "Review your Sabre terms each year against your actual volume.",
+            "Plan API version upgrades before retirement dates, not after."
+          ]
+        ],
+        [
+          "h2",
+          "Direct Sabre API, ready-made software or a consolidator?"
+        ],
+        [
+          "p",
+          "There are three common ways to use Sabre content. Each has a different cost profile, and the cheapest at the start is not always the cheapest over three years."
+        ],
+        [
+          "table",
+          [
+            "Route",
+            "Upfront cost",
+            "Ongoing cost",
+            "Best for"
+          ],
+          [
+            [
+              "Build your own on Sabre APIs",
+              "High: development and certification",
+              "High: upgrades and a technical team",
+              "Large OTAs with developers"
+            ],
+            [
+              "Ready-made booking software",
+              "Medium: licence and setup",
+              "Medium: support and Sabre fees",
+              "Agencies and consolidators that want speed"
+            ],
+            [
+              "Consolidator or partner API",
+              "Low: an agreement with the partner",
+              "Shared margin on each ticket",
+              "Smaller and non-IATA agencies"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Many agencies start with a consolidator, move to ready-made software with their own Sabre credentials as volume grows, and build custom features only where they create a real advantage. Choose software that lets you add or switch suppliers without rebuilding your website or B2B portal."
+        ],
+        [
+          "h3",
+          "A simple way to compare total cost over three years"
+        ],
+        [
+          "ol",
+          [
+            "List every one-time cost: Sabre setup fees, development or setup, certification and training.",
+            "List every yearly cost: software licence or support, hosting, upgrades and Sabre usage terms.",
+            "Add the staff hours you expect to spend on manual work such as reconciliation.",
+            "Multiply the yearly costs by three and add the one-time costs.",
+            "Compare the totals for each route, using the same booking volume for all of them."
+          ]
+        ],
+        [
+          "p",
+          "This simple sum often changes the decision. A route with a low setup fee can cost more over three years if it needs more developer time or manual accounting."
+        ],
+        [
+          "read",
+          "Flight booking API for travel agencies: GDS vs NDC vs LCC compared",
+          "/blog/flight-booking-api-travel-agency"
+        ],
+        [
+          "h2",
+          "Questions to ask before you sign"
+        ],
+        [
+          "p",
+          "Use this checklist with your Sabre account manager and with any software vendor. Ask for answers in writing, so you can compare quotes on the same basis."
+        ],
+        [
+          "image",
+          "/assets/img/blog/sabre-api-pricing-checklist.jpg",
+          "Checklist of questions to ask about Sabre API pricing before signing",
+          "Questions to ask Sabre and your software vendor before you sign."
+        ],
+        [
+          "ol",
+          [
+            "Which Sabre APIs and content are included, and which need separate activation?",
+            "Is there a one-time implementation or setup fee?",
+            "Are there usage-based charges, minimum volumes or segment targets?",
+            "Are incentives available, and what volume do they require?",
+            "Who builds and certifies the integration, and how long does it take?",
+            "Who pays for version upgrades when Sabre retires an API version?",
+            "Can I use my own PCC and credentials in the booking software?",
+            "How do tickets, refunds and debit memos reach my accounts and BSP reports?",
+            "What support is included after go-live, and at what hours?",
+            "What happens to my data and connection if I change software vendor?"
+          ]
+        ],
+        [
+          "p",
+          "Write the answers side by side in one table. Differences in upgrades, support and accounting usually matter more over three years than a small difference in the setup fee."
+        ],
+        [
+          "h3",
+          "Common budgeting mistakes"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Budgeting for search only:",
+              "booking, ticketing and after-sales take most of the work."
+            ],
+            [
+              "Ignoring staff time:",
+              "manual reconciliation and corrections are a real monthly cost."
+            ],
+            [
+              "Forgetting upgrades:",
+              "retired API versions force changes whether you planned them or not."
+            ],
+            [
+              "Signing before testing:",
+              "use the free sandbox to confirm the content and flows you need first."
+            ],
+            [
+              "Locking credentials to a vendor:",
+              "keep your own PCC so you stay free to change software."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Sabre vs Amadeus vs Travelport: is pricing different?"
+        ],
+        [
+          "p",
+          "The three large GDS providers sell to agencies in a similar way: commercial terms are agreed with their account teams for your market, and the same cost buckets apply. The better question is not which GDS is cheapest on paper, but which one carries the airlines your customers fly, supports the servicing you need and fits your accreditation and payment setup."
+        ],
+        [
+          "p",
+          "If your sales are spread across several markets or airline groups, connecting more than one GDS can be worth it. In that case, budget for each contract and make sure your booking system can search them together and fall back to another when one does not respond."
+        ],
+        [
+          "p",
+          "Also check how each GDS handles NDC and low-cost carrier content. Sabre, for example, describes a marketplace that brings traditional, NDC and low-cost carrier content into one workflow. If you need that content, ask whether it is part of your agreement or priced separately."
+        ],
+        [
+          "read",
+          "GDS integration for travel agencies: Amadeus, Sabre, Travelport explained",
+          "/blog/gds-integration-travel-agency"
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP is travel agency software with a flight module that connects Sabre alongside Amadeus, Travelport and Galileo, plus NDC and low-cost carrier content. You use your own Sabre credentials (PCC), so your commercial relationship stays with Sabre."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Multi-GDS search:",
+              "connect one or several GDSs and choose the order they are searched in, with automatic fallback if one does not respond."
+            ],
+            [
+              "Full ticketing flow:",
+              "PNR creation, ticket issue, reissue, void and refund, with time-limit alerts for held bookings."
+            ],
+            [
+              "Accounts built in:",
+              "every ticket creates the invoice and ledger entries, and BSP sales, refunds and ADMs are recorded per airline and billing period."
+            ],
+            [
+              "B2B and B2C:",
+              "sub-agents and online customers book from the same content with agent-wise markup and commission."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "GDS API integrations are part of the Enterprise plan. Sabre and other suppliers charge their own fees under your contract with them, and we quote separately for connecting and maintaining each integration, so you see both costs clearly. If you do not have your own Sabre contract yet, you can start by selling through a consolidator's API and add Sabre later."
+        ],
+        [
+          "p",
+          "Most agencies start selling flights in two to four weeks. The main factor is how quickly your supplier credentials and certification are ready; we handle the setup and training for your team."
+        ],
+        [
+          "figure",
+          "plans"
+        ],
+        [
+          "cta",
+          "Want a clear Sabre budget before you commit?",
+          "Book a free demo and we will walk through your routes, volume and setup, and show what a Sabre connection in TravelSuite ERP would involve."
+        ],
+        [
+          "links",
+          [
+            [
+              "Flight Tickets",
+              "/features/flights"
+            ],
+            [
+              "B2B & B2C Booking",
+              "/features/b2b"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "B2B consolidators",
+              "/solutions/b2b-consolidators"
+            ],
+            [
+              "Online travel agencies",
+              "/solutions/online-travel-agencies"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "sources",
+          [
+            [
+              "Sabre Developer Hub: New to Sabre",
+              "https://developer.sabre.com/product-collection/new-to-sabre"
+            ],
+            [
+              "Sabre Developer Hub: Get a token",
+              "https://developer.sabre.com/guide/get-token/get-token.html"
+            ],
+            [
+              "Sabre Developer Hub: Bargain Finder Max",
+              "https://developer.sabre.com/rest-api/bargain-finder-max"
+            ],
+            [
+              "Sabre Developer Hub: API versioning",
+              "https://beta.developer.sabre.com/guides/travel-agency/api-versioning"
+            ],
+            [
+              "Sabre: Build travel apps on Sabre's developer platform",
+              "https://www.sabre.com/developers/"
+            ],
+            [
+              "Sabre: Mosaic Marketplace for agencies",
+              "https://www.sabre.com/agency-mosaic/"
+            ],
+            [
+              "IATA: Billing and Settlement Plan (BSP)",
+              "https://www.iata.org/en/services/finance/bsp/"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The real Sabre API price is the agreement plus everything it takes to sell, service and reconcile tickets every day. If you want to see that whole picture for your agency before you sign, book a free demo with TravelSuite ERP and bring your current quotes."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Sabre has no public price list for production API access",
+          "The developer sandbox is free, but limited",
+          "Budget for Sabre fees, integration and running costs",
+          "Production needs an agreement, SC Code, PCC and OAuth v3 credentials",
+          "Compare total cost over three years, not the setup fee"
+        ],
+        "faqs": [
+          [
+            "How much does the Sabre API cost?",
+            "Sabre does not publish a fixed public price for production API access. Fees are agreed in a commercial agreement and depend on your business model, market, the APIs and content you need and your booking volume. On top of Sabre's fees, budget for building and certifying the integration, booking software, hosting, support and regular version upgrades. Testing in the Sabre developer sandbox is free."
+          ],
+          [
+            "Is the Sabre API free?",
+            "Testing is free. Sabre gives free test credentials through its developer hub, which let you get a token and call a subset of its REST APIs. Some APIs need a Sabre-provisioned account, and SOAP APIs require contacting Sabre. Using Sabre APIs for live bookings in production requires a commercial agreement with Sabre and production credentials from your account manager."
+          ],
+          [
+            "What is a PCC in Sabre?",
+            "A PCC, or pseudo city code, is the alphanumeric identifier for your agency's workspace in Sabre. It comes with your Sabre account, together with an SC Code linked to your contract. Your PCC determines which Sabre APIs and settings you can use, so booking software should connect with your own PCC and credentials rather than someone else's."
+          ],
+          [
+            "Do I need IATA accreditation to use the Sabre API?",
+            "Not always, but it affects how you issue tickets. IATA-accredited agencies usually ticket under their own code and settle through BSP. Agencies without accreditation often work through a consolidator or host agency that issues tickets for them. Ask Sabre and your partner which setup fits your market before you sign an agreement."
+          ],
+          [
+            "Is it cheaper to build my own Sabre integration?",
+            "Usually only for large OTAs with their own developers. A custom build means paying for development, certification, hosting and every future API version upgrade. Ready-made booking software spreads those costs across many agencies, and a consolidator API has the lowest entry cost but shares the margin. Compare total cost over three years, not just the first invoice."
+          ],
+          [
+            "Is Sabre more expensive than Amadeus or Travelport?",
+            "There is no simple answer, because each GDS agrees commercial terms with agencies for their market. Compare them on the airlines and routes your customers book, servicing features, support and how tickets reach your accounts, not only on fees. Many agencies use more than one GDS and let their booking system search them together."
+          ]
+        ]
+      },
+      "read": 15
+    },
+    {
       "slug": "travel-agency-automation",
       "cat": "AI",
       "icon": "i-bot",
@@ -1370,6 +2016,11 @@
           "cta",
           "Want one search for GDS, NDC and low-cost fares?",
           "Book a free demo and we will show the flight module with your airlines, your markup and your accounts, from search to e-ticket."
+        ],
+        [
+          "read",
+          "Sabre API price: what it really costs a travel agency in 2027",
+          "/blog/sabre-api-pricing"
         ],
         [
           "links",
@@ -7110,6 +7761,11 @@
         [
           "p",
           "GDS API integration is part of the Enterprise plan, which is a tailored contract for consolidators and groups. The flights page notes that most agencies go live with flights in two to four weeks, and the main factor is how quickly supplier credentials and certification are ready."
+        ],
+        [
+          "read",
+          "Sabre API price: what it really costs a travel agency in 2027",
+          "/blog/sabre-api-pricing"
         ],
         [
           "links",
