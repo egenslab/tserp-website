@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { EI_COUNTRIES, EiFeatures, EiOther, EiShowcase, EiStatus, EiSteps, eiCountry } from "@/components/EInvoice";
+import { EI_COUNTRIES, EiCta, EiFeatures, EiHeroCtas, EiOther, EiShowcase, EiSources, EiStatus, EiSteps, eiCountry } from "@/components/EInvoice";
 import { FaqSection, JsonLd, OverviewSection, PageHero } from "@/components/ui";
 import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
 
@@ -20,13 +20,15 @@ export default async function EInvoiceCountryPage({ params }: Props) {
   return (
     <>
       <JsonLd data={[breadcrumbLd([["Home", "/"], ["E-invoicing", "/e-invoicing"], [c.name, null]], path), faqLd(c.faqs)]} />
-      <PageHero crumbs={[["Home", "/"], ["E-invoicing", "/e-invoicing"], [c.name, null]]} title={c.title} lead={c.lead} />
+      <PageHero crumbs={[["Home", "/"], ["E-invoicing", "/e-invoicing"], [c.name, null]]} title={c.title} lead={c.lead}><EiHeroCtas /></PageHero>
       <EiStatus text={c.status} />
       <EiShowcase c={c} />
       <OverviewSection title={c.overviewTitle} paragraphs={c.overview} />
       <EiFeatures c={c} />
       <EiSteps steps={c.steps} eyebrow="How it works" title="What happens to every invoice" />
+      <EiCta />
       <FaqSection faqs={c.faqs} alt />
+      <EiSources c={c} />
       <EiOther c={c} />
     </>
   );

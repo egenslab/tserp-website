@@ -227,7 +227,19 @@
           "Can I issue credit notes?",
           "Yes. Refunds and cancellations are issued as credit notes linked to the original e-invoice, and follow the same clearance or reporting rules."
         ]
-      ]
+      ],
+      "glance": "Tax invoices are cleared by ZATCA; simplified invoices are reported within 24 hours.",
+      "sources": [
+        [
+          "ZATCA: E-Invoicing",
+          "https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx"
+        ],
+        [
+          "ZATCA: Roll-out phases",
+          "https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx"
+        ]
+      ],
+      "guide": "zatca-e-invoicing-travel-agency"
     },
     {
       "slug": "uae",
@@ -405,7 +417,15 @@
         ]
       ],
       "overviewTitle": "How e-invoicing works in the UAE",
-      "status": "We are adding UAE Peppol e-invoicing to TravelSuite ERP ahead of the national roll-out. Business plan customers in the UAE get it as part of setup. Ask our team for the go-live date."
+      "status": "We are adding UAE Peppol e-invoicing to TravelSuite ERP ahead of the national roll-out. Business plan customers in the UAE get it as part of setup. Ask our team for the go-live date.",
+      "glance": "PINT AE e-invoices are exchanged over Peppol through an Accredited Service Provider.",
+      "sources": [
+        [
+          "Ministry of Finance UAE: eInvoicing",
+          "https://mof.gov.ae/en/about-ministry/mof-initiatives/einvoicing/"
+        ]
+      ],
+      "guide": "uae-e-invoicing-travel-agency"
     },
     {
       "slug": "oman",
@@ -582,6 +602,13 @@
         [
           "How are refunds handled?",
           "A refund or cancellation is issued as a credit note linked to the original e-invoice."
+        ]
+      ],
+      "glance": "PINT OM e-invoices are exchanged over Peppol through an accredited provider.",
+      "sources": [
+        [
+          "Oman Tax Authority: Fawtara FAQs",
+          "https://tms.taxoman.gov.om/portal/web/taxportal/fawtara-faqs"
         ]
       ]
     },
@@ -761,6 +788,17 @@
           "Do my customers still get a PDF?",
           "Yes. Customers receive their usual invoice or receipt PDF."
         ]
+      ],
+      "glance": "Signed e-invoices go to the ETA, with e-receipts for B2C sales where required.",
+      "sources": [
+        [
+          "Egyptian Tax Authority",
+          "https://www.eta.gov.eg/en/home"
+        ],
+        [
+          "Egyptian Tax Authority: eInvoicing and eReceipt SDK",
+          "https://sdk.invoicing.eta.gov.eg/"
+        ]
       ]
     },
     {
@@ -938,6 +976,13 @@
         [
           "Do my customers still get a PDF?",
           "Yes. Customers receive the invoice PDF with the JoFotara QR code."
+        ]
+      ],
+      "glance": "Each invoice is approved by JoFotara before it is issued, with a QR code.",
+      "sources": [
+        [
+          "Income and Sales Tax Department, Jordan",
+          "https://istd.gov.jo/Default/En"
         ]
       ]
     },
@@ -1117,6 +1162,13 @@
           "Can I invoice in euros or dollars?",
           "Yes. Foreign currency invoices show the exchange rate and the amounts in Turkish lira."
         ]
+      ],
+      "glance": "e-Fatura for registered buyers and e-Arşiv for everyone else, through GİB.",
+      "sources": [
+        [
+          "Revenue Administration (GİB): e-Belge",
+          "https://ebelge.gib.gov.tr/anasayfa.html"
+        ]
       ]
     },
     {
@@ -1295,7 +1347,15 @@
         ]
       ],
       "overviewTitle": "How e-invoicing works in Malaysia",
-      "status": "We are adding the MyInvois connection to TravelSuite ERP. Business plan customers in Malaysia get it as part of setup. Ask our team for the go-live date."
+      "status": "We are adding the MyInvois connection to TravelSuite ERP. Business plan customers in Malaysia get it as part of setup. Ask our team for the go-live date.",
+      "glance": "Invoices are validated by MyInvois and returned with a unique ID and QR code.",
+      "sources": [
+        [
+          "LHDN: e-Invoice implementation timeline",
+          "https://www.hasil.gov.my/en/e-invois/pelaksanaan-e-invois-di-malaysia/garis-masa-pelaksanaan-e-invois/"
+        ]
+      ],
+      "guide": "myinvois-e-invoicing-travel-agency"
     },
     {
       "slug": "indonesia",
@@ -1472,6 +1532,13 @@
         [
           "Do my customers still get a PDF?",
           "Yes. Customers receive their usual invoice PDF."
+        ]
+      ],
+      "glance": "VAT invoices are prepared for Coretax, with the buyer's tax ID checked.",
+      "sources": [
+        [
+          "Directorate General of Taxes: Shifting tax invoices from e-Faktur to Coretax",
+          "https://pajak.go.id/en/node/113342"
         ]
       ]
     }

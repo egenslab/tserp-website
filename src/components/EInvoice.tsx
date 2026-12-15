@@ -1,6 +1,7 @@
 // E-invoicing pages (/e-invoicing and /e-invoicing/[country]), driven by src/content/einvoice.json.
 import Link from "next/link";
 import data from "@/content/einvoice.json";
+import { POSTS, WA } from "@/lib/content";
 import { Glyph, Icon } from "./ui";
 
 type Step = { icon?: string; title: string; text: string };
@@ -11,6 +12,7 @@ export type EiCountry = {
   providers: { icon: string; name: string; text: string }[]; features: Item[]; steps: Step[];
   mock: { currency: string; rows: string[][]; idLabel: string; id: string; authority: string };
   faqs: [string, string][];
+  glance: string; sources: [string, string][]; guide?: string;
 };
 export const EI_HUB = data.hub as { seoTitle: string; metaDescription: string; title: string; lead: string; status: string; steps: Step[]; faqs: [string, string][] };
 export const EI_COUNTRIES = data.countries as EiCountry[];
@@ -196,6 +198,105 @@ export function EiCallout() {
               </Link>
             ))}
           </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** Buttons under the hero title: book a demo, or ask on WhatsApp for the go-live date. */
+export function EiHeroCtas() {
+  return (
+    <div className="hero-ctas ei-hero-ctas">
+      <Link href="/contact" className="btn btn-lime btn-lg">Book an e-invoicing demo <Icon name="i-arrow" /></Link>
+      <a href={WA} target="_blank" rel="noopener" className="btn btn-ghost-light btn-lg">Ask for your go-live date</a>
+    </div>
+  );
+}
+
+/** Hub table: each country's system and how e-invoices are sent. */
+export function EiGlance() {
+  return (
+    <section className="section ei-glance">
+      <div className="container">
+        <div className="section-head">
+          <span className="eyebrow">At a glance</span>
+          <h2>E-invoicing systems by country</h2>
+          <p>The tax system and the way e-invoices are sent in each country TravelSuite ERP supports.</p>
+        </div>
+        <div className="table-scroll">
+          <table className="ei-glance-table">
+            <thead><tr><th>Country</th><th>System</th><th>How e-invoices are sent</th><th>Guide</th></tr></thead>
+            <tbody>
+              {EI_COUNTRIES.map((c) => (
+                <tr key={c.slug}>
+                  <td><span className="ei-gl-country"><img src={`/assets/img/flags/${c.flag}.svg`} alt="" width={28} height={21} />{c.name}</span></td>
+                  <td><span className="ei-cc-tag">{c.short}</span></td>
+                  <td>{c.glance}</td>
+                  <td><Link href={`/e-invoicing/${c.slug}`} className="ei-gl-link" aria-label={`${c.name}: read the guide`}>Read the guide <Icon name="i-arrow" /></Link></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** Demo band used on the hub and on every country page. */
+export function EiCta() {
+  return (
+    <section className="section ei-cta-sec">
+      <div className="container">
+        <div className="ei-cta">
+          <div>
+            <h2>Get your agency ready for e-invoicing</h2>
+            <p>Book a free demo to see e-invoices created from your bookings, and ask our team for the go-live date for your country.</p>
+          </div>
+          <div className="ei-cta-btns">
+            <Link href="/contact" className="btn btn-lime btn-lg">Book a free demo <Icon name="i-arrow" /></Link>
+            <a href={WA} target="_blank" rel="noopener" className="btn btn-ghost-light btn-lg">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+const postTitle = (slug: string) => POSTS.find((p) => p.slug === slug)?.title;
+
+/** Hub list of the detailed e-invoicing guides on the blog. */
+export function EiGuides() {
+  const guides = EI_COUNTRIES.filter((c) => c.guide && postTitle(c.guide));
+  if (!guides.length) return null;
+  return (
+    <section className="section ei-guides">
+      <div className="container">
+        <p className="ei-other-h">In-depth guides on the blog</p>
+        <div className="ei-guide-list">
+          {guides.map((c) => (
+            <p key={c.slug} className="read-more"><span>{c.name}</span><Link href={`/blog/${c.guide}`}>{postTitle(c.guide!)} <Icon name="i-arrow" /></Link></p>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** Country page: related blog guide, official sources and a review note. */
+export function EiSources({ c }: { c: EiCountry }) {
+  const title = c.guide ? postTitle(c.guide) : undefined;
+  return (
+    <section className="section ei-sources">
+      <div className="container">
+        {title && <p className="read-more"><span>Related guide</span><Link href={`/blog/${c.guide}`}>{title} <Icon name="i-arrow" /></Link></p>}
+        <div className="ei-src-box">
+          <p className="ei-other-h">Official sources</p>
+          <ul>
+            {c.sources.map(([t, u]) => <li key={u}><a href={u} target="_blank" rel="noopener nofollow">{t}</a></li>)}
+          </ul>
+          <p className="ei-src-note">Reviewed in December 2026. Rules and deadlines change, so check the official source or ask our team. General information, not tax advice.</p>
         </div>
       </div>
     </section>
