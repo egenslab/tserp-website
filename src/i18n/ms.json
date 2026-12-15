@@ -10694,5 +10694,14 @@
  "It depends on the supplier's certification process, your commercial agreement and whether your software already supports that supplier. Building from scratch can take months, while configuring a supplier your booking system already supports is mainly credentials, testing and certification. Plan time for contracts, mapping and certification, not only for development, and test with real searches before you switch on sales.": "Ia bergantung pada proses pensijilan pembekal, perjanjian komersial anda dan sama ada perisian anda sudah menyokong pembekal tersebut. Membina dari awal boleh mengambil masa berbulan-bulan, manakala mengkonfigurasi pembekal yang sudah disokong oleh sistem tempahan anda kebanyakannya melibatkan kelayakan, ujian dan pensijilan. Peruntukkan masa untuk kontrak, pemetaan dan pensijilan, bukan hanya untuk pembangunan, dan uji dengan carian sebenar sebelum anda mengaktifkan jualan.",
  "Hotel API": "API hotel",
  "Hotel Booking API": "API tempahan hotel",
- "Load more articles": "Muat lebih banyak artikel"
+ "Load more articles": "Muat lebih banyak artikel",
+ "30-minute online walkthrough": "Panduan dalam talian 30 minit",
+ "A free 30-minute walkthrough with your own services and workflows. No obligation.": "Panduan percuma 30 minit dengan perkhidmatan dan aliran kerja anda sendiri. Tanpa sebarang komitmen.",
+ "Free and no obligation": "Percuma dan tanpa komitmen",
+ "Reply within one business day": "Balasan dalam satu hari bekerja",
+ "Select your country": "Pilih negara anda",
+ "The code follows your country. Type the rest of your number; a leading 0 is removed.": "Kod mengikut negara anda. Taip baki nombor anda; 0 di hadapan akan dibuang.",
+ "WhatsApp number": "Nombor WhatsApp",
+ "Work email": "E-mel kerja",
+ "Enter your name, country, WhatsApp number and a valid email address.": "Masukkan nama, negara, nombor WhatsApp dan alamat e-mel yang sah."
 }

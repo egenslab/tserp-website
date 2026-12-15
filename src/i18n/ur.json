@@ -10694,5 +10694,14 @@
  "It depends on the supplier's certification process, your commercial agreement and whether your software already supports that supplier. Building from scratch can take months, while configuring a supplier your booking system already supports is mainly credentials, testing and certification. Plan time for contracts, mapping and certification, not only for development, and test with real searches before you switch on sales.": "یہ سپلائر کے سرٹیفیکیشن کے عمل، آپ کے تجارتی معاہدے اور اس بات پر منحصر ہے کہ آیا آپ کا سافٹ ویئر پہلے سے اس سپلائر کو سپورٹ کرتا ہے۔ صفر سے بنانے میں مہینے لگ سکتے ہیں، جبکہ ایسے سپلائر کو کنفیگر کرنا جسے آپ کا بکنگ سسٹم پہلے سے سپورٹ کرتا ہو، بنیادی طور پر کریڈینشلز، ٹیسٹنگ اور سرٹیفیکیشن کا کام ہے۔ صرف ڈیولپمنٹ نہیں بلکہ معاہدوں، میپنگ اور سرٹیفیکیشن کے لیے بھی وقت رکھیں، اور سیلز شروع کرنے سے پہلے حقیقی سرچز کے ساتھ ٹیسٹ کریں۔",
  "Hotel API": "ہوٹل API",
  "Hotel Booking API": "ہوٹل بکنگ API",
- "Load more articles": "مزید مضامین لوڈ کریں"
+ "Load more articles": "مزید مضامین لوڈ کریں",
+ "30-minute online walkthrough": "30 منٹ کا آن لائن واک تھرو",
+ "A free 30-minute walkthrough with your own services and workflows. No obligation.": "آپ کی اپنی سروسز اور کام کے طریقے کے ساتھ 30 منٹ کا مفت واک تھرو۔ کوئی پابندی نہیں۔",
+ "Free and no obligation": "مفت اور کوئی پابندی نہیں",
+ "Reply within one business day": "ایک کاروباری دن کے اندر جواب",
+ "Select your country": "اپنا ملک منتخب کریں",
+ "The code follows your country. Type the rest of your number; a leading 0 is removed.": "کوڈ آپ کے ملک کے مطابق آتا ہے۔ اپنا باقی نمبر لکھیں؛ شروع کا 0 ہٹا دیا جاتا ہے۔",
+ "WhatsApp number": "WhatsApp نمبر",
+ "Work email": "دفتری ای میل",
+ "Enter your name, country, WhatsApp number and a valid email address.": "اپنا نام، ملک، WhatsApp نمبر اور درست ای میل ایڈریس درج کریں۔"
 }

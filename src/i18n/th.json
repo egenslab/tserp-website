@@ -10694,5 +10694,14 @@
  "It depends on the supplier's certification process, your commercial agreement and whether your software already supports that supplier. Building from scratch can take months, while configuring a supplier your booking system already supports is mainly credentials, testing and certification. Plan time for contracts, mapping and certification, not only for development, and test with real searches before you switch on sales.": "ขึ้นอยู่กับขั้นตอนการรับรองระบบของซัพพลายเออร์ ข้อตกลงทางการค้า และซอฟต์แวร์ของคุณรองรับซัพพลายเออร์รายนั้นอยู่แล้วหรือไม่ การสร้างตั้งแต่ศูนย์อาจใช้เวลาหลายเดือน ขณะที่การตั้งค่าซัพพลายเออร์ที่ระบบการจองของคุณรองรับอยู่แล้ว ส่วนใหญ่เป็นเรื่องข้อมูลเข้าระบบ การทดสอบ และการรับรองระบบ ควรเผื่อเวลาสำหรับสัญญา การจับคู่ข้อมูล และการรับรองระบบ ไม่ใช่แค่การพัฒนา และทดสอบด้วยการค้นหาจริงก่อนเปิดขาย",
  "Hotel API": "Hotel API",
  "Hotel Booking API": "Hotel Booking API",
- "Load more articles": "โหลดบทความเพิ่มเติม"
+ "Load more articles": "โหลดบทความเพิ่มเติม",
+ "30-minute online walkthrough": "สาธิตออนไลน์ 30 นาที",
+ "A free 30-minute walkthrough with your own services and workflows. No obligation.": "สาธิตฟรี 30 นาทีด้วยบริการและขั้นตอนงานของคุณเอง ไม่มีข้อผูกมัด",
+ "Free and no obligation": "ฟรีและไม่มีข้อผูกมัด",
+ "Reply within one business day": "ตอบกลับภายในหนึ่งวันทำการ",
+ "Select your country": "เลือกประเทศของคุณ",
+ "The code follows your country. Type the rest of your number; a leading 0 is removed.": "รหัสจะเปลี่ยนตามประเทศของคุณ พิมพ์หมายเลขที่เหลือ เลข 0 ด้านหน้าจะถูกตัดออก",
+ "WhatsApp number": "หมายเลข WhatsApp",
+ "Work email": "อีเมลที่ทำงาน",
+ "Enter your name, country, WhatsApp number and a valid email address.": "กรอกชื่อ ประเทศ หมายเลข WhatsApp และอีเมลที่ถูกต้อง"
 }

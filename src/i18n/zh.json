@@ -10694,5 +10694,14 @@
  "It depends on the supplier's certification process, your commercial agreement and whether your software already supports that supplier. Building from scratch can take months, while configuring a supplier your booking system already supports is mainly credentials, testing and certification. Plan time for contracts, mapping and certification, not only for development, and test with real searches before you switch on sales.": "这取决于供应商的认证流程、您的商务协议，以及您的软件是否已支持该供应商。从零开发可能需要数月，而配置预订系统已支持的供应商主要只涉及账号凭据、测试和认证。请为合同、映射和认证预留时间，而不仅仅是开发，并在开放销售前用真实搜索进行测试。",
  "Hotel API": "酒店 API",
  "Hotel Booking API": "酒店预订 API",
- "Load more articles": "加载更多文章"
+ "Load more articles": "加载更多文章",
+ "30-minute online walkthrough": "30 分钟在线演示",
+ "A free 30-minute walkthrough with your own services and workflows. No obligation.": "免费 30 分钟演示，基于您自己的业务和工作流程。无任何义务。",
+ "Free and no obligation": "免费，无任何义务",
+ "Reply within one business day": "一个工作日内回复",
+ "Select your country": "选择您的国家",
+ "The code follows your country. Type the rest of your number; a leading 0 is removed.": "区号随国家自动填写。请输入号码的其余部分；开头的 0 会被去掉。",
+ "WhatsApp number": "WhatsApp 号码",
+ "Work email": "工作邮箱",
+ "Enter your name, country, WhatsApp number and a valid email address.": "请输入您的姓名、国家、WhatsApp 号码和有效的电子邮箱。"
 }

@@ -10694,5 +10694,14 @@
  "It depends on the supplier's certification process, your commercial agreement and whether your software already supports that supplier. Building from scratch can take months, while configuring a supplier your booking system already supports is mainly credentials, testing and certification. Plan time for contracts, mapping and certification, not only for development, and test with real searches before you switch on sales.": "Bu; tedarikçinin sertifikasyon sürecine, ticari sözleşmenize ve yazılımınızın o tedarikçiyi zaten destekleyip desteklemediğine bağlıdır. Sıfırdan geliştirmek aylar sürebilirken, rezervasyon sisteminizin zaten desteklediği bir tedarikçiyi yapılandırmak büyük ölçüde kimlik bilgileri, test ve sertifikasyondan ibarettir. Yalnızca geliştirme için değil; sözleşmeler, eşleştirme ve sertifikasyon için de zaman ayırın ve satışı açmadan önce gerçek aramalarla test edin.",
  "Hotel API": "Otel API'si",
  "Hotel Booking API": "Otel Rezervasyon API'si",
- "Load more articles": "Daha fazla makale yükle"
+ "Load more articles": "Daha fazla makale yükle",
+ "30-minute online walkthrough": "30 dakikalık online tanıtım",
+ "A free 30-minute walkthrough with your own services and workflows. No obligation.": "Kendi hizmetleriniz ve iş akışlarınızla ücretsiz 30 dakikalık tanıtım. Hiçbir yükümlülük yok.",
+ "Free and no obligation": "Ücretsiz ve yükümlülük yok",
+ "Reply within one business day": "Bir iş günü içinde yanıt",
+ "Select your country": "Ülkenizi seçin",
+ "The code follows your country. Type the rest of your number; a leading 0 is removed.": "Kod ülkenize göre gelir. Numaranızın geri kalanını yazın; baştaki 0 kaldırılır.",
+ "WhatsApp number": "WhatsApp numarası",
+ "Work email": "İş e-postası",
+ "Enter your name, country, WhatsApp number and a valid email address.": "Adınızı, ülkenizi, WhatsApp numaranızı ve geçerli bir e-posta adresi girin."
 }

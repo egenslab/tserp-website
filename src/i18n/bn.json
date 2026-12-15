@@ -10764,5 +10764,14 @@
  "It depends on the supplier's certification process, your commercial agreement and whether your software already supports that supplier. Building from scratch can take months, while configuring a supplier your booking system already supports is mainly credentials, testing and certification. Plan time for contracts, mapping and certification, not only for development, and test with real searches before you switch on sales.": "এটি নির্ভর করে সাপ্লায়ারের সার্টিফিকেশন প্রক্রিয়া, আপনার বাণিজ্যিক চুক্তি এবং আপনার সফটওয়্যার আগে থেকেই ওই সাপ্লায়ার সাপোর্ট করে কিনা তার ওপর। শূন্য থেকে তৈরি করতে কয়েক মাস লাগতে পারে, অথচ আপনার বুকিং সিস্টেম আগে থেকেই সাপোর্ট করে এমন সাপ্লায়ার কনফিগার করা মূলত ক্রেডেনশিয়াল, টেস্টিং ও সার্টিফিকেশনের ব্যাপার। শুধু ডেভেলপমেন্ট নয়, চুক্তি, ম্যাপিং ও সার্টিফিকেশনের জন্যও সময় রাখুন, এবং বিক্রি চালুর আগে আসল সার্চ দিয়ে পরীক্ষা করুন।",
  "Hotel API": "হোটেল API",
  "Hotel Booking API": "হোটেল বুকিং API",
- "Load more articles": "আরও আর্টিকেল লোড করুন"
+ "Load more articles": "আরও আর্টিকেল লোড করুন",
+ "30-minute online walkthrough": "৩০ মিনিটের অনলাইন ওয়াকথ্রু",
+ "A free 30-minute walkthrough with your own services and workflows. No obligation.": "আপনার নিজের সার্ভিস ও কাজের ধরন নিয়ে ৩০ মিনিটের ফ্রি ওয়াকথ্রু। কোনো বাধ্যবাধকতা নেই।",
+ "Free and no obligation": "ফ্রি, কোনো বাধ্যবাধকতা নেই",
+ "Reply within one business day": "এক কর্মদিবসের মধ্যে উত্তর",
+ "Select your country": "আপনার দেশ নির্বাচন করুন",
+ "The code follows your country. Type the rest of your number; a leading 0 is removed.": "কোডটি আপনার দেশ অনুযায়ী বসে। নম্বরের বাকি অংশ লিখুন; শুরুর ০ বাদ দেওয়া হবে।",
+ "WhatsApp number": "WhatsApp নম্বর",
+ "Work email": "অফিসের ইমেইল",
+ "Enter your name, country, WhatsApp number and a valid email address.": "আপনার নাম, দেশ, WhatsApp নম্বর ও সঠিক ইমেইল ঠিকানা লিখুন।"
 }

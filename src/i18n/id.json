@@ -10694,5 +10694,14 @@
  "It depends on the supplier's certification process, your commercial agreement and whether your software already supports that supplier. Building from scratch can take months, while configuring a supplier your booking system already supports is mainly credentials, testing and certification. Plan time for contracts, mapping and certification, not only for development, and test with real searches before you switch on sales.": "Tergantung pada proses sertifikasi pemasok, perjanjian komersial Anda, dan apakah software Anda sudah mendukung pemasok tersebut. Membangun dari nol bisa memakan waktu berbulan-bulan, sedangkan mengonfigurasi pemasok yang sudah didukung sistem pemesanan Anda sebagian besar hanya soal kredensial, pengujian, dan sertifikasi. Sediakan waktu untuk kontrak, mapping, dan sertifikasi, bukan hanya pengembangan, dan uji dengan pencarian nyata sebelum Anda membuka penjualan.",
  "Hotel API": "API hotel",
  "Hotel Booking API": "API pemesanan hotel",
- "Load more articles": "Muat artikel lainnya"
+ "Load more articles": "Muat artikel lainnya",
+ "30-minute online walkthrough": "Panduan online 30 menit",
+ "A free 30-minute walkthrough with your own services and workflows. No obligation.": "Panduan gratis 30 menit dengan layanan dan alur kerja Anda sendiri. Tanpa kewajiban.",
+ "Free and no obligation": "Gratis dan tanpa kewajiban",
+ "Reply within one business day": "Balasan dalam satu hari kerja",
+ "Select your country": "Pilih negara Anda",
+ "The code follows your country. Type the rest of your number; a leading 0 is removed.": "Kode mengikuti negara Anda. Ketik sisa nomor Anda; angka 0 di depan akan dihapus.",
+ "WhatsApp number": "Nomor WhatsApp",
+ "Work email": "Email kantor",
+ "Enter your name, country, WhatsApp number and a valid email address.": "Masukkan nama, negara, nomor WhatsApp, dan alamat email yang valid."
 }

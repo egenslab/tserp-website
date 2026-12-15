@@ -10694,5 +10694,14 @@
  "It depends on the supplier's certification process, your commercial agreement and whether your software already supports that supplier. Building from scratch can take months, while configuring a supplier your booking system already supports is mainly credentials, testing and certification. Plan time for contracts, mapping and certification, not only for development, and test with real searches before you switch on sales.": "يعتمد ذلك على إجراءات الاعتماد لدى المورد، واتفاقيتك التجارية، وما إذا كان برنامجك يدعم ذلك المورد بالفعل. قد يستغرق البناء من الصفر شهورًا، بينما يقتصر إعداد مورد يدعمه نظام الحجز لديك أساسًا على بيانات الاعتماد والاختبار والاعتماد. خصّص وقتًا للعقود والمطابقة والاعتماد، لا للتطوير فقط، واختبر بعمليات بحث حقيقية قبل تفعيل المبيعات.",
  "Hotel API": "API الفنادق",
  "Hotel Booking API": "API حجز الفنادق",
- "Load more articles": "تحميل المزيد من المقالات"
+ "Load more articles": "تحميل المزيد من المقالات",
+ "30-minute online walkthrough": "جولة عبر الإنترنت مدتها 30 دقيقة",
+ "A free 30-minute walkthrough with your own services and workflows. No obligation.": "جولة مجانية مدتها 30 دقيقة على خدماتك وسير عملك. دون أي التزام.",
+ "Free and no obligation": "مجاني ودون أي التزام",
+ "Reply within one business day": "رد خلال يوم عمل واحد",
+ "Select your country": "اختر دولتك",
+ "The code follows your country. Type the rest of your number; a leading 0 is removed.": "يتغير الرمز حسب دولتك. اكتب بقية رقمك؛ يُحذف الصفر في البداية.",
+ "WhatsApp number": "رقم WhatsApp",
+ "Work email": "البريد الإلكتروني للعمل",
+ "Enter your name, country, WhatsApp number and a valid email address.": "أدخل اسمك ودولتك ورقم WhatsApp وبريدًا إلكترونيًا صالحًا."
 }
