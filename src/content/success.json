@@ -1,5 +1,38 @@
 [
  {
+  "slug": "careerabroad",
+  "shot": "careerabroad",
+  "url": "careerabroad.net",
+  "website": "https://careerabroad.net/",
+  "type": "Business and study abroad agency",
+  "location": "Egypt",
+  "flag": "eg",
+  "chips": [
+   "Visit visa",
+   "Investment residency",
+   "Study abroad",
+   "Work abroad"
+  ],
+  "metric": "Visit visa, investment residency, study abroad and work abroad on one platform"
+ },
+ {
+  "slug": "flyavro",
+  "shot": "flyavro",
+  "url": "flyavro.com",
+  "website": "https://flyavro.com/",
+  "type": "Tour and travel agency",
+  "location": "Dhaka, Bangladesh",
+  "flag": "bd",
+  "chips": [
+   "Flights",
+   "Hotels",
+   "Visa",
+   "Hajj & Umrah",
+   "Tour packages"
+  ],
+  "metric": "Flights, hotels, visa, Hajj & Umrah and tour packages on one platform"
+ },
+ {
   "slug": "imigo",
   "shot": "imigo",
   "url": "imigo.co.uk",
