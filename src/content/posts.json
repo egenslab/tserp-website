@@ -9,6 +9,686 @@
   ],
   "items": [
     {
+      "slug": "hotel-api-travel-agency",
+      "cat": "Guides",
+      "icon": "i-building",
+      "color": "#0f5b55",
+      "cover": "/assets/img/blog/hotel-api-travel-agency-guide.jpg",
+      "date": "15 December 2026",
+      "title": "Hotel API for travel agencies: how to choose a supplier in 2027",
+      "seoTitle": "Hotel API for travel agencies: how to choose a supplier",
+      "metaDescription": "Hotel API for travel agencies explained: bedbanks vs wholesalers, net rates, 10 criteria to choose a supplier, integration steps and questions to ask.",
+      "excerpt": "Bedbank, wholesaler, OTA partner or direct contract? How hotel APIs work, how pricing works and ten criteria to choose the right hotel supplier for your agency.",
+      "tags": [
+        "Hotel API",
+        "Hotel Booking API",
+        "Bedbank",
+        "Hotel Booking",
+        "B2B Travel",
+        "Travel Agency Software"
+      ],
+      "body": [
+        [
+          "p",
+          "A hotel API for travel agencies is a connection to a hotel supplier that lets your website, B2B portal or counter staff search live rooms, see rates and book in real time, without emailing or calling anyone. Choosing the right supplier matters more than the technology: the supplier decides which hotels you can sell, at what price, under which cancellation rules and with how much support when something goes wrong."
+        ],
+        [
+          "p",
+          "This guide explains the types of hotel suppliers, how hotel API pricing works, ten criteria for choosing a supplier, what the integration process looks like, the technical problems most agencies underestimate and the questions to ask before you sign. It is written for owners and managers of travel agencies, tour operators, Umrah operators and B2B consolidators."
+        ],
+        [
+          "h2",
+          "What is a hotel API for travel agencies?"
+        ],
+        [
+          "p",
+          "A hotel API is a set of web services a supplier offers so that your system can talk to theirs. Your booking software sends a search with a destination, dates, rooms and guest ages, and the supplier returns available hotels, room types, board types, prices and cancellation policies. When the customer chooses, your system checks the rate again, books it and receives a confirmation reference for the voucher."
+        ],
+        [
+          "p",
+          "A typical hotel booking API flow has four steps. The names vary between suppliers, but the logic is the same."
+        ],
+        [
+          "flow",
+          [
+            "Search availability",
+            "Check the rate",
+            "Book the room",
+            "Manage or cancel"
+          ],
+          "The four steps behind almost every hotel booking API."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Availability:",
+              "returns hotels, rooms and prices for the search; it can be large and fast-changing."
+            ],
+            [
+              "Rate check:",
+              "confirms the price and policy of the chosen room just before booking, because rates can change in minutes."
+            ],
+            [
+              "Booking:",
+              "creates the reservation and returns the supplier reference you print on the voucher."
+            ],
+            [
+              "Post-booking:",
+              "retrieves, modifies or cancels the booking, and applies the cancellation fee if a deadline has passed."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Behind these calls sit content services as well: hotel descriptions, photos, facilities and location data. Good content sells rooms, so treat it as part of the supplier choice, not an afterthought."
+        ],
+        [
+          "h2",
+          "Types of hotel suppliers compared"
+        ],
+        [
+          "p",
+          "Hotel API suppliers fall into a few groups. Most agencies end up using more than one, because each type is strong in different places and price ranges."
+        ],
+        [
+          "image",
+          "/assets/img/blog/hotel-api-travel-agency-types.jpg",
+          "Types of hotel API suppliers for travel agencies compared: bedbanks, wholesalers and DMCs, OTA partner programmes and direct contracts",
+          "The main types of hotel supply a travel agency can connect."
+        ],
+        [
+          "table",
+          [
+            "Supplier type",
+            "What you get",
+            "Best for"
+          ],
+          [
+            [
+              "Bedbank",
+              "Large global inventory at net rates through one API",
+              "Agencies selling many destinations"
+            ],
+            [
+              "Wholesaler or DMC",
+              "Regional inventory, often with local contracts and service",
+              "Strong coverage in specific markets"
+            ],
+            [
+              "OTA partner programme",
+              "Retail inventory and content from a large online travel company",
+              "Online agencies focused on B2C sales"
+            ],
+            [
+              "Direct contract",
+              "Rates you negotiate with the hotel, loaded in your own system",
+              "Key hotels, groups and Umrah seasons"
+            ],
+            [
+              "Channel manager or direct connect",
+              "Live rates and availability straight from the hotel's systems",
+              "Agencies with large direct volume"
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Bedbanks"
+        ],
+        [
+          "p",
+          "A bedbank contracts rooms with many hotels and sells them to travel companies through an API. You get wide coverage from one connection and net rates you can mark up. Coverage, prices and service levels differ by region, so compare bedbanks on the destinations you actually sell."
+        ],
+        [
+          "h3",
+          "Wholesalers and DMCs"
+        ],
+        [
+          "p",
+          "Regional wholesalers and destination management companies often have better local contracts, more flexible support and stronger rates in their home markets. Many offer their own API, while smaller ones may send rate sheets that you load into your system instead."
+        ],
+        [
+          "h3",
+          "OTA partner programmes"
+        ],
+        [
+          "p",
+          "Some large online travel companies offer partner APIs. Expedia Group's Rapid API, for example, gives partners lodging content, shopping and booking services, and sets launch requirements partners must meet, such as showing cancellation policies before the traveller confirms. These programmes have their own sign-up process and display rules, so read them before you plan your website."
+        ],
+        [
+          "h3",
+          "Direct contracts"
+        ],
+        [
+          "p",
+          "For hotels you sell often, a direct contract can give better rates, allotments and flexibility. You load the rooms, seasons, meal plans and cancellation rules into your own system and sell them next to API inventory. This is common for Umrah agencies with hotels close to the Haram in Makkah and Madinah."
+        ],
+        [
+          "read",
+          "Flight booking API for travel agencies: GDS vs NDC vs LCC compared",
+          "/blog/flight-booking-api-travel-agency"
+        ],
+        [
+          "h2",
+          "How hotel API pricing works: net rates, commission and markup"
+        ],
+        [
+          "p",
+          "Before comparing suppliers, understand how money moves. Two suppliers can show the same hotel at different prices because they use different rate models, payment terms or fees."
+        ],
+        [
+          "table",
+          [
+            "Rate model",
+            "How it works",
+            "Your income"
+          ],
+          [
+            [
+              "Net rate",
+              "The supplier gives you a cost price and you add a markup",
+              "Your markup on each booking"
+            ],
+            [
+              "Commissionable rate",
+              "You sell at a set price and the supplier pays you a commission",
+              "Commission after the stay or booking"
+            ],
+            [
+              "Retail with service fee",
+              "You sell at the supplier's price and add your own service charge",
+              "Your service fee"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Payment terms matter as much as the rate. Some suppliers want prepayment or a deposit, others give credit limits after a trading history, and some offer pay-at-hotel rates. Ask how you settle, in which currency, and what happens if a booking is cancelled after you have paid."
+        ],
+        [
+          "lp",
+          "Watch the total price.",
+          "Taxes and local fees are shown differently by different suppliers. Some charges are included in the price you pay, others are paid at the hotel. Your website and vouchers must show the customer the right total, or you will deal with complaints at check-in."
+        ],
+        [
+          "h3",
+          "Hotel API costs beyond the room rate"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Integration work:",
+              "building or configuring search, rate check, booking, cancellation and vouchers."
+            ],
+            [
+              "Certification:",
+              "many suppliers test your integration before giving live access."
+            ],
+            [
+              "Mapping:",
+              "matching the same hotel and room types across suppliers and your own contracts."
+            ],
+            [
+              "Hosting and support:",
+              "keeping the connection fast, monitored and up to date."
+            ],
+            [
+              "Payment costs:",
+              "card fees, currency conversion and bank charges on supplier settlements."
+            ]
+          ]
+        ],
+        [
+          "read",
+          "Sabre API price: what it really costs a travel agency in 2027",
+          "/blog/sabre-api-pricing"
+        ],
+        [
+          "h2",
+          "How to choose a hotel API supplier: 10 criteria"
+        ],
+        [
+          "p",
+          "Use these criteria to compare suppliers on the same basis. Score each one for your own markets, not for the supplier's global brochure."
+        ],
+        [
+          "image",
+          "/assets/img/blog/hotel-api-travel-agency-criteria.jpg",
+          "Ten criteria for choosing a hotel API supplier for a travel agency",
+          "Ten things to compare before you choose a hotel API supplier."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Coverage where you sell:",
+              "test the cities, areas and hotel categories your customers book most, including Makkah and Madinah if you sell Umrah."
+            ],
+            [
+              "Rate quality:",
+              "compare prices for the same hotels and dates across suppliers over a few weeks, not on one search."
+            ],
+            [
+              "Content:",
+              "check photos, descriptions, facilities and room names; poor content lowers sales."
+            ],
+            [
+              "Cancellation policies:",
+              "the API should return clear deadlines and fees for every rate, before booking."
+            ],
+            [
+              "Rate check and price changes:",
+              "understand how the supplier confirms prices and what happens when a rate changes at booking."
+            ],
+            [
+              "Payment and credit terms:",
+              "prepayment, deposit or credit, settlement currency and invoice timing."
+            ],
+            [
+              "Speed and reliability:",
+              "search response times during your busy hours, and how the supplier reports outages."
+            ],
+            [
+              "Integration effort:",
+              "documentation quality, test access, certification steps and how often the API changes."
+            ],
+            [
+              "Support:",
+              "who you call for a lost booking at midnight, and in which time zones and languages."
+            ],
+            [
+              "Contract terms:",
+              "minimum volumes, exclusivity, data use and how you can end the agreement."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Put the scores in one table with the supplier names across the top. A supplier that is slightly more expensive but answers support calls quickly and returns clean cancellation data often costs you less over a year."
+        ],
+        [
+          "cta",
+          "Comparing hotel suppliers for 2027?",
+          "Book a free demo and see how bedbank rates and your own hotel contracts appear in one search, with markup, vouchers and supplier payables handled automatically."
+        ],
+        [
+          "h2",
+          "Hotel API integration: from test keys to live bookings"
+        ],
+        [
+          "p",
+          "Most hotel suppliers follow a similar path from first test to live sales. Plan for each step in your timeline, because certification and contracts often take longer than the code."
+        ],
+        [
+          "image",
+          "/assets/img/blog/hotel-api-travel-agency-steps.jpg",
+          "Five steps from hotel API test access to live bookings",
+          "The usual path from hotel API test access to live bookings."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Get test access:",
+              "register on the supplier's developer portal or ask your account manager for test credentials. Hotelbeds, for example, gives evaluation keys with a limited number of requests per day on a test environment that does not create real reservations."
+            ],
+            [
+              "Agree commercial terms:",
+              "sign the agreement that sets your rates, payment terms and live access."
+            ],
+            [
+              "Build and configure:",
+              "connect search, rate check, booking, cancellation, vouchers and accounting in your booking system."
+            ],
+            [
+              "Certify:",
+              "the supplier reviews your workflow, voucher and use of the API before switching on production; Hotelbeds lists areas such as technical setup, workflow, booking confirmation, voucher and content."
+            ],
+            [
+              "Go live and monitor:",
+              "watch failed bookings, price changes and response times closely in the first weeks."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Suppliers also set rules on how you use the API. Common examples are limits on repeated searches, the number of hotels per request and how long to wait for a booking confirmation before treating it as failed. Breaking these rules can slow your access or fail certification, so give your developers the supplier's guidelines from day one."
+        ],
+        [
+          "h3",
+          "Build it yourself or use ready-made software?"
+        ],
+        [
+          "p",
+          "A custom integration gives full control but means paying for development, certification and every future API change for each supplier. Ready-made travel software that already supports the suppliers you need shortens the work to credentials, configuration and testing. Ask any vendor which suppliers they have already connected and certified, and which would be new work."
+        ],
+        [
+          "h2",
+          "The hard parts: mapping, price changes and cancellations"
+        ],
+        [
+          "p",
+          "Search and booking are the easy part of a hotel API. These issues cause most of the problems agencies see after go-live."
+        ],
+        [
+          "h3",
+          "Hotel and room mapping"
+        ],
+        [
+          "p",
+          "Each supplier has its own hotel codes and room names. The same hotel can appear three times in your results, and \"Deluxe Double\" at one supplier can be \"Double Room Superior\" at another. Mapping links these records so customers see one hotel with all its rates. Ask each supplier which codes they provide to help with mapping, and who in your setup maintains the mapping."
+        ],
+        [
+          "h3",
+          "Price changes at booking"
+        ],
+        [
+          "p",
+          "Hotel rates move quickly. A price shown in search may change by the time the customer pays. Your system should run the supplier's rate check, show any change clearly and ask the customer to accept it before booking. Never charge a customer a different amount than the one they confirmed."
+        ],
+        [
+          "h3",
+          "Cancellation deadlines and time zones"
+        ],
+        [
+          "p",
+          "A deadline of \"3 days before arrival\" can mean different things in different time zones. Store the exact deadline from the API, show it on the quote and voucher, and set reminders for your team before free cancellation ends. Most expensive hotel mistakes are missed deadlines."
+        ],
+        [
+          "h3",
+          "On-request bookings and confirmations"
+        ],
+        [
+          "p",
+          "Some rates, especially directly contracted rooms, are confirmed on request rather than instantly. Track these bookings separately, chase the hotel's confirmation and tell the customer clearly that the room is not yet confirmed."
+        ],
+        [
+          "h3",
+          "Card payments and guest data"
+        ],
+        [
+          "p",
+          "Hotel bookings carry guest names, passport details for some destinations and often card payments. If your website or staff handle card data, PCI DSS rules limit how it may be stored, and security codes must never be kept after authorisation. The simplest approach is a secure payment page from your payment provider, so card numbers never pass through chats, emails or your own database."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Duplicate hotels:",
+              "map suppliers to one hotel record before launch."
+            ],
+            [
+              "Wrong totals:",
+              "show taxes and fees paid at the hotel separately."
+            ],
+            [
+              "Missed deadlines:",
+              "remind staff before free cancellation ends."
+            ],
+            [
+              "Lost bookings:",
+              "match every supplier reference to a booking and invoice."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "One hotel supplier or several?"
+        ],
+        [
+          "p",
+          "Starting with one supplier is simpler, but most growing agencies add more over time. The right mix depends on your markets, volume and team."
+        ],
+        [
+          "table",
+          [
+            "Setup",
+            "Strengths",
+            "Watch out for"
+          ],
+          [
+            [
+              "One bedbank",
+              "Fast start, one contract, one integration",
+              "Gaps and weaker rates in some cities"
+            ],
+            [
+              "Several suppliers",
+              "Better coverage and price choice",
+              "Mapping, more contracts and settlements"
+            ],
+            [
+              "Suppliers plus direct contracts",
+              "Best rates on key hotels and groups",
+              "Allotments and contracts to manage yourself"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "A common path is to start with one bedbank for wide coverage, add a regional wholesaler for your strongest markets, and load direct contracts for the hotels you sell every week. Umrah operators often reverse the order: direct Makkah and Madinah contracts come first, and API suppliers fill the gaps."
+        ],
+        [
+          "h3",
+          "How to test a new hotel supplier in two weeks"
+        ],
+        [
+          "ol",
+          [
+            "Pick 20 hotels and five date ranges your customers book most often.",
+            "Search them every day with the new supplier and your current suppliers, and record price and availability.",
+            "Check whether cancellation policies, board types and room names are clear and correct.",
+            "Make a few test bookings in the test environment and review the voucher details.",
+            "Call support with a realistic problem and note how fast and well they answer."
+          ]
+        ],
+        [
+          "p",
+          "Two weeks of simple records tell you more than any sales presentation. They also give you facts to negotiate with, because you can show where the supplier is weaker than others."
+        ],
+        [
+          "read",
+          "How to digitize your Hajj & Umrah agency before the next season",
+          "/blog/digitize-hajj-umrah-agency"
+        ],
+        [
+          "h2",
+          "Questions to ask a hotel API supplier before you sign"
+        ],
+        [
+          "p",
+          "Send these questions to every supplier on your shortlist and ask for written answers. Compare them side by side with your test results."
+        ],
+        [
+          "image",
+          "/assets/img/blog/hotel-api-travel-agency-checklist.jpg",
+          "Checklist of questions to ask a hotel API supplier before signing",
+          "Questions to ask each hotel API supplier before you sign."
+        ],
+        [
+          "ol",
+          [
+            "Which destinations and hotel categories are strongest in your inventory for my markets?",
+            "Are your rates net or commissionable, and which taxes and fees are included?",
+            "What are the payment terms, credit limits and settlement currencies?",
+            "How do you return cancellation policies, and in which time zone are deadlines set?",
+            "What is your rate check process, and how are price changes reported?",
+            "What test access do you give, and what does certification involve?",
+            "Which codes or tools do you provide for hotel and room mapping?",
+            "What usage limits apply to searches and bookings?",
+            "How do I reach support for urgent booking problems, and at what hours?",
+            "What are the minimum volumes, contract length and exit terms?"
+          ]
+        ],
+        [
+          "p",
+          "Answers to the last three questions are often the ones agencies regret not asking. A supplier with great rates but no support when a guest is standing at reception is an expensive choice."
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP is travel agency software with a hotel module that puts your directly contracted hotels and live supplier inventory in one search, so staff, online customers and sub-agents compare every room and rate in a single list."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Suppliers and contracts together:",
+              "connect bedbanks and wholesalers such as Hotelbeds, WebBeds and TBO, or a local supplier's API, with your own contracts and credentials."
+            ],
+            [
+              "Direct contracting:",
+              "load hotels, room types, seasons, allotments, release dates, meal plans, child policies and cancellation rules, with automatic stop-sell when an allotment runs out."
+            ],
+            [
+              "Markup control:",
+              "set markups and discounts per hotel, supplier, market, channel or agent, as a percentage or fixed amount."
+            ],
+            [
+              "Clear policies:",
+              "cancellation deadline, child policy and inclusions are shown before you confirm."
+            ],
+            [
+              "Branded vouchers:",
+              "vouchers and invoices with your logo go to the guest by email or WhatsApp."
+            ],
+            [
+              "Accounts built in:",
+              "every booking creates the supplier payable and posts profit to the booking."
+            ],
+            [
+              "B2B and Umrah:",
+              "sub-agents book from their portal with their own markup, and Haram-area rooms can be allocated to pilgrim groups."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Supplier fees are not included: hotel suppliers charge under your contract with them, and connecting and maintaining each supplier integration is quoted separately. Most agencies go live in 7 to 14 days; supplier connections depend on how quickly your contracts, credentials and certification are ready."
+        ],
+        [
+          "figure",
+          "plans"
+        ],
+        [
+          "cta",
+          "See your hotel contracts and suppliers in one search",
+          "Book a free demo and we will show the hotel module with your destinations, your markup and your vouchers, from search to supplier payment."
+        ],
+        [
+          "links",
+          [
+            [
+              "Hotel Booking",
+              "/features/hotels"
+            ],
+            [
+              "Hajj & Umrah",
+              "/features/hajj"
+            ],
+            [
+              "B2B & B2C Booking",
+              "/features/b2b"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "Invoice & Payment",
+              "/features/invoices"
+            ],
+            [
+              "Tour operators",
+              "/solutions/tour-operators"
+            ],
+            [
+              "B2B consolidators",
+              "/solutions/b2b-consolidators"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "sources",
+          [
+            [
+              "Hotelbeds Developer Portal: Getting started",
+              "https://developer.hotelbeds.com/documentation/getting-started/"
+            ],
+            [
+              "Hotelbeds Developer Portal: Hotels certification process",
+              "https://developer.hotelbeds.com/documentation/hotels/knowledge-base/certification-process/"
+            ],
+            [
+              "Expedia Group: Get started with Rapid API",
+              "https://partner.expediagroup.com/en-us/join-us/rapid-api"
+            ],
+            [
+              "Expedia Group Developer Hub: Lodging API launch requirements",
+              "https://developers.expediagroup.com/rapid/setup/launch-requirements/lodging-launch-reqs"
+            ],
+            [
+              "Expedia Group Developer Hub: About the Shopping API",
+              "https://developers.expediagroup.com/rapid/lodging/shopping/about-shopping-api"
+            ],
+            [
+              "PCI Security Standards Council: PCI data storage do's and don'ts",
+              "https://listings.pcisecuritystandards.org/pdfs/pci_fs_data_storage.pdf"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The best hotel API for your agency is the supplier mix that covers your destinations, pays you fairly and supports your team when a booking goes wrong. If you want to see suppliers and your own contracts working together, book a free demo with TravelSuite ERP and bring a few of your busiest hotels."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "The supplier matters more than the technology",
+          "Bedbanks, wholesalers, OTA partners and direct contracts each have a place",
+          "Compare rates, content, cancellation data and support for your own markets",
+          "Plan for certification, mapping and price changes, not just search",
+          "Most agencies combine API suppliers with direct contracts"
+        ],
+        "faqs": [
+          [
+            "What is a hotel API for a travel agency?",
+            "A hotel API is a connection to a hotel supplier that lets your website, B2B portal or staff search live hotel availability, check rates and book rooms in real time. The supplier returns hotels, room types, prices and cancellation policies, and your system creates the booking and voucher. Common suppliers are bedbanks, wholesalers, OTA partner programmes and hotels connected directly."
+          ],
+          [
+            "What is the difference between a bedbank and a wholesaler?",
+            "A bedbank contracts rooms with many hotels worldwide and sells them to travel companies through one API, usually at net rates. A wholesaler or DMC often focuses on a region, with local contracts and service. Bedbanks give wide coverage from one connection, while regional suppliers can be stronger in their home markets. Many agencies use both."
+          ],
+          [
+            "How much does a hotel API cost?",
+            "Many suppliers do not charge for the API itself and earn from the rates they sell, but terms vary. Your costs include integration work, certification, hosting, support, mapping and payment fees, plus any fees in your supplier contract. Compare suppliers on total cost and rate quality for your markets, and ask each one for its terms in writing."
+          ],
+          [
+            "Do I need IATA accreditation to use a hotel API?",
+            "Not usually. Hotel suppliers set their own requirements, which are separate from airline ticketing accreditation. They usually ask about your company registration, trading history, markets and expected volume, and may ask for a deposit or prepayment before giving credit. Check each supplier's requirements during your first conversation, and ask what changes as your volume grows."
+          ],
+          [
+            "Should I use one hotel supplier or several?",
+            "Starting with one supplier is simpler, but several suppliers give better coverage and price choice. Most growing agencies start with one bedbank, add a regional supplier for their strongest markets and load direct contracts for the hotels they sell most. Using several suppliers works best when your system maps duplicate hotels into one record."
+          ],
+          [
+            "How long does hotel API integration take?",
+            "It depends on the supplier's certification process, your commercial agreement and whether your software already supports that supplier. Building from scratch can take months, while configuring a supplier your booking system already supports is mainly credentials, testing and certification. Plan time for contracts, mapping and certification, not only for development, and test with real searches before you switch on sales."
+          ]
+        ]
+      },
+      "read": 15
+    },
+    {
       "slug": "ai-agents-travel-agency",
       "cat": "AI",
       "icon": "i-bot",
@@ -2724,6 +3404,11 @@
           "read",
           "Sabre API price: what it really costs a travel agency in 2027",
           "/blog/sabre-api-pricing"
+        ],
+        [
+          "read",
+          "Hotel API for travel agencies: how to choose a supplier in 2027",
+          "/blog/hotel-api-travel-agency"
         ],
         [
           "links",
@@ -9940,6 +10625,11 @@
         [
           "p",
           "TravelSuite ERP includes a Hajj and Umrah module alongside visa, transport, hotels, flights, CRM, invoices, vendors and finance, so the pilgrim's file, the package, the group and the accounts are in one place. Hajj and Umrah operators usually start on the Business plan, which adds B2B agents with commission and payouts. You can see the current plans and prices on our pricing page."
+        ],
+        [
+          "read",
+          "Hotel API for travel agencies: how to choose a supplier in 2027",
+          "/blog/hotel-api-travel-agency"
         ],
         [
           "links",

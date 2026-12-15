@@ -819,6 +819,7 @@ a.module:hover h3 { color: var(--lime); }
 .blog-filter button { border: 1.5px solid var(--line); background: var(--white); border-radius: 999px; padding: .5em 1.1em; font-family: inherit; font-weight: 600; font-size: .9rem; color: var(--text); cursor: pointer; }
 .blog-filter button:hover { border-color: var(--forest); }
 .blog-filter button.active { background: var(--forest); border-color: var(--forest); color: var(--white); }
+.blog-more { display: flex; justify-content: center; margin-top: 36px; }
 .post-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .post-card { background: var(--white); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; transition: box-shadow .2s, transform .2s; }
 .post-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-3px); }
