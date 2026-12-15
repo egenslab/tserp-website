@@ -9,6 +9,657 @@
   ],
   "items": [
     {
+      "slug": "amadeus-api-pricing",
+      "cat": "Guides",
+      "icon": "i-coins",
+      "color": "#1b3f8b",
+      "cover": "/assets/img/blog/amadeus-api-pricing-guide.jpg",
+      "date": "15 December 2026",
+      "title": "Amadeus API pricing in 2027: what travel agencies really pay",
+      "seoTitle": "Amadeus API pricing: what travel agencies really pay",
+      "metaDescription": "Amadeus API pricing after Self-Service closed in 2026: Enterprise fees, integration and hidden costs, access routes and what to ask before you sign.",
+      "excerpt": "Amadeus closed its pay-as-you-go Self-Service APIs in July 2026. Here is what an Amadeus connection really costs a travel agency now, and what to ask before you sign.",
+      "tags": [
+        "Amadeus API",
+        "GDS Pricing",
+        "GDS",
+        "Flight Booking API",
+        "IATA",
+        "Travel Agency Software"
+      ],
+      "body": [
+        [
+          "p",
+          "If you are searching for Amadeus API pricing, the most important fact is recent: Amadeus closed its pay-as-you-go Self-Service API portal on 17 July 2026. Amadeus says its Enterprise Portal and Enterprise APIs remain available, but those are sold through a commercial agreement, not a public price list. So the real cost of Amadeus API access for a travel agency now depends on the deal you agree with Amadeus, plus the cost of building, certifying and running the connection."
+        ],
+        [
+          "p",
+          "This guide explains what changed, what makes up Amadeus API pricing today, the routes a travel agency can take to sell Amadeus content, what you need before you can issue tickets and the questions to ask before you sign. It is written for owners and managers of travel agencies, Hajj and Umrah operators and B2B consolidators who want a realistic budget, not a sales pitch."
+        ],
+        [
+          "note",
+          "General information based on Amadeus's public pages available in December 2026. Amadeus agrees terms with each customer, so always confirm prices and conditions with Amadeus in writing."
+        ],
+        [
+          "h2",
+          "What happened to Amadeus Self-Service API pricing?"
+        ],
+        [
+          "p",
+          "For several years, Amadeus for Developers offered two kinds of access. Self-Service APIs were modern REST APIs that anyone could try with a free test key, and Enterprise APIs were a larger catalogue for established travel companies. Self-Service was popular with start-ups and small agencies because its pricing was simple."
+        ],
+        [
+          "p",
+          "Under the old Self-Service model, each API had a free monthly request quota in test and production. Calls above the quota were billed per request at rates listed on Amadeus's pricing page, and moving to production meant signing a contract and adding billing details. That model is the source of most Amadeus API prices you still find in old articles and forum posts."
+        ],
+        [
+          "p",
+          "In 2026 Amadeus decommissioned the Self-Service portal. The Amadeus for Developers website now states that it serves the Amadeus Enterprise API Portal only. If you read a price per API call online today, it almost certainly refers to the closed Self-Service programme, not to what you would pay now."
+        ],
+        [
+          "table",
+          [
+            "Topic",
+            "Self-Service (closed July 2026)",
+            "Enterprise APIs (available)"
+          ],
+          [
+            [
+              "Access",
+              "Open sign-up with a free test key",
+              "By request, for companies in the travel industry"
+            ],
+            [
+              "Pricing",
+              "Free monthly quota, then pay per call",
+              "Agreed in a commercial agreement"
+            ],
+            [
+              "Catalogue",
+              "A selected set of REST APIs",
+              "A much larger catalogue, including SOAP services"
+            ],
+            [
+              "Support",
+              "Self-help and documentation",
+              "Account management and tailored support"
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "What this means for your budget.",
+          "There is no longer a public Amadeus API price you can plug into a spreadsheet. Treat any number you find online as a rough reference at best, and plan to get a written quote from Amadeus for your own market, volume and content."
+        ],
+        [
+          "h2",
+          "How Amadeus API pricing works today"
+        ],
+        [
+          "p",
+          "Amadeus describes its Enterprise APIs as technology and support for companies already active in travel, with access granted on request. In practice, the cost of an Amadeus connection is set by your agreement with Amadeus and by everything you build around it. It helps to split Amadeus API pricing into three buckets."
+        ],
+        [
+          "image",
+          "/assets/img/blog/amadeus-api-pricing-costs.jpg",
+          "Amadeus API pricing for travel agencies split into Amadeus fees, integration costs and running costs",
+          "The three buckets that make up the real cost of an Amadeus connection."
+        ],
+        [
+          "table",
+          [
+            "Cost bucket",
+            "What it covers",
+            "Who you pay"
+          ],
+          [
+            [
+              "Amadeus fees",
+              "Access, content and usage terms in your Amadeus agreement",
+              "Amadeus or its local partner"
+            ],
+            [
+              "Integration",
+              "Building, configuring and certifying the connection",
+              "Your developers or software vendor"
+            ],
+            [
+              "Running costs",
+              "Hosting, monitoring, support, upgrades and staff time",
+              "Your team, vendor and hosting provider"
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Amadeus fees"
+        ],
+        [
+          "p",
+          "These are the items in your agreement with Amadeus. Depending on your market and business model, they can include a setup or access fee, fees linked to bookings or transactions, charges for specific APIs or content and conditions on volume. Amadeus works through local organisations in many countries, so the person you speak to and the terms you get can differ between markets."
+        ],
+        [
+          "p",
+          "Ask for every fee in writing, with how it is calculated and when it is charged. If a fee depends on volume, ask what happens if you sell less than expected in your first year."
+        ],
+        [
+          "h3",
+          "Integration costs"
+        ],
+        [
+          "p",
+          "This is the work to connect Amadeus to your website, B2B portal and back office. It covers search, pricing, booking, ticketing, changes and refunds, plus error handling and testing. Building this yourself takes experienced developers and months of work. Using booking software that already supports Amadeus turns most of it into configuration, credentials and certification."
+        ],
+        [
+          "h3",
+          "Running costs"
+        ],
+        [
+          "p",
+          "Once you are live, the connection needs hosting, monitoring, support and regular updates. Amadeus, like every large supplier, changes and retires API versions over time. Someone has to plan and test those changes, and that time has a cost even when nobody sends you an invoice for it."
+        ],
+        [
+          "h3",
+          "Why online Amadeus API prices vary so much"
+        ],
+        [
+          "p",
+          "Figures you find online usually mix different things. Some are old Self-Service per-call rates, some are quotes for a complete booking engine, and others include development, hosting or a consolidator's margin. None of them is wrong in its own context, but none of them is your price."
+        ],
+        [
+          "p",
+          "Your own Amadeus API cost depends on your country, your business model, the content you need, your booking volume and how you plan to issue tickets. Two agencies in the same city can receive different quotes, so compare offers on the same scope before you decide which one is cheaper."
+        ],
+        [
+          "read",
+          "Sabre API price: what it really costs a travel agency in 2027",
+          "/blog/sabre-api-pricing"
+        ],
+        [
+          "h2",
+          "Ways a travel agency can sell Amadeus content"
+        ],
+        [
+          "p",
+          "You do not need a direct Amadeus API agreement to sell flights that come from Amadeus. There are four common routes, each with a different cost profile and level of control."
+        ],
+        [
+          "image",
+          "/assets/img/blog/amadeus-api-pricing-routes.jpg",
+          "Four routes for a travel agency to access Amadeus content: Enterprise APIs, Quick-Connect, software with your own Amadeus office and a consolidator",
+          "Four ways a travel agency can sell Amadeus content."
+        ],
+        [
+          "table",
+          [
+            "Route",
+            "Upfront cost",
+            "Control",
+            "Best for"
+          ],
+          [
+            [
+              "Amadeus Enterprise APIs",
+              "Highest: agreement, build and certification",
+              "Full control of the flow",
+              "Large agencies and OTAs with developers"
+            ],
+            [
+              "Amadeus Quick-Connect",
+              "Medium: agreement and a shorter build",
+              "Good control of air shopping and booking",
+              "Agencies building their own booking engine"
+            ],
+            [
+              "Booking software with your own Amadeus office",
+              "Lower: setup and configuration",
+              "Your Amadeus contract, ready-made flows",
+              "Agencies that want to sell fast"
+            ],
+            [
+              "Consolidator or aggregator API",
+              "Lowest: usually no GDS agreement",
+              "Less control, shared margins",
+              "New agencies and smaller volumes"
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Amadeus Enterprise APIs"
+        ],
+        [
+          "p",
+          "The Enterprise catalogue covers air shopping, booking, ticketing, PNR management and much more. Amadeus's own guidance for a flight booking follows a clear order: search for offers, confirm the price and availability, then create the order. Amadeus also notes that an application that books air tickets must be able to issue tickets, which is covered in the next section."
+        ],
+        [
+          "h3",
+          "Amadeus Quick-Connect"
+        ],
+        [
+          "p",
+          "Amadeus Quick-Connect is a product for travel sellers that provides flight offers through one end-to-end API. Amadeus describes it as giving access to content from over 500 airlines, with ancillary services and a range of fare types, and says integration takes about four to six weeks. Amadeus also offers a Quick Connect API for hotels, described as a single REST and JSON API covering more than two million hotels."
+        ],
+        [
+          "h3",
+          "Booking software with your own Amadeus office"
+        ],
+        [
+          "p",
+          "Many agencies already have an Amadeus office ID and use Amadeus Selling Platform at the counter. Travel agency software that supports Amadeus lets you connect that office to your website, B2B portal and accounts. You keep your own commercial relationship with Amadeus, and the software vendor handles most of the build."
+        ],
+        [
+          "h3",
+          "Consolidator or aggregator API"
+        ],
+        [
+          "p",
+          "If you do not have your own Amadeus agreement or IATA accreditation yet, a consolidator or flight aggregator can give you access to GDS content and ticketing under their arrangement. It is the cheapest way to start, but the consolidator takes a share of the margin and you depend on their service. Many agencies start this way and add a direct Amadeus connection when their volume grows."
+        ],
+        [
+          "read",
+          "Flight booking API for travel agencies: GDS vs NDC vs LCC compared",
+          "/blog/flight-booking-api-travel-agency"
+        ],
+        [
+          "h2",
+          "What you need before you can issue Amadeus tickets"
+        ],
+        [
+          "p",
+          "Price is only one part of the decision. To sell Amadeus flights to customers, you need commercial access, a way to issue tickets and a tested connection. Plan each step, because the slowest one sets your go-live date."
+        ],
+        [
+          "image",
+          "/assets/img/blog/amadeus-api-pricing-steps.jpg",
+          "Steps from first contact with Amadeus to live ticketing for a travel agency",
+          "The path from first contact with Amadeus to live ticketing."
+        ],
+        [
+          "flow",
+          [
+            "Contact Amadeus",
+            "Agree commercial terms",
+            "Receive office and credentials",
+            "Build and test",
+            "Certify and go live"
+          ],
+          "The usual path to live Amadeus bookings."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Contact Amadeus:",
+              "request Enterprise access or speak to your local Amadeus office about your business model, markets and volume."
+            ],
+            [
+              "Agree commercial terms:",
+              "sign the agreement that sets fees, content and usage conditions."
+            ],
+            [
+              "Receive your office and credentials:",
+              "get the Amadeus office ID and API credentials your system will use, and store them like passwords."
+            ],
+            [
+              "Build and test:",
+              "connect search, pricing, booking, ticketing, changes and refunds, and test real routes in the test environment."
+            ],
+            [
+              "Certify and go live:",
+              "complete any checks Amadeus requires, switch to production and monitor the first weeks closely."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Ticketing is the step agencies most often forget. IATA-accredited agencies usually issue tickets under their own accreditation and settle through IATA's Billing and Settlement Plan (BSP). Agencies without accreditation usually issue through a consolidator. Amadeus's ticketing documentation describes issuing tickets for full-service carriers from an existing booking, which is why your ticketing setup must be ready before launch."
+        ],
+        [
+          "h3",
+          "What to prepare before you contact Amadeus"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Your business model:",
+              "B2C website, B2B portal for sub-agents, counter sales or a mix of these."
+            ],
+            [
+              "Your markets and routes:",
+              "the countries you sell from and the routes and airlines you sell most."
+            ],
+            [
+              "Your expected volume:",
+              "a realistic monthly estimate of searches, bookings and tickets for the first year."
+            ],
+            [
+              "Your ticketing route:",
+              "your IATA accreditation details, or the consolidator you plan to ticket through."
+            ],
+            [
+              "Your software plan:",
+              "whether you will build in-house, use Quick-Connect or connect ready-made booking software."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Clear answers to these points make the first conversation shorter and the quote more accurate. They also show Amadeus that you have a real plan, which helps when you ask for better terms."
+        ],
+        [
+          "read",
+          "IATA accreditation for travel agencies: a step-by-step guide",
+          "/blog/iata-accreditation-travel-agency"
+        ],
+        [
+          "cta",
+          "Planning an Amadeus connection for 2027?",
+          "Book a free demo and we will look at your routes, volume and current setup, and show what connecting your Amadeus office to TravelSuite ERP would involve."
+        ],
+        [
+          "h2",
+          "Hidden costs in Amadeus API pricing"
+        ],
+        [
+          "p",
+          "The Amadeus API price in your agreement is rarely the full cost. These items often appear only after you go live, so ask about each one before you sign."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Version changes:",
+              "APIs are updated and older versions are retired, so your integration needs regular work."
+            ],
+            [
+              "Look-to-book conditions:",
+              "some agreements link searches to bookings, so heavy search traffic with few bookings can cost more."
+            ],
+            [
+              "Content activation:",
+              "NDC content, ancillaries or extra services may need separate activation and testing."
+            ],
+            [
+              "After-sales work:",
+              "reissues, voids, refunds and schedule changes take more effort than the first booking."
+            ],
+            [
+              "Accounting and reconciliation:",
+              "every ticket must reach your invoices, ledgers and BSP reports, or your finance team does it by hand."
+            ],
+            [
+              "Staff training:",
+              "your team needs time to learn new screens, rules and exceptions."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "None of these items is a reason to avoid Amadeus. They are reasons to compare quotes on total cost, not on the first number you see."
+        ],
+        [
+          "h3",
+          "How to keep Amadeus API costs under control"
+        ],
+        [
+          "ul",
+          [
+            "Start with the flows you sell every day and add rarer ones later.",
+            "Use booking software that already supports Amadeus instead of building every flow yourself.",
+            "Cache and limit searches sensibly, so your search traffic matches your real booking volume.",
+            "Connect tickets to accounts from day one, so reconciliation does not become a hidden cost.",
+            "Review your agreement each year against your actual volume and routes."
+          ]
+        ],
+        [
+          "h2",
+          "Amadeus API pricing compared with Sabre and Travelport"
+        ],
+        [
+          "p",
+          "The three large GDS providers sell to travel agencies in a similar way. Production access is agreed in a commercial contract, terms vary by market and volume, and none of them publishes a simple public price list for agency API access. The difference after July 2026 is that Amadeus no longer has an open pay-as-you-go programme for small developers, while Sabre still offers free test credentials through its developer hub."
+        ],
+        [
+          "p",
+          "Your choice should depend on the content and service you get in your markets, not only on fees. Look at which GDS your consolidators, airlines and staff already use, how each one handles NDC and low-cost carrier content and how strong local support is in your country."
+        ],
+        [
+          "p",
+          "If you sell in several markets or work with many airline groups, connecting more than one GDS can improve coverage and prices. It also adds agreements, credentials and upgrades to manage, so it makes most sense once your volume justifies it."
+        ],
+        [
+          "read",
+          "GDS integration for travel agencies: Amadeus, Sabre, Travelport explained",
+          "/blog/gds-integration-travel-agency"
+        ],
+        [
+          "h2",
+          "Questions to ask Amadeus and your software vendor"
+        ],
+        [
+          "p",
+          "Use this checklist in your conversations with Amadeus and with any software vendor. Ask for the answers in writing, so you can compare quotes side by side."
+        ],
+        [
+          "image",
+          "/assets/img/blog/amadeus-api-pricing-checklist.jpg",
+          "Checklist of questions a travel agency should ask about Amadeus API pricing before signing",
+          "Questions to ask before you sign an Amadeus agreement."
+        ],
+        [
+          "ol",
+          [
+            "Which Amadeus APIs and content are included, and which need separate activation?",
+            "What are the setup, access and usage fees, and how is each one calculated?",
+            "Are there minimum volumes, look-to-book conditions or penalties?",
+            "How do test access and certification work, and how long do they usually take?",
+            "Who handles API version changes, and is that work included in the price?",
+            "How are tickets issued: under our own IATA accreditation or through a consolidator?",
+            "How do bookings, refunds and reissues reach our accounts and BSP reports?",
+            "What support do we get, in which time zone and in which language?",
+            "What are the contract length, renewal and exit terms?"
+          ]
+        ],
+        [
+          "p",
+          "Write the answers in one table for each option. Differences in upgrades, support and accounting often matter more over three years than the setup fee."
+        ],
+        [
+          "h3",
+          "A simple three-year cost comparison"
+        ],
+        [
+          "ol",
+          [
+            "List every one-time cost: Amadeus setup fees, development or software setup, certification and training.",
+            "List every monthly cost: Amadeus fees, software subscription, hosting and support.",
+            "Estimate usage-based fees from your expected bookings and searches.",
+            "Add staff time for upgrades, after-sales work and reconciliation.",
+            "Multiply the monthly costs by 36 and add the one-time costs for each option."
+          ]
+        ],
+        [
+          "p",
+          "This simple sum often changes the decision. A route with a low setup fee can cost more over three years than one with a higher setup fee and lower running costs."
+        ],
+        [
+          "h3",
+          "Common budgeting mistakes"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Using old Self-Service prices:",
+              "those per-call rates belonged to a programme that has closed."
+            ],
+            [
+              "Budgeting for search only:",
+              "booking, ticketing and after-sales take most of the work."
+            ],
+            [
+              "Ignoring accounting:",
+              "unreconciled tickets cost money every month."
+            ],
+            [
+              "Forgetting ticketing:",
+              "without accreditation or a consolidator, you cannot issue tickets."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP is travel agency software with a flight module that connects Amadeus alongside Sabre, Travelport and Galileo, plus airline NDC APIs, low-cost carriers and aggregators such as Duffel or TBO. You use your own supplier credentials, including your Amadeus office ID, so your commercial relationship stays with Amadeus."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Multi-GDS search:",
+              "connect one or several GDSs and choose the order they are searched in, with automatic fallback if one does not respond."
+            ],
+            [
+              "Full ticketing flow:",
+              "PNR creation, ticket issue, reissue, void and refund, with time-limit alerts for held bookings."
+            ],
+            [
+              "Accounts built in:",
+              "every ticket creates the invoice and ledger entries, and BSP sales, refunds and ADMs are recorded per airline and billing period."
+            ],
+            [
+              "B2B and B2C:",
+              "sub-agents and online customers book from the same content with agent-wise markup and commission."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "GDS API integrations are part of the Enterprise plan. Amadeus and other suppliers charge their own fees under your contract with them, and we quote separately for connecting and maintaining each integration, so you see both costs clearly. If you do not have your own Amadeus agreement yet, you can start by selling through a consolidator or aggregator and add Amadeus later."
+        ],
+        [
+          "p",
+          "Most agencies start selling flights in two to four weeks. The main factor is how quickly your supplier credentials and certification are ready; we handle the setup and training for your team."
+        ],
+        [
+          "figure",
+          "plans"
+        ],
+        [
+          "cta",
+          "Want a clear Amadeus budget before you commit?",
+          "Book a free demo and bring your Amadeus quote. We will show how your bookings, tickets and accounts would run in TravelSuite ERP."
+        ],
+        [
+          "links",
+          [
+            [
+              "Flight Tickets",
+              "/features/flights"
+            ],
+            [
+              "B2B & B2C Booking",
+              "/features/b2b"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "B2B consolidators",
+              "/solutions/b2b-consolidators"
+            ],
+            [
+              "Online travel agencies",
+              "/solutions/online-travel-agencies"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "sources",
+          [
+            [
+              "Amadeus: South East Travel joins forces with Amadeus (Self-Service decommissioning)",
+              "https://amadeus.com/en/newsroom/press-releases/southeast-travel-joins-forces-with-amadeus-through-strategic-partnership"
+            ],
+            [
+              "Amadeus for Developers: Self-Service vs Enterprise",
+              "https://developers.amadeus.com/faqApi?category=Self-Service+vs+Enterprise"
+            ],
+            [
+              "Amadeus for Developers: FAQ",
+              "https://developers.amadeus.com/faq"
+            ],
+            [
+              "Amadeus for Developers: Air Ticketing APIs",
+              "https://developers.amadeus.com/enterprise/category/air/api/ticketing"
+            ],
+            [
+              "Amadeus: Quick-Connect",
+              "https://amadeus.com/en/travel-sellers/products/quick-connect"
+            ],
+            [
+              "Amadeus: Hotels Quick Connect sales sheet",
+              "https://amadeus.com/documents/products/travel-sellers/hotel-content/amadeus-hotels-quick-connect-sales-sheet.pdf"
+            ],
+            [
+              "IATA: Billing and Settlement Plan (BSP)",
+              "https://www.iata.org/en/services/finance/bsp/"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Real Amadeus API pricing is the agreement plus everything it takes to sell, service and reconcile tickets every day. If you want to see that whole picture for your agency before you sign, book a free demo with TravelSuite ERP and bring your current quotes."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Amadeus closed its Self-Service APIs on 17 July 2026",
+          "Enterprise API pricing is agreed in a contract, not published",
+          "Budget for Amadeus fees, integration and running costs",
+          "You need a way to issue tickets before you go live",
+          "Compare options on three-year total cost"
+        ],
+        "faqs": [
+          [
+            "How much does the Amadeus API cost?",
+            "Amadeus does not publish a public price list for its Enterprise APIs. Fees are set in a commercial agreement and depend on your business model, market, the APIs and content you use and your volume. On top of Amadeus's fees, budget for building and certifying the integration, booking software, hosting, support and version changes. Ask Amadeus for every fee in writing."
+          ],
+          [
+            "Is the Amadeus Self-Service API still available?",
+            "No. Amadeus decommissioned its Self-Service API portal on 17 July 2026. Amadeus says its Enterprise Portal and Enterprise APIs remain available. Per-call prices and free quotas you find online usually refer to the closed Self-Service programme, so they do not show what a travel agency would pay for Amadeus access today."
+          ],
+          [
+            "Is there a free Amadeus API?",
+            "The free Self-Service test keys ended when the portal closed in July 2026. Enterprise API access is granted on request to companies in the travel industry under a commercial agreement. If you only want to test ideas, ask Amadeus what test access comes with your onboarding, or start with a consolidator or aggregator API while you prepare an Amadeus agreement."
+          ],
+          [
+            "Do I need IATA accreditation to use the Amadeus API?",
+            "You need a way to issue tickets. IATA-accredited agencies usually ticket under their own accreditation and settle through BSP, while agencies without accreditation usually ticket through a consolidator. Amadeus decides who gets API access under its own agreement, so confirm the conditions for your market with your local Amadeus office before you plan your launch."
+          ],
+          [
+            "What is Amadeus Quick-Connect?",
+            "Amadeus Quick-Connect is an Amadeus product for travel sellers that provides flight offers through one end-to-end API. Amadeus says it gives access to content from over 500 airlines, with ancillary services and a range of fare types, and that integration takes about four to six weeks. Pricing is agreed with Amadeus, like its other agency products."
+          ],
+          [
+            "Can I use my existing Amadeus office ID with booking software?",
+            "Yes, if the software supports Amadeus. Many agencies connect the Amadeus office they already use at the counter to a website, B2B portal and accounting system. TravelSuite ERP supports your own Amadeus credentials on the Enterprise plan, so your commercial relationship stays with Amadeus while the software handles booking, ticketing and accounts."
+          ]
+        ]
+      },
+      "read": 15
+    },
+    {
       "slug": "hotel-api-travel-agency",
       "cat": "Guides",
       "icon": "i-building",
@@ -1669,6 +2320,11 @@
           "read",
           "IATA accreditation for travel agencies: a step-by-step guide",
           "/blog/iata-accreditation-travel-agency"
+        ],
+        [
+          "read",
+          "Amadeus API pricing in 2027: what travel agencies really pay",
+          "/blog/amadeus-api-pricing"
         ],
         [
           "cta",
@@ -8678,6 +9334,11 @@
           "read",
           "Travel agency software: the complete buyer's guide for 2027",
           "/blog/travel-agency-software-buyers-guide"
+        ],
+        [
+          "read",
+          "Amadeus API pricing in 2027: what travel agencies really pay",
+          "/blog/amadeus-api-pricing"
         ],
         [
           "h2",
