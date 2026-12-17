@@ -9,6 +9,2060 @@
   ],
   "items": [
     {
+      "slug": "hajj-umrah-software",
+      "cat": "Hajj & Umrah",
+      "icon": "i-kaaba",
+      "color": "#1d4a36",
+      "cover": "/assets/img/blog/hajj-umrah-software-guide.jpg",
+      "date": "17 December 2026",
+      "title": "Hajj and Umrah software: what to look for before you buy",
+      "seoTitle": "Hajj and Umrah software: features and how to choose",
+      "metaDescription": "Hajj and Umrah software explained: pilgrim files, packages, rooms, instalments, sub-agents and profit per group, plus how to choose the right system.",
+      "excerpt": "What Hajj and Umrah software should do for a pilgrim agency, the features that matter in the season, how it fits with official platforms and how to choose one.",
+      "tags": [
+        "Hajj and Umrah Software",
+        "Umrah Software",
+        "Hajj Management",
+        "Pilgrim Management",
+        "Hajj & Umrah"
+      ],
+      "body": [
+        [
+          "p",
+          "Hajj and Umrah software is a system that runs a pilgrim agency's work in one place: pilgrim registration, passports and visas, packages, Makkah and Madinah hotels, groups and rooms, instalment payments, sub-agents and the accounts behind them. The right system replaces the spreadsheets, paper files and WhatsApp lists that most agencies still juggle each season, and shows the profit of every package before the group departs."
+        ],
+        [
+          "p",
+          "This guide explains what Hajj and Umrah software should do, the features that matter most, how it fits around official government and Saudi platforms, and how to compare systems before you buy. It is written for licensed Hajj agencies, Umrah operators and their sub-agents in Bangladesh, Malaysia, Indonesia, Pakistan, the Gulf, Türkiye, the UK and the USA."
+        ],
+        [
+          "note",
+          "General information. Hajj and Umrah rules, quotas and official platforms are set by the Saudi Ministry of Hajj and Umrah and by each country's religious affairs authority, and they change from season to season. Always follow the current official instructions."
+        ],
+        [
+          "h2",
+          "What Hajj and Umrah software does"
+        ],
+        [
+          "p",
+          "A pilgrim agency is part travel agency, part logistics company and part finance office. One group can involve hundreds of passports, several hotels, flights, buses, a service provider in Saudi Arabia and months of instalment payments. Hajj and Umrah software brings all of that into one record per pilgrim and one view per group."
+        ],
+        [
+          "image",
+          "/assets/img/blog/hajj-umrah-software-scope.jpg",
+          "What Hajj and Umrah software covers: pilgrims, packages, groups, payments and accounts",
+          "The main areas a Hajj and Umrah system should cover in one place."
+        ],
+        [
+          "table",
+          [
+            "Area",
+            "What the software handles",
+            "Why it matters"
+          ],
+          [
+            [
+              "Pilgrims",
+              "Passport, photo, family links, documents",
+              "Complete files before the deadline"
+            ],
+            [
+              "Packages",
+              "Flights, hotels, transport, services",
+              "A clear price and cost per package"
+            ],
+            [
+              "Groups",
+              "Seats, rooms, buses, guides",
+              "Manifests and rooming lists in minutes"
+            ],
+            [
+              "Payments",
+              "Deposits, instalments, reminders",
+              "Money collected before departure"
+            ],
+            [
+              "Sub-agents",
+              "Their pilgrims, commission, balance",
+              "One source of truth for partners"
+            ],
+            [
+              "Accounts",
+              "Costs, receipts, profit per group",
+              "Know what each season earned"
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "The short answer.",
+          "Good Hajj and Umrah software keeps every pilgrim's documents, package, room and payments in one file, and turns those files into group lists, supplier lists and a profit figure without retyping."
+        ],
+        [
+          "h2",
+          "Why spreadsheets fail in the season"
+        ],
+        [
+          "p",
+          "Spreadsheets work for a few dozen pilgrims. As groups grow, the same information is copied into many lists: one for visas, one for rooms, one for the airline, one for payments. Every copy is a chance for a wrong passport number, a missed payment or a pilgrim placed in the wrong room."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Scattered files:",
+              "passport scans sit in phones and email, so staff cannot see which files are complete."
+            ],
+            [
+              "Late payments:",
+              "instalments are tracked by memory, and reminders go out late or not at all."
+            ],
+            [
+              "Room mix-ups:",
+              "rooming lists are built by hand and change many times before departure."
+            ],
+            [
+              "Unclear profit:",
+              "costs for hotels, flights and transport are booked in different places, so profit is only known after the season."
+            ],
+            [
+              "Sub-agent disputes:",
+              "partners keep their own lists, and balances do not match yours."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "These problems peak at the worst time, in the final weeks before departure, when deadlines are fixed and staff are busiest. Software does not remove the work, but it removes the copying, and copying is where most mistakes start."
+        ],
+        [
+          "read",
+          "How to digitize your Hajj & Umrah agency before the next season",
+          "/blog/digitize-hajj-umrah-agency"
+        ],
+        [
+          "h2",
+          "Hajj and Umrah software features that matter"
+        ],
+        [
+          "p",
+          "Most systems list long feature tables. These are the features that make the biggest difference to a pilgrim agency's daily work, roughly in the order a pilgrim moves through your office."
+        ],
+        [
+          "h3",
+          "Pilgrim registration and documents"
+        ],
+        [
+          "p",
+          "Each pilgrim should have one file with passport details, photo, contact and emergency details, and family or mahram relationships. The system should show the status of every document, such as passport, photo, vaccination and visa, and flag files that are missing something or have a passport close to expiry."
+        ],
+        [
+          "h3",
+          "Package builder"
+        ],
+        [
+          "p",
+          "Packages should be built from real components: flights, Makkah and Madinah hotels by distance and room type, ground transport, ziyarat and services. When the package price is linked to its costs, you can see the margin before you publish it, and adjust it when a hotel or airline changes its rate."
+        ],
+        [
+          "h3",
+          "Groups, rooms and transport"
+        ],
+        [
+          "p",
+          "Pilgrims are organised into travel groups for each departure. Rooms are allocated by sharing type, such as double, triple or quad, and buses and guides are assigned to the group. The output that matters is a clean flight manifest, rooming list and transport list that you can send to each supplier."
+        ],
+        [
+          "h3",
+          "Instalments and reminders"
+        ],
+        [
+          "p",
+          "Many pilgrims pay over months. The system should hold an instalment plan per package, record each deposit and instalment with a receipt, and send reminders before each due date by SMS or WhatsApp. Staff should see collected and outstanding amounts per pilgrim and per group at a glance."
+        ],
+        [
+          "h3",
+          "Sub-agent portal"
+        ],
+        [
+          "p",
+          "If sub-agents bring you pilgrims, they should register them in their own portal instead of sending lists by message. Their commission, payments and balance then come from the same records you use, which ends most month-end disputes."
+        ],
+        [
+          "h3",
+          "Accounts and profit per group"
+        ],
+        [
+          "p",
+          "Costs for flights, hotels, transport and services should post against the group they belong to. That turns profit per package, group and season into a report rather than a guess, and it shows early when a group is heading for a loss."
+        ],
+        [
+          "h3",
+          "Online bookings"
+        ],
+        [
+          "p",
+          "More pilgrims now compare packages online before they call. Software that publishes your packages on your website with dates and prices, and takes a deposit online, lets you capture those families at the moment they decide. The registration then arrives in the same system your staff use, with no retyping."
+        ],
+        [
+          "h3",
+          "Reports"
+        ],
+        [
+          "p",
+          "Managers need a few clear reports rather than many: sales trend, booking status, top packages, collected and outstanding payments, and sub-agent activity. Filters by date, journey and agent let you compare this season with the last one and spot problems while there is still time to act."
+        ],
+        [
+          "image",
+          "/assets/img/blog/hajj-umrah-software-features.jpg",
+          "Checklist of Hajj and Umrah software features for pilgrim agencies",
+          "A short checklist of the features to test in any Hajj and Umrah system."
+        ],
+        [
+          "ul",
+          [
+            "Pilgrim file with passport, photo, documents and family links",
+            "Package builder with flights, hotels, transport and services",
+            "Room allocation by sharing type",
+            "Group, bus and guide allocation",
+            "Flight manifests and rooming lists in one click",
+            "Instalment plans with SMS and WhatsApp reminders",
+            "Sub-agent portal with commission and balance",
+            "Pilgrim ID cards and itinerary printouts",
+            "Profit per package, group and season"
+          ]
+        ],
+        [
+          "cta",
+          "Still running the season on spreadsheets?",
+          "Book a free demo and bring one of your packages. We will show how its pilgrims, rooms, instalments and profit look in TravelSuite ERP."
+        ],
+        [
+          "h2",
+          "How agency software fits with official Hajj and Umrah platforms"
+        ],
+        [
+          "p",
+          "Agency software does not replace official systems. Hajj and Umrah involve government platforms in Saudi Arabia and in the pilgrim's home country, and your agency must follow their rules and deadlines. The role of your own software is to keep your internal records complete and accurate so that what you submit to official platforms is right the first time."
+        ],
+        [
+          "h3",
+          "Saudi platforms"
+        ],
+        [
+          "p",
+          "The Saudi Ministry of Hajj and Umrah supervises Nusuk, its official platform for pilgrims and service providers. Nusuk lists licensed Saudi Umrah companies, qualified foreign agents that hold contracts with those companies, and travel platforms approved by the Ministry for booking Umrah packages and visas. If you sell Umrah, check that your Saudi partner and your own status appear where they should."
+        ],
+        [
+          "h3",
+          "Home-country platforms"
+        ],
+        [
+          "p",
+          "Many countries run their own Hajj systems. In Bangladesh, for example, the Ministry of Religious Affairs runs the Hajj Management Portal, where intending pilgrims are pre-registered and licensed agencies sign in using the email they gave the Hajj Office for their licence. Malaysia, Indonesia, Pakistan and other countries have their own rules and portals, so follow your local authority's instructions."
+        ],
+        [
+          "table",
+          [
+            "System",
+            "Who runs it",
+            "What your agency uses it for"
+          ],
+          [
+            [
+              "Nusuk",
+              "Saudi Ministry of Hajj and Umrah",
+              "Licensed partners, Umrah packages and visas"
+            ],
+            [
+              "Home-country Hajj portal",
+              "Your religious affairs authority",
+              "Pre-registration, registration, quotas"
+            ],
+            [
+              "Your agency software",
+              "Your agency",
+              "Pilgrim files, packages, payments, accounts"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Because official platforms change their steps and deadlines, look for software that lets you export clean pilgrim lists and keeps passport data accurate, rather than software that promises to replace the official process."
+        ],
+        [
+          "read",
+          "Visa processing software for travel agencies: a practical guide",
+          "/blog/visa-processing-software-travel-agency"
+        ],
+        [
+          "h2",
+          "Umrah software and Hajj software: what is different"
+        ],
+        [
+          "p",
+          "Most agencies run Umrah all year and Hajj in season. The same system can handle both, but the work is different, and the software should reflect that."
+        ],
+        [
+          "image",
+          "/assets/img/blog/hajj-umrah-software-compare.jpg",
+          "Differences between Umrah software and Hajj software needs",
+          "Umrah is a year-round flow; Hajj is one large, deadline-driven season."
+        ],
+        [
+          "table",
+          [
+            "Aspect",
+            "Umrah",
+            "Hajj"
+          ],
+          [
+            [
+              "Timing",
+              "All year, with peaks",
+              "One season with fixed deadlines"
+            ],
+            [
+              "Group size",
+              "Many smaller groups",
+              "Fewer, larger groups"
+            ],
+            [
+              "Rules",
+              "Visa and package rules",
+              "Quotas and registration rules"
+            ],
+            [
+              "Payments",
+              "Shorter payment periods",
+              "Long instalment plans"
+            ],
+            [
+              "Pressure point",
+              "Fast turnaround",
+              "Final weeks before departure"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "For Umrah, speed matters: quick quotations, fast visa files and packages you can publish online. For Hajj, control matters: long instalment plans, complete files before fixed deadlines and accurate group lists. Reports should let you filter by Hajj, Umrah and Ramadan Umrah so each journey type can be judged on its own numbers."
+        ],
+        [
+          "h2",
+          "A pilgrim's journey through Hajj and Umrah software"
+        ],
+        [
+          "p",
+          "It helps to picture one pilgrim moving through the system from the first enquiry to the return flight. Each step should add to the same file rather than create a new list."
+        ],
+        [
+          "flow",
+          [
+            "Enquiry",
+            "Registration",
+            "Payments",
+            "Visa",
+            "Group",
+            "Travel"
+          ],
+          "One pilgrim file from the first message to the return flight."
+        ],
+        [
+          "lp",
+          "Enquiry.",
+          "A family asks about a package by phone, WhatsApp or a walk-in visit. Staff send the package details and prices, and the enquiry is recorded with its source, so nobody has to remember who asked what."
+        ],
+        [
+          "lp",
+          "Registration.",
+          "Once the family decides, each pilgrim is registered with passport details, photo, contact and emergency details. Family members and the mahram relationship are linked, so they stay together when groups and rooms are allocated."
+        ],
+        [
+          "lp",
+          "Payments.",
+          "The deposit is taken and the instalment plan starts. Every payment gets a receipt, and the balance updates straight away. Reminders go out before each due date, and staff see which families are behind without searching through notebooks."
+        ],
+        [
+          "lp",
+          "Visa and documents.",
+          "Documents are checked against the requirement list, and the visa status is tracked step by step. Missing or expiring documents are flagged early, while there is still time to fix them."
+        ],
+        [
+          "lp",
+          "Group allocation.",
+          "Close to departure, the pilgrim joins a travel group with its flight, hotel rooms, bus and guide. Manifests and rooming lists are produced from the same data and sent to suppliers."
+        ],
+        [
+          "lp",
+          "Travel and settlement.",
+          "The pilgrim receives an itinerary and ID card. After the trip, supplier costs are settled against the group, and the profit for the package becomes final."
+        ],
+        [
+          "p",
+          "When every step adds to one file, any staff member can answer a family's question in seconds, and the manager can see the whole season's progress on one screen."
+        ],
+        [
+          "h2",
+          "What Hajj and Umrah software costs"
+        ],
+        [
+          "p",
+          "Prices vary widely between vendors, so compare what is included rather than the headline number. Some systems charge per user, some per pilgrim or booking, and some include Hajj and Umrah as part of a wider travel agency plan."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Subscription:",
+              "the monthly or yearly fee for the software and the modules you need."
+            ],
+            [
+              "Setup and training:",
+              "importing your pilgrims, packages and suppliers, and training your team."
+            ],
+            [
+              "Messaging:",
+              "SMS and WhatsApp reminders may carry charges from the messaging provider."
+            ],
+            [
+              "Integrations:",
+              "connections to payment gateways, airlines or other suppliers may be quoted separately."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Set the cost against what you lose today: missed instalments, staff hours spent rebuilding lists and mistakes found too late. For most pilgrim agencies, one season of fewer errors and faster collection pays for the system."
+        ],
+        [
+          "read",
+          "Sales are not profit: how to read your travel agency profit and loss",
+          "/blog/travel-agency-profit-and-loss"
+        ],
+        [
+          "h2",
+          "How to choose Hajj and Umrah software"
+        ],
+        [
+          "p",
+          "Choosing software is easier when you test it with your own data instead of a vendor's demo data. These steps help you compare systems fairly."
+        ],
+        [
+          "image",
+          "/assets/img/blog/hajj-umrah-software-steps.jpg",
+          "Steps to choose Hajj and Umrah software for a pilgrim agency",
+          "Six steps from your own requirements to a system you can trust in the season."
+        ],
+        [
+          "ol",
+          [
+            [
+              "List your journeys.",
+              "Write down how many Hajj, Umrah and Ramadan Umrah pilgrims you serve and how many sub-agents you work with."
+            ],
+            [
+              "Map your season.",
+              "Note each step from registration to return, and who does it today."
+            ],
+            [
+              "Test with a real package.",
+              "Ask each vendor to build one of your packages, with its hotels, rooms and instalment plan."
+            ],
+            [
+              "Check the outputs.",
+              "Ask for a manifest, rooming list and profit report from that package."
+            ],
+            [
+              "Ask about sub-agents.",
+              "See how a sub-agent registers a pilgrim and how their balance is shown."
+            ],
+            [
+              "Plan the go-live.",
+              "Agree a date well before the season, with data import and staff training."
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Questions to ask every vendor"
+        ],
+        [
+          "ul",
+          [
+            "Can we run Hajj and Umrah in one system with separate reports?",
+            "How are pilgrim documents tracked, and how are missing documents flagged?",
+            "Can pilgrims pay in instalments, and how are reminders sent?",
+            "Can sub-agents register their own pilgrims?",
+            "Can we export manifests and rooming lists in the formats our suppliers use?",
+            "Do costs post to the group so we can see profit before departure?",
+            "Does the system work in our language and currency?",
+            "How long does setup take, and what does training include?"
+          ]
+        ],
+        [
+          "h3",
+          "Moving your data in"
+        ],
+        [
+          "p",
+          "Before go-live, clean your existing lists: remove duplicates, check passport numbers and expiry dates, and agree one spelling for each name as it appears in the passport. Import active pilgrims, packages, hotels and sub-agents first, and leave old seasons for later. A clean start makes every report in the new system trustworthy from day one."
+        ],
+        [
+          "read",
+          "Best travel agency software in 2027: how to pick the right one",
+          "/blog/best-travel-agency-software"
+        ],
+        [
+          "h2",
+          "Common mistakes when buying Hajj and Umrah software"
+        ],
+        [
+          "p",
+          "Most disappointments with Hajj and Umrah software come from how it was chosen and introduced, not from missing features."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Starting too late:",
+              "a new system introduced in the final weeks before the season adds stress instead of removing it."
+            ],
+            [
+              "Buying a booking tool only:",
+              "a system that books packages but does not handle payments and accounts leaves half the work in spreadsheets."
+            ],
+            [
+              "Ignoring sub-agents:",
+              "if partners cannot use the system, their lists stay outside it and balances drift."
+            ],
+            [
+              "Skipping data clean-up:",
+              "importing old lists with wrong passport numbers carries the errors into the new system."
+            ],
+            [
+              "No owner in the team:",
+              "every system needs one person who knows it well and trains the others."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP includes Hajj and Umrah management software as part of a complete travel agency ERP. The Hajj and Umrah solution is on the Business plan, and it works alongside visas, transport, invoices, accounts and the omnichannel inbox."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Pilgrim files:",
+              "passport, photo, visa and vaccination status, mahram and family relationships on one file."
+            ],
+            [
+              "Packages:",
+              "flights, Makkah and Madinah hotels, transport and ziyarat combined, with double, triple and quad sharing."
+            ],
+            [
+              "Groups:",
+              "group, bus and guide allocation, with flight manifests and rooming lists in one click."
+            ],
+            [
+              "Payments:",
+              "instalment plans with SMS and WhatsApp reminders, and collected and outstanding amounts per group."
+            ],
+            [
+              "Sub-agents:",
+              "a sub-agent portal with commission and balance."
+            ],
+            [
+              "Profit:",
+              "costs posted against each group, so profit is visible per package, group and season."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Most agencies go live in 7 to 14 days, including data import and staff training, so plan your move well before the next season."
+        ],
+        [
+          "cta",
+          "Preparing for the next Hajj or Umrah season?",
+          "Book a free demo and see your own package, pilgrims and instalments in TravelSuite ERP before the season starts."
+        ],
+        [
+          "sources",
+          [
+            [
+              "Nusuk: official platform of the Ministry of Hajj and Umrah",
+              "https://www.nusuk.sa/en/about/"
+            ],
+            [
+              "Ministry of Hajj and Umrah: Umrah",
+              "https://haj.gov.sa/en/Umrah"
+            ],
+            [
+              "Nusuk Umrah platform",
+              "https://umrah.nusuk.sa/"
+            ],
+            [
+              "Bangladesh Hajj Management Portal",
+              "https://www.hajj.gov.bd/prp"
+            ]
+          ]
+        ],
+        [
+          "links",
+          [
+            [
+              "Hajj & Umrah",
+              "/features/hajj"
+            ],
+            [
+              "Hajj & Umrah operators",
+              "/solutions/hajj-umrah"
+            ],
+            [
+              "Visa Processing",
+              "/features/visa"
+            ],
+            [
+              "Invoice & Payment",
+              "/features/invoices"
+            ],
+            [
+              "Omnichannel Inbox",
+              "/features/omnichannel"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The best Hajj and Umrah software is the one your team will use every day of the season. Book a free demo of TravelSuite ERP and see how your pilgrims, packages and payments would run in one system."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Keep every pilgrim's documents, package and payments in one file",
+          "Build packages from real costs to see profit early",
+          "Agency software works alongside official platforms",
+          "Give sub-agents their own portal",
+          "Switch systems well before the season"
+        ],
+        "faqs": [
+          [
+            "What is Hajj and Umrah software?",
+            "Hajj and Umrah software is a system that runs a pilgrim agency's work in one place. It keeps each pilgrim's passport, documents, visa status, package, room and payments in one file, builds packages from flights, hotels and transport, allocates groups and rooms, collects instalments and shows the profit of every package. It replaces separate spreadsheets, paper files and message lists."
+          ],
+          [
+            "Does Hajj and Umrah software replace Nusuk or my country's Hajj portal?",
+            "No. Official platforms, such as Saudi Arabia's Nusuk and your own country's Hajj portal, remain where registrations, visas and approvals happen under their rules. Agency software keeps your internal records complete and accurate, so the data you submit to those platforms is correct and your group lists, payments and accounts stay in order."
+          ],
+          [
+            "Can one system handle both Hajj and Umrah?",
+            "Yes, a good system runs Umrah all year and Hajj in season, each with its own packages, groups and reports. Look for filters that separate Hajj, Umrah and Ramadan Umrah, so you can judge each journey on its own sales, costs and profit, while pilgrims, payments and accounts stay in one database."
+          ],
+          [
+            "How does Hajj and Umrah software handle instalments?",
+            "Each package can carry an instalment plan. Deposits and instalments are recorded against the pilgrim's booking with a receipt, reminders are sent before each due date by SMS or WhatsApp, and staff see collected and outstanding amounts per pilgrim and per group. This makes it clear who still owes money well before departure."
+          ],
+          [
+            "Can sub-agents use Hajj and Umrah software?",
+            "Yes, if the system has a sub-agent portal. Sub-agents register their pilgrims directly, and their commission, payments and balance come from the same records you use. This removes duplicate lists, reduces data entry errors and makes month-end settlement with partners much simpler."
+          ],
+          [
+            "When should we switch to new Hajj and Umrah software?",
+            "Switch well before the busy season, never in the final weeks before departure. Most agencies need time to import clean pilgrim data, build packages and train staff. With TravelSuite ERP, most agencies go live in 7 to 14 days, but allow extra time to test a full package and its reports before the season starts."
+          ]
+        ]
+      },
+      "read": 15
+    },
+    {
+      "slug": "omnichannel-inbox-travel-agency",
+      "cat": "Omnichannel",
+      "icon": "i-chat",
+      "color": "#0f5c4f",
+      "cover": "/assets/img/blog/omnichannel-inbox-travel-agency-guide.jpg",
+      "date": "17 December 2026",
+      "title": "Omnichannel inbox for travel agencies: WhatsApp, Messenger and Instagram",
+      "seoTitle": "Omnichannel inbox for travel agencies: one shared CRM inbox",
+      "metaDescription": "Omnichannel inbox for travel agencies: answer WhatsApp, Messenger and Instagram in one shared inbox, follow Meta's rules and turn chats into bookings.",
+      "excerpt": "How a shared WhatsApp, Messenger and Instagram inbox works for a travel agency, the messaging rules to know, how to link it to your CRM and how to set it up.",
+      "tags": [
+        "Omnichannel Inbox",
+        "WhatsApp for Travel Agencies",
+        "Shared Inbox",
+        "Travel CRM",
+        "Instagram",
+        "Messenger"
+      ],
+      "body": [
+        [
+          "p",
+          "An omnichannel inbox for a travel agency brings WhatsApp, Facebook Messenger and Instagram messages into one shared screen, where every chat can be assigned to a staff member, answered with saved replies and linked to the customer's record in your CRM. Instead of passing a shared phone around the office or switching between three apps, the whole team works from one list and nothing is missed."
+        ],
+        [
+          "p",
+          "This guide explains how an omnichannel inbox works, the messaging rules of WhatsApp, Messenger and Instagram that every agency should know, how to connect the inbox to your CRM so chats become bookings, and how to set it up step by step. It is written for travel agencies, Hajj and Umrah operators and tour operators that sell through chat."
+        ],
+        [
+          "note",
+          "General information based on Meta's public developer documentation available in December 2026. Messaging rules and prices are set by Meta and change over time, so check the current WhatsApp Business Platform and Messenger Platform documentation before you rely on any detail."
+        ],
+        [
+          "h2",
+          "What an omnichannel inbox is"
+        ],
+        [
+          "p",
+          "Most travel agencies already sell through chat. A family asks about an Umrah package on WhatsApp, a young couple sends a question about a honeymoon on Instagram, and a company's travel manager writes on Messenger. Without a shared inbox, each of those conversations lives on a different phone or app, and the history disappears when a staff member is away or leaves."
+        ],
+        [
+          "p",
+          "An omnichannel inbox collects these channels into one queue. Each conversation shows its channel, the customer's name, the staff member handling it and its status. Staff reply from the same screen whatever the channel, and managers see the whole picture: how many chats are open, who is waiting and how fast the team answers."
+        ],
+        [
+          "image",
+          "/assets/img/blog/omnichannel-inbox-travel-agency-channels.jpg",
+          "Omnichannel inbox for travel agencies: WhatsApp, Messenger and Instagram in one shared inbox",
+          "Three channels, one shared inbox and one customer record."
+        ],
+        [
+          "table",
+          [
+            "Without a shared inbox",
+            "With an omnichannel inbox"
+          ],
+          [
+            [
+              "Chats spread across phones and apps",
+              "All chats in one queue"
+            ],
+            [
+              "One shared phone for the team",
+              "Each chat assigned to a person or team"
+            ],
+            [
+              "Answers typed from scratch",
+              "Templates and quick replies"
+            ],
+            [
+              "History lost when staff change",
+              "History kept with the CRM record"
+            ],
+            [
+              "No idea how fast you reply",
+              "First response time on a dashboard"
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "The short answer.",
+          "An omnichannel inbox is one shared place for WhatsApp, Messenger and Instagram chats, connected to your CRM, so every conversation has an owner, a history and a next step."
+        ],
+        [
+          "h2",
+          "Why travel agencies need one inbox"
+        ],
+        [
+          "p",
+          "Travel is sold in conversations. Customers ask about dates, prices, visas, baggage and payment plans, often over several days, and they expect quick answers. When those conversations are scattered, agencies lose sales in quiet ways that are hard to see."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Missed messages:",
+              "a chat that arrives on a busy afternoon is read on one phone and then forgotten."
+            ],
+            [
+              "Slow replies:",
+              "customers who wait too long ask another agency, and often book there."
+            ],
+            [
+              "Double replies:",
+              "two staff answer the same customer with different prices."
+            ],
+            [
+              "Lost history:",
+              "when a staff member is on leave, nobody knows what was promised."
+            ],
+            [
+              "No measurement:",
+              "managers cannot see which channel brings leads or which staff member needs help."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "A shared inbox fixes these problems by design. Every chat is visible, every chat has an owner and every chat stays linked to the customer it belongs to."
+        ],
+        [
+          "read",
+          "WhatsApp for travel agencies: how to turn chats into bookings",
+          "/blog/whatsapp-for-travel-agencies"
+        ],
+        [
+          "h2",
+          "The messaging rules every agency should know"
+        ],
+        [
+          "p",
+          "WhatsApp, Messenger and Instagram are run by Meta, and each has rules about when and how a business can message a customer. An omnichannel inbox works within these rules, so your team should understand them before you set up automations or follow-ups."
+        ],
+        [
+          "h3",
+          "WhatsApp: the 24-hour customer service window"
+        ],
+        [
+          "p",
+          "According to Meta's documentation, when a customer messages your business on WhatsApp, a 24-hour customer service window opens, and it restarts each time the customer writes again. Inside that window you can reply freely. Outside it, you can only send pre-approved message templates, which fall into marketing, utility and authentication categories. You can only message people who have opted in to hear from you."
+        ],
+        [
+          "h3",
+          "Messenger and Instagram: standard window and human agent replies"
+        ],
+        [
+          "p",
+          "Messenger and Instagram also use a standard messaging window, usually 24 hours after the customer's last message. Meta's policy allows a human agent to reply manually within a separate 7-day period for issues that cannot be solved within the standard window, such as an enquiry received at the weekend. Meta requires the app to be approved for this, and it cannot be used for automated or unrelated messages."
+        ],
+        [
+          "image",
+          "/assets/img/blog/omnichannel-inbox-travel-agency-rules.jpg",
+          "WhatsApp, Messenger and Instagram messaging windows for businesses",
+          "Each channel has its own rules about when a business can reply."
+        ],
+        [
+          "table",
+          [
+            "Channel",
+            "Free replies",
+            "After the window"
+          ],
+          [
+            [
+              "WhatsApp",
+              "Within 24 hours of the customer's last message",
+              "Approved templates only"
+            ],
+            [
+              "Messenger",
+              "Within the standard window, usually 24 hours",
+              "Human agent replies within 7 days"
+            ],
+            [
+              "Instagram",
+              "Within the standard window, usually 24 hours",
+              "Human agent replies within 7 days"
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "What this means for a travel agency"
+        ],
+        [
+          "p",
+          "Reply quickly, because a fast reply keeps the window open and the conversation moving. Prepare approved WhatsApp templates for follow-ups you will need often, such as payment reminders, document requests and departure details. Never send promotional messages to people who have not opted in. Meta also charges for some types of WhatsApp messages, so check its current pricing page when you plan reminders and campaigns."
+        ],
+        [
+          "h2",
+          "Omnichannel inbox features that matter for travel"
+        ],
+        [
+          "p",
+          "Many tools offer a shared inbox. These are the features that make a real difference in a travel agency's daily work."
+        ],
+        [
+          "h3",
+          "Assignment and labels"
+        ],
+        [
+          "p",
+          "Each conversation should be assigned to a staff member or team, such as Umrah, visas or corporate. Labels like new lead, quotation sent or payment pending help staff filter the queue. Filters for open, waiting, unread and unassigned chats show at a glance what needs attention."
+        ],
+        [
+          "h3",
+          "Templates and quick replies"
+        ],
+        [
+          "p",
+          "Travel staff answer the same questions many times a day: document lists, package inclusions, bank details, office hours. Saved templates and quick replies let staff answer in a few clicks and keep the wording consistent and correct."
+        ],
+        [
+          "h3",
+          "Business hours and after-hours replies"
+        ],
+        [
+          "p",
+          "Customers write late at night and at weekends. Set business hours and an after-hours reply that tells the customer when someone will answer. This sets the right expectation and stops the conversation from going cold."
+        ],
+        [
+          "h3",
+          "Instagram comments as conversations"
+        ],
+        [
+          "p",
+          "Many travel enquiries start as a comment under an Instagram post, such as asking the price of a package. An inbox that turns those comments into conversations lets your team answer them like any other chat, instead of leaving them unseen."
+        ],
+        [
+          "h3",
+          "Dashboard and reports"
+        ],
+        [
+          "p",
+          "Managers need to see open, pending and unread conversations, average first response time and staff workload. Reports by channel, account and staff member show where leads come from and where the team needs support."
+        ],
+        [
+          "image",
+          "/assets/img/blog/omnichannel-inbox-travel-agency-features.jpg",
+          "Checklist of omnichannel inbox features for travel agencies",
+          "The features to test in any shared inbox before you choose one."
+        ],
+        [
+          "ul",
+          [
+            "WhatsApp, Messenger and Instagram in one inbox",
+            "Assignment to staff and teams",
+            "Labels and filters for open, waiting and unassigned chats",
+            "Templates and quick replies",
+            "Business hours and after-hours replies",
+            "Instagram comments turned into conversations",
+            "Contacts linked to CRM leads and customers",
+            "First response time and staff reports"
+          ]
+        ],
+        [
+          "cta",
+          "Is your team still sharing one phone for WhatsApp?",
+          "Book a free demo and see WhatsApp, Messenger and Instagram chats arrive in one shared inbox linked to your CRM."
+        ],
+        [
+          "h2",
+          "Connecting the inbox to your CRM"
+        ],
+        [
+          "p",
+          "A shared inbox on its own makes replying easier. Connected to a CRM, it makes selling easier, because each conversation becomes part of the customer's record and the next step is never forgotten."
+        ],
+        [
+          "flow",
+          [
+            "Message",
+            "Assign",
+            "Reply",
+            "Link to CRM",
+            "Quotation",
+            "Booking"
+          ],
+          "From the first chat to a confirmed booking, on one customer record."
+        ],
+        [
+          "p",
+          "When a new contact writes for the first time, the inbox links them to an existing customer or creates a new lead. The staff member who handles the chat can see past bookings, payments and documents, and add a follow-up task. When the customer accepts a quotation, the booking, invoice and payments stay on the same record as the chat that started it."
+        ],
+        [
+          "h3",
+          "What to track for each chat"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Source:",
+              "which channel and account the lead came from."
+            ],
+            [
+              "Owner:",
+              "the staff member responsible for the next step."
+            ],
+            [
+              "Stage:",
+              "new, quoted, waiting for payment or booked."
+            ],
+            [
+              "Next follow-up:",
+              "the date and action, so nothing stalls."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "This turns chat from a cost into a sales channel you can measure. Over a season, you will see which channels bring the most bookings, which packages people ask about most and how quickly enquiries turn into sales."
+        ],
+        [
+          "read",
+          "Travel agency automation: 15 workflows to automate from enquiry to invoice",
+          "/blog/travel-agency-automation"
+        ],
+        [
+          "h2",
+          "Using the inbox across the customer journey"
+        ],
+        [
+          "p",
+          "The same inbox serves the customer from the first question to the trip itself. Saved replies keep each stage quick and consistent. These sample messages show the tone that works well; adapt them to your own packages and policies."
+        ],
+        [
+          "h3",
+          "First enquiry"
+        ],
+        [
+          "p",
+          "The first reply should arrive quickly, answer the question and ask for the details you need to quote. A short, friendly message keeps the window open and moves the customer towards a quotation."
+        ],
+        [
+          "quote",
+          "Thank you for your message. Our Umrah packages for March start from the prices in the attached brochure. Could you share your travel dates and the number of travellers, so we can send you an exact quotation?"
+        ],
+        [
+          "h3",
+          "Quotation and follow-up"
+        ],
+        [
+          "p",
+          "After a quotation, the chat needs a follow-up date. If the customer goes quiet and the 24-hour window closes, use an approved WhatsApp template rather than a free message."
+        ],
+        [
+          "quote",
+          "Hello, this is a reminder about the quotation we sent for your trip. Seats and rooms are limited for these dates. Reply to this message if you would like us to hold them for you."
+        ],
+        [
+          "h3",
+          "Documents and payments"
+        ],
+        [
+          "p",
+          "Once the customer books, the inbox becomes the channel for document lists, payment links and receipts. Keeping those messages on the customer record means any staff member can check what was sent and when."
+        ],
+        [
+          "h3",
+          "Before and during the trip"
+        ],
+        [
+          "p",
+          "Departure details, meeting points and emergency contacts can be shared on the channel the customer already uses. When the customer writes during the trip, the team sees the whole booking next to the chat and can help straight away."
+        ],
+        [
+          "h2",
+          "Omnichannel inbox for Hajj and Umrah operators"
+        ],
+        [
+          "p",
+          "Pilgrim agencies feel chat overload more than most. Families ask about packages, instalments, documents and departure dates, often from several relatives, and the volume rises sharply before each season."
+        ],
+        [
+          "ul",
+          [
+            "Assign a team to Umrah enquiries and another to Hajj, so families always reach the right people.",
+            "Save replies for document lists, instalment dates and package inclusions in the languages your pilgrims use.",
+            "Send instalment reminders with approved WhatsApp templates when the 24-hour window has closed.",
+            "Link each family's chats to the pilgrim records, so staff see passports and payments while they reply."
+          ]
+        ],
+        [
+          "p",
+          "When the inbox and the pilgrim records share one database, a busy season becomes manageable: every family's question has an owner and an answer based on their actual file."
+        ],
+        [
+          "read",
+          "How to digitize your Hajj & Umrah agency before the next season",
+          "/blog/digitize-hajj-umrah-agency"
+        ],
+        [
+          "h2",
+          "How to measure your inbox"
+        ],
+        [
+          "p",
+          "What you measure decides what improves. A few numbers, checked weekly, show whether your shared inbox is helping you sell."
+        ],
+        [
+          "table",
+          [
+            "Measure",
+            "What it tells you",
+            "What to do"
+          ],
+          [
+            [
+              "First response time",
+              "How long customers wait",
+              "Adjust staffing at busy hours"
+            ],
+            [
+              "Unassigned chats",
+              "Messages without an owner",
+              "Tighten assignment rules"
+            ],
+            [
+              "Leads by channel",
+              "Where enquiries come from",
+              "Invest in the best channels"
+            ],
+            [
+              "Chats to bookings",
+              "How many enquiries convert",
+              "Improve replies and follow-ups"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Review these numbers with the team, not only as a manager. Staff who see their response times usually improve them on their own."
+        ],
+        [
+          "h2",
+          "How to set up an omnichannel inbox step by step"
+        ],
+        [
+          "p",
+          "Setting up a shared inbox is mostly about preparation: the right accounts, clear rules for the team and good saved replies. These steps keep the change smooth."
+        ],
+        [
+          "image",
+          "/assets/img/blog/omnichannel-inbox-travel-agency-steps.jpg",
+          "Steps to set up an omnichannel inbox in a travel agency",
+          "Six steps from connected accounts to a team that answers fast."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Prepare your business accounts.",
+              "Use a WhatsApp Business Platform number and the Facebook page and Instagram professional account your agency owns."
+            ],
+            [
+              "Connect each channel.",
+              "Add the accounts to the inbox and connect their webhooks, then send a test message on each channel."
+            ],
+            [
+              "Set teams and rules.",
+              "Decide who handles which enquiries, such as Umrah, visas or corporate, and how chats are assigned."
+            ],
+            [
+              "Write saved replies.",
+              "Prepare templates and quick replies for your most common questions, and get WhatsApp templates approved."
+            ],
+            [
+              "Set business hours.",
+              "Add your opening hours and an after-hours reply that says when you will answer."
+            ],
+            [
+              "Review weekly.",
+              "Check first response time, unanswered chats and leads by channel, and adjust staffing and replies."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Start with one channel if your team is new to shared inboxes, usually WhatsApp, and add Messenger and Instagram once everyone is comfortable."
+        ],
+        [
+          "h3",
+          "Protect customer data"
+        ],
+        [
+          "p",
+          "Chats contain passport photos, phone numbers and payment details. Give each staff member their own login instead of a shared password, limit who can export contacts, and remove access as soon as someone leaves. Ask any vendor how conversations are stored and who on their side can see them. Good habits here protect your customers and your agency's reputation."
+        ],
+        [
+          "h2",
+          "Common mistakes with a shared inbox"
+        ],
+        [
+          "p",
+          "A shared inbox only works when the team uses it in a consistent way. These are the mistakes that cost agencies most."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Nobody owns the chat:",
+              "unassigned conversations wait because each person thinks someone else will reply."
+            ],
+            [
+              "Personal phones on the side:",
+              "staff keep answering some customers from their own numbers, and the history splits again."
+            ],
+            [
+              "Too many automations:",
+              "customers who wanted a person get a chain of automatic messages."
+            ],
+            [
+              "Promotions without consent:",
+              "messages to people who did not opt in break Meta's rules and harm your account."
+            ],
+            [
+              "No follow-up date:",
+              "quotations are sent and then forgotten because there is no next step on the record."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Set two simple rules from day one: every chat has an owner, and every quotation has a follow-up date. Most of the benefit comes from those two habits."
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP includes an omnichannel inbox as part of a complete travel agency ERP. The WhatsApp inbox is on every plan from Starter, and the Messenger and Instagram inbox is included from the Growth plan."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Channels:",
+              "WhatsApp, Facebook Messenger and Instagram in one shared inbox, each account connected through webhook setup."
+            ],
+            [
+              "Teamwork:",
+              "assignment to staff and teams, labels, and filters for open, waiting, unread and unassigned chats."
+            ],
+            [
+              "Replies:",
+              "templates and quick replies, business hours and after-hours automations."
+            ],
+            [
+              "Messenger and Instagram:",
+              "staff can reply for up to seven days after the 24-hour window closes, and Instagram post comments can become conversations."
+            ],
+            [
+              "CRM:",
+              "contacts linked to CRM leads and customers, with a contacts list you can export."
+            ],
+            [
+              "Reports:",
+              "a dashboard with first response time and staff workload, and reports by channel, message, staff, account, lead and automation."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Because the inbox shares one database with sales, bookings and accounts, a chat can turn into a quotation, a booking and an invoice on the same customer record."
+        ],
+        [
+          "cta",
+          "Want every chat to end in a booking?",
+          "Book a free demo and see how your WhatsApp, Messenger and Instagram enquiries would flow into your CRM in TravelSuite ERP."
+        ],
+        [
+          "sources",
+          [
+            [
+              "Meta for Developers: WhatsApp service messages",
+              "https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages"
+            ],
+            [
+              "Meta for Developers: Pricing on the WhatsApp Business Platform",
+              "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/"
+            ],
+            [
+              "Meta for Developers: Messenger Platform and IG Messaging API policy",
+              "https://developers.facebook.com/documentation/business-messaging/messenger-platform/policy"
+            ],
+            [
+              "WhatsApp Business Policy",
+              "https://business.whatsapp.com/policy"
+            ]
+          ]
+        ],
+        [
+          "links",
+          [
+            [
+              "Omnichannel Inbox",
+              "/features/omnichannel"
+            ],
+            [
+              "CRM",
+              "/features/crm"
+            ],
+            [
+              "Sales Management",
+              "/features/sales"
+            ],
+            [
+              "Tasks & Workflows",
+              "/features/tasks"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "An omnichannel inbox turns scattered chats into a sales process your whole team can follow. Book a free demo of TravelSuite ERP and see your own channels working together in one inbox."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "One shared inbox for WhatsApp, Messenger and Instagram",
+          "Every chat needs an owner and a next step",
+          "Know the 24-hour window before you automate",
+          "Link chats to CRM leads to measure sales",
+          "Start with one channel, then add the others"
+        ],
+        "faqs": [
+          [
+            "What is an omnichannel inbox for a travel agency?",
+            "An omnichannel inbox brings WhatsApp, Facebook Messenger and Instagram messages into one shared screen. Staff see every chat in one queue, each conversation is assigned to a person or team, replies use saved templates, and each contact links to the customer's CRM record. It replaces shared phones and separate apps, so no enquiry is missed and the history stays with the customer."
+          ],
+          [
+            "Can several staff use one WhatsApp number?",
+            "Yes, with a shared inbox built on the WhatsApp Business Platform. The whole team works from one number in one inbox, and each conversation can be assigned to a staff member or team. Managers can see who is handling which chat, and the full history stays available when a staff member is away or leaves the agency."
+          ],
+          [
+            "What is the WhatsApp 24-hour window?",
+            "According to Meta, when a customer messages your business, a 24-hour customer service window opens, and it restarts each time the customer writes again. Inside the window you can reply freely. Outside it, you can only send pre-approved message templates. You can also only message people who have opted in to hear from your business."
+          ],
+          [
+            "Can we reply to Instagram and Messenger after 24 hours?",
+            "Meta's policy allows a human agent to reply manually within a separate 7-day period for issues that cannot be solved within the standard window, such as an enquiry received at the weekend. The app must be approved for this, and it cannot be used for automated or unrelated messages. In TravelSuite ERP, staff can reply for up to seven days after the 24-hour window closes."
+          ],
+          [
+            "Why connect the inbox to a CRM?",
+            "A CRM link turns each chat into part of the customer's record. Staff can see past bookings, payments and documents while they reply, add a follow-up task, and turn the enquiry into a quotation and booking on the same record. Managers can then measure which channels bring leads and bookings."
+          ],
+          [
+            "Which TravelSuite ERP plan includes the omnichannel inbox?",
+            "The WhatsApp inbox is included on every plan from Starter. The Messenger and Instagram inbox is included from the Growth plan. Both connect to the same CRM, so chats from every channel link to the right lead or customer. Messaging charges from Meta, where they apply, are separate from the plan price."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
+      "slug": "connect-to-gds-travel-agency",
+      "cat": "Guides",
+      "icon": "i-plane",
+      "color": "#0e3f6b",
+      "cover": "/assets/img/blog/connect-to-gds-travel-agency-guide.jpg",
+      "date": "17 December 2026",
+      "title": "How to connect to a GDS: a step-by-step guide for travel agencies",
+      "seoTitle": "How to connect to a GDS: step-by-step guide for agencies",
+      "metaDescription": "How to connect to a GDS: direct vs consolidator routes, what Amadeus, Sabre and Travelport ask for, PCC and credentials, certification, cost and timing.",
+      "excerpt": "A step-by-step guide to connecting your travel agency to Amadeus, Sabre or Travelport: the routes, what you need, credentials, certification, cost and going live.",
+      "tags": [
+        "GDS Integration",
+        "Connect to GDS",
+        "Amadeus",
+        "Sabre",
+        "Travelport",
+        "Flight API"
+      ],
+      "body": [
+        [
+          "p",
+          "To connect to a GDS, a travel agency signs an agreement with Amadeus, Sabre or Travelport, receives its agency code and API credentials, builds or buys software that uses the GDS APIs, passes the provider's certification and then moves to the live system. To issue tickets in its own name, the agency also needs a ticketing arrangement, usually IATA accreditation with BSP settlement, or a consolidator that issues for it."
+        ],
+        [
+          "p",
+          "This guide walks through how to connect to a GDS step by step: the routes you can choose, what each GDS asks for, how credentials and certification work, what it costs and how long it takes. It is written for travel agency owners and managers in Bangladesh, Malaysia, Indonesia, the Gulf, Türkiye, the UK and the USA who want their own flight content in their booking system."
+        ],
+        [
+          "note",
+          "General information based on public developer documentation from Amadeus, Sabre and Travelport available in December 2026. Contracts, fees and onboarding steps differ by country and by provider, so confirm the current process with the provider's local account team."
+        ],
+        [
+          "h2",
+          "What it means to connect to a GDS"
+        ],
+        [
+          "p",
+          "A global distribution system, or GDS, is a network that connects travel sellers to airline fares, seats and ticketing, as well as hotels and other travel content. The three main providers are Amadeus, Sabre and Travelport, whose brands include Galileo and Worldspan. Connecting to a GDS means your booking system can search, price, book and, if you are allowed, issue tickets through that provider's APIs."
+        ],
+        [
+          "p",
+          "Many agencies already use a GDS through a terminal, such as Sabre Red Workspace or the Amadeus Selling Platform. Connecting through an API is different: your own website, B2B portal or back office talks to the GDS directly, so bookings flow into your system without retyping."
+        ],
+        [
+          "read",
+          "GDS integration for travel agencies: Amadeus, Sabre, Travelport explained",
+          "/blog/gds-integration-travel-agency"
+        ],
+        [
+          "h2",
+          "Three ways to connect to a GDS"
+        ],
+        [
+          "p",
+          "Before you contact a GDS, decide which route fits your agency. Not every agency needs a direct contract, and the right choice depends on your volume, your ticketing status and how quickly you want to start."
+        ],
+        [
+          "image",
+          "/assets/img/blog/connect-to-gds-travel-agency-routes.jpg",
+          "Three ways a travel agency can connect to a GDS: direct, through a consolidator, or through an aggregator",
+          "Choose the route that fits your volume and ticketing status."
+        ],
+        [
+          "table",
+          [
+            "Route",
+            "How it works",
+            "Suits"
+          ],
+          [
+            [
+              "Direct GDS contract",
+              "Your own agreement, agency code and API credentials",
+              "Agencies with volume and their own ticketing"
+            ],
+            [
+              "Consolidator API",
+              "A consolidator's GDS access and ticketing, shared with you",
+              "Smaller agencies and sub-agents"
+            ],
+            [
+              "Aggregator API",
+              "One API that combines GDS, NDC and LCC content",
+              "Online agencies that want one integration"
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "The short answer.",
+          "If you have steady volume and your own ticketing authority, a direct GDS contract gives you the most control. If you are starting out, a consolidator or aggregator connection is usually faster and cheaper."
+        ],
+        [
+          "read",
+          "Flight booking API for travel agencies: GDS vs NDC vs LCC compared",
+          "/blog/flight-booking-api-travel-agency"
+        ],
+        [
+          "h2",
+          "Which GDS should you connect to?"
+        ],
+        [
+          "p",
+          "All three GDS providers offer airline content, booking and ticketing, so the best choice depends less on the technology and more on your market, your partners and your contract. Many agencies end up using more than one GDS over time, but it is usually wise to start with one and do it well."
+        ],
+        [
+          "table",
+          [
+            "Question",
+            "Why it matters"
+          ],
+          [
+            [
+              "Which airlines do your customers fly?",
+              "Content and fares for your key routes come first"
+            ],
+            [
+              "Which GDS does your consolidator use?",
+              "Shared tools and support make the start easier"
+            ],
+            [
+              "How strong is local support?",
+              "You need help in your time zone and language"
+            ],
+            [
+              "What do the contract terms say?",
+              "Segment commitments and incentives decide the real cost"
+            ],
+            [
+              "Does your software already support it?",
+              "Existing integrations save months of development"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Ask your airline partners and consolidator which GDS they work with most in your market, and ask other agencies about their experience with local support. Then ask each GDS for a written proposal so you can compare terms side by side."
+        ],
+        [
+          "h3",
+          "Direct connection or consolidator: a closer look"
+        ],
+        [
+          "p",
+          "A direct contract gives you your own agency code, your own content settings and a direct relationship with the GDS, which matters as you grow. It also brings commitments, such as segment targets, and you carry the technical and ticketing work yourself. A consolidator connection lets you start quickly with the consolidator's access and ticketing, but you depend on their prices, service fees and support."
+        ],
+        [
+          "p",
+          "Many agencies start through a consolidator, build volume and their own IATA accreditation, then move to a direct GDS contract when the numbers justify it. Plan your software so that moving from one route to the other does not mean starting again."
+        ],
+        [
+          "read",
+          "B2B flight portal for sub-agents: how to set one up",
+          "/blog/b2b-flight-portal-sub-agents"
+        ],
+        [
+          "h2",
+          "What you need before you contact a GDS"
+        ],
+        [
+          "p",
+          "A GDS will want to know who you are, where you sell and how you will issue tickets. Having these ready makes the first conversation shorter and the contract faster."
+        ],
+        [
+          "image",
+          "/assets/img/blog/connect-to-gds-travel-agency-checklist.jpg",
+          "Checklist of what a travel agency needs before connecting to a GDS",
+          "Prepare these items before your first call with a GDS account team."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Registered business:",
+              "a trade licence and the local tourism or travel agency licence your country requires."
+            ],
+            [
+              "Ticketing arrangement:",
+              "IATA accreditation with BSP settlement, or a consolidator that will issue for you."
+            ],
+            [
+              "Sales estimate:",
+              "how many segments or tickets you expect to book each month, by market."
+            ],
+            [
+              "Use case:",
+              "counter bookings, an online booking engine, a B2B portal for sub-agents, or all three."
+            ],
+            [
+              "Technology plan:",
+              "your own developers, a software vendor, or a ready travel ERP that already supports the GDS."
+            ],
+            [
+              "Contacts:",
+              "a person responsible for the contract and a technical contact for the integration."
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Why the ticketing arrangement matters"
+        ],
+        [
+          "p",
+          "Booking and ticketing are different steps. A GDS connection lets you search and book, but issuing tickets requires authority from the airlines, which most agencies get through IATA accreditation and settle through BSP. Without it, you can book through the GDS and have a consolidator issue the tickets, or connect through the consolidator's own access."
+        ],
+        [
+          "read",
+          "IATA GoLite accreditation: requirements and who it suits",
+          "/blog/iata-golite-accreditation"
+        ],
+        [
+          "cta",
+          "Planning your own GDS connection?",
+          "Book a free demo and see how GDS, NDC and low-cost fares come together in one search, with tickets flowing into your accounts in TravelSuite ERP."
+        ],
+        [
+          "h2",
+          "How to connect to a GDS step by step"
+        ],
+        [
+          "p",
+          "The exact process differs between providers and countries, but most direct connections follow the same path from first contact to the live system."
+        ],
+        [
+          "image",
+          "/assets/img/blog/connect-to-gds-travel-agency-steps.jpg",
+          "Steps to connect a travel agency to a GDS",
+          "Six steps from first contact to live bookings."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Contact the GDS account team.",
+              "Ask the local Amadeus, Sabre or Travelport office about agency contracts and API access in your market."
+            ],
+            [
+              "Agree the commercial terms.",
+              "Discuss the contract length, segment commitments, incentives and API fees, and read them carefully."
+            ],
+            [
+              "Receive your agency code.",
+              "The GDS sets up your agency identity, such as a Sabre pseudo city code (PCC) or a Travelport PCC."
+            ],
+            [
+              "Get test credentials.",
+              "You receive credentials for the test or pre-production environment to build and test the integration."
+            ],
+            [
+              "Build and certify.",
+              "Your developers or software vendor build the booking flow, then pass the provider's certification."
+            ],
+            [
+              "Go live.",
+              "The GDS issues production credentials, and you start with a small volume before opening every channel."
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Testing before you go live"
+        ],
+        [
+          "p",
+          "Test every flow you will use with real-looking cases: one-way and return trips, multi-city routes, families with children and infants, changes, cancellations and refunds. Check that fares, taxes and baggage shown to the customer match the GDS, and that every booking appears correctly in your accounts. Problems found in testing cost far less than problems found by customers."
+        ],
+        [
+          "table",
+          [
+            "Test case",
+            "What to check"
+          ],
+          [
+            [
+              "Return trip, one adult",
+              "Fare, taxes and baggage match the GDS"
+            ],
+            [
+              "Family with child and infant",
+              "Passenger types and prices are correct"
+            ],
+            [
+              "Multi-city route",
+              "Segments and connections are in the right order"
+            ],
+            [
+              "Date change",
+              "Penalty, fare difference and new ticket are recorded"
+            ],
+            [
+              "Cancellation and refund",
+              "Refund amount and accounts update correctly"
+            ],
+            [
+              "Sub-agent booking",
+              "Markup, wallet or credit and commission apply"
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Questions to ask the GDS account team"
+        ],
+        [
+          "ul",
+          [
+            "Which agreement types are available for an agency of our size in this market?",
+            "What are the segment commitments, and what happens if we book fewer segments?",
+            "Which incentives apply, and how and when are they paid?",
+            "Which APIs are included, and which cost extra?",
+            "How long do test credentials and certification usually take?",
+            "Who supports us after go-live, and in which hours and languages?",
+            "How much notice do we get when an API version is retired?"
+          ]
+        ],
+        [
+          "p",
+          "Write down the answers and keep them with your proposal. Clear answers before signing prevent most disputes later."
+        ],
+        [
+          "h3",
+          "Train the team before launch"
+        ],
+        [
+          "p",
+          "Counter staff and sub-agents need to know what changes when GDS fares appear in your own system: how to search, hold, price and issue, how markups show, and what to do when a fare changes before payment. A short training session and a one-page guide prevent most first-week mistakes, and they help the team trust the new system quickly."
+        ],
+        [
+          "h3",
+          "Protect credentials and card data"
+        ],
+        [
+          "p",
+          "Your GDS credentials give access to bookings and, often, ticketing, so treat them like bank passwords. Store them in your booking system's settings rather than in emails or spreadsheets, give each staff member their own login, and remove access when someone leaves. If you take card payments for tickets, card data must be handled under the PCI DSS security standard, so ask your payment provider and software vendor how they keep card details out of your own systems."
+        ],
+        [
+          "h3",
+          "An example timeline"
+        ],
+        [
+          "p",
+          "Every connection is different, but a simple plan helps you set expectations with your team and customers. Treat the stages below as an example, not a promise."
+        ],
+        [
+          "table",
+          [
+            "Stage",
+            "Main work",
+            "Who leads"
+          ],
+          [
+            [
+              "Commercial",
+              "Proposals, contract and agency code",
+              "Owner and GDS account team"
+            ],
+            [
+              "Technical setup",
+              "Test credentials and configuration",
+              "Developer or software vendor"
+            ],
+            [
+              "Testing",
+              "All booking, change and refund cases",
+              "Operations team"
+            ],
+            [
+              "Certification",
+              "Provider review of the booking flow",
+              "Developer and GDS"
+            ],
+            [
+              "Go-live",
+              "Production credentials and a small first volume",
+              "Whole team"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example only. Actual timing depends on the provider, your market and how much of the integration already exists."
+        ],
+        [
+          "h2",
+          "How Amadeus, Sabre and Travelport onboard agencies"
+        ],
+        [
+          "p",
+          "Each GDS has its own process and terms. These notes from their public developer material show what to expect, but the local account team always has the final word."
+        ],
+        [
+          "image",
+          "/assets/img/blog/connect-to-gds-travel-agency-providers.jpg",
+          "How Amadeus, Sabre and Travelport give travel agencies API access",
+          "Each GDS has its own onboarding path for agencies."
+        ],
+        [
+          "h3",
+          "Sabre"
+        ],
+        [
+          "p",
+          "Sabre's developer guides say an agency gets its PCC from its Sabre account manager, and API token credentials usually arrive by email after the account manager creates the API order. Sabre's glossary describes a PCC as the identifier that grants access to Sabre Red Workspace and Sabre APIs, and an iPCC as an identifier for online agencies that is limited to Sabre APIs. Prospective customers can register free on the Sabre Developer Hub to try a subset of the REST APIs."
+        ],
+        [
+          "h3",
+          "Travelport"
+        ],
+        [
+          "p",
+          "Travelport's documentation says API access starts with your Travelport representative. Your PCC is part of an access group that holds your organisation's settings, and it is included in the welcome letter when you are provisioned. You develop on a pre-production system, then request certification, and Travelport provides production credentials at the end of certification. Its documentation asks for at least 15 days' notice before moving to production."
+        ],
+        [
+          "h3",
+          "Amadeus"
+        ],
+        [
+          "p",
+          "Amadeus closed its Self-Service API portal on 17 July 2026, so agencies now reach Amadeus APIs through its Enterprise offering and the Amadeus account team. Access, pricing and certification are agreed with that team, based on your market, volume and the APIs you need."
+        ],
+        [
+          "read",
+          "Amadeus API pricing in 2027: what travel agencies really pay",
+          "/blog/amadeus-api-pricing"
+        ],
+        [
+          "table",
+          [
+            "Provider",
+            "Where access starts",
+            "Agency identity"
+          ],
+          [
+            [
+              "Sabre",
+              "Sabre account manager",
+              "PCC or iPCC"
+            ],
+            [
+              "Travelport",
+              "Travelport representative",
+              "PCC in an access group"
+            ],
+            [
+              "Amadeus",
+              "Amadeus account team",
+              "Set up with your Enterprise access"
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "How much it costs and how long it takes"
+        ],
+        [
+          "p",
+          "There is no public price list for a direct GDS connection. Costs depend on your market, volume and contract, and they usually include more than the GDS itself."
+        ],
+        [
+          "table",
+          [
+            "Cost item",
+            "What it covers",
+            "How it is set"
+          ],
+          [
+            [
+              "GDS contract and API fees",
+              "Access, transactions and support",
+              "Agreed with the GDS"
+            ],
+            [
+              "Segment terms",
+              "Commitments and incentives per booked segment",
+              "Part of the contract"
+            ],
+            [
+              "Development or software",
+              "Building or buying the booking system",
+              "Your developers or vendor"
+            ],
+            [
+              "Ticketing",
+              "IATA fees and security, or consolidator fees",
+              "IATA or your consolidator"
+            ],
+            [
+              "Ongoing work",
+              "Updates when APIs change versions",
+              "Your team or vendor"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Time also varies. Commercial talks can take weeks, and certification depends on how much of the booking flow you build. Using software that already supports the GDS usually shortens the technical part, because the integration and certification work has been done before. Read the contract terms on segments and incentives carefully: they can matter more over the years than the API fee itself."
+        ],
+        [
+          "read",
+          "Sabre API price: what it really costs a travel agency in 2027",
+          "/blog/sabre-api-pricing"
+        ],
+        [
+          "h2",
+          "After you connect: run the GDS inside your business"
+        ],
+        [
+          "p",
+          "Connecting is only the start. The value comes when every booking made through the GDS flows into the rest of your business without manual work."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Markups and fees:",
+              "apply your markup, commission and service fee automatically for each channel and agent."
+            ],
+            [
+              "Sub-agents:",
+              "let sub-agents book and issue from a B2B portal against their wallet or credit limit."
+            ],
+            [
+              "Accounts:",
+              "post each ticket, refund and reissue to customer, agent and supplier accounts as it happens."
+            ],
+            [
+              "BSP:",
+              "record sales, refunds and ADMs by airline and billing period, so reconciliation is a report, not a spreadsheet."
+            ],
+            [
+              "Mixed content:",
+              "show GDS fares next to NDC and low-cost carrier fares in one search."
+            ]
+          ]
+        ],
+        [
+          "read",
+          "BSP reconciliation for travel agencies: a step-by-step guide",
+          "/blog/bsp-reconciliation-travel-agency"
+        ],
+        [
+          "h2",
+          "Common mistakes when connecting to a GDS"
+        ],
+        [
+          "p",
+          "Most problems with GDS connections come from planning, not technology."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Signing before comparing:",
+              "accepting the first contract without comparing segment terms and incentives from other providers."
+            ],
+            [
+              "Forgetting ticketing:",
+              "connecting for bookings without a plan for who will issue and settle the tickets."
+            ],
+            [
+              "Building everything from scratch:",
+              "spending months on code that existing travel software already provides."
+            ],
+            [
+              "Testing too little:",
+              "going live without testing changes, refunds and complex itineraries."
+            ],
+            [
+              "Ignoring accounts:",
+              "bookings that do not reach the ledger make BSP and supplier reconciliation slow and error-prone."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Avoid these by treating the GDS connection as a project with an owner, a budget and a test plan. Decide early who issues tickets, how bookings reach your accounts and which software will run the whole flow. With those answers in place, the technical work becomes the easy part."
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP is travel agency software with a complete flight module. GDS API integration is included on the Enterprise plan, and it works with your own supplier credentials."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Content:",
+              "Amadeus, Sabre, Travelport and Galileo, plus airline NDC, low-cost carriers and aggregators such as Duffel or TBO, in one search."
+            ],
+            [
+              "Channels:",
+              "counter staff, online customers and sub-agents book from the same content, with your markup applied automatically."
+            ],
+            [
+              "Sub-agents:",
+              "sub-agents book and issue from their portal using a wallet or credit limit."
+            ],
+            [
+              "Accounts:",
+              "every ticket creates the invoice and ledger entries, and BSP sales, refunds and ADMs are recorded per airline and billing period."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Most agencies go live in 7 to 14 days. Flight connections take 2 to 4 weeks, depending on your supplier credentials. GDS and other supplier fees are not included in the plan price, and integration work is quoted separately."
+        ],
+        [
+          "cta",
+          "Ready to bring your GDS into one system?",
+          "Book a free demo and bring your GDS details. We will show how search, ticketing and accounts would work together in TravelSuite ERP."
+        ],
+        [
+          "sources",
+          [
+            [
+              "Sabre Developer Hub: How to navigate the Sabre universe",
+              "https://beta.developer.sabre.com/docs/travel-agency/guides/onboarding/sabre-universe"
+            ],
+            [
+              "Sabre Developer Hub: Get a token",
+              "https://developer.sabre.com/guide/get-token/get-token.html"
+            ],
+            [
+              "Sabre Developer Hub: Glossary",
+              "https://beta.developer.sabre.com/guides/travel-agency/concepts/glossary"
+            ],
+            [
+              "Travelport: Authentication",
+              "https://developer.travelport.com/docs/getting-started/authentication"
+            ],
+            [
+              "Travelport: Ready to certify?",
+              "https://support.travelport.com/webhelp/JSONAPIs/Airv11/Content/GeneralProject/ReadytoCertify.htm"
+            ],
+            [
+              "Amadeus for Developers: Self-Service vs Enterprise",
+              "https://developers.amadeus.com/faqApi?category=Self-Service+vs+Enterprise"
+            ],
+            [
+              "IATA: Billing and Settlement Plan (BSP)",
+              "https://www.iata.org/en/services/finance/bsp/"
+            ]
+          ]
+        ],
+        [
+          "links",
+          [
+            [
+              "Flight Tickets",
+              "/features/flights"
+            ],
+            [
+              "B2B & B2C Booking",
+              "/features/b2b"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "B2B consolidators",
+              "/solutions/b2b-consolidators"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Connecting to a GDS is a business decision as much as a technical one. Book a free demo of TravelSuite ERP to see how your GDS, NDC and low-cost content could run in one system, from search to accounts."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Choose direct, consolidator or aggregator access first",
+          "Plan ticketing before you connect",
+          "Each GDS gives you an agency code and credentials",
+          "Certification comes before production access",
+          "Connect bookings to your accounts from day one"
+        ],
+        "faqs": [
+          [
+            "How does a travel agency connect to a GDS?",
+            "The agency contacts the local account team of Amadeus, Sabre or Travelport, agrees a contract, and receives an agency code and API credentials. Its developers or software vendor build the booking flow on a test system, pass the provider's certification and then receive production credentials. Smaller agencies often connect through a consolidator or aggregator instead."
+          ],
+          [
+            "Do I need IATA accreditation to connect to a GDS?",
+            "You can often book through a GDS without IATA accreditation, but issuing tickets in your own name normally requires ticketing authority, which most agencies get through IATA accreditation with BSP settlement. Without it, a consolidator can issue the tickets for you, or you can connect through the consolidator's own GDS access."
+          ],
+          [
+            "What is a PCC in Sabre or Travelport?",
+            "A pseudo city code, or PCC, is the agency identifier a GDS uses for your bookings and settings. Sabre describes a PCC as the identifier that grants access to Sabre Red Workspace and Sabre APIs, and an iPCC as one for online agencies limited to APIs. Travelport includes your PCC in an access group set up when you are provisioned."
+          ],
+          [
+            "How long does it take to connect to a GDS?",
+            "It varies. Commercial talks can take several weeks, and the technical work depends on how much you build yourself. Certification and the move to production add more time; Travelport, for example, asks for at least 15 days' notice before production. Using software that already supports the GDS usually shortens the technical part."
+          ],
+          [
+            "How much does a GDS connection cost?",
+            "There is no public price list. Costs are agreed with the GDS and usually include API or transaction fees and segment terms, plus your development or software costs, ticketing costs such as IATA fees or consolidator fees, and ongoing updates when APIs change. Compare contracts carefully before signing."
+          ],
+          [
+            "Which TravelSuite ERP plan includes GDS integration?",
+            "GDS API integration is included on the Enterprise plan and works with your own supplier credentials for Amadeus, Sabre, Travelport and Galileo, alongside NDC and low-cost carriers. Supplier fees are not included in the plan price, integration is quoted separately, and flight connections usually take 2 to 4 weeks depending on your credentials."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
       "slug": "iata-golite-accreditation",
       "cat": "Guides",
       "icon": "i-award",
@@ -13640,6 +15694,11 @@
           "/features/vendors"
         ],
         [
+          "read",
+          "How to connect to a GDS: a step-by-step guide for travel agencies",
+          "/blog/connect-to-gds-travel-agency"
+        ],
+        [
           "h2",
           "GDS integration in Bangladesh: the usual path"
         ],
@@ -15119,6 +17178,11 @@
           "read",
           "WhatsApp for travel agencies: turning chats into bookings",
           "/blog/whatsapp-for-travel-agencies"
+        ],
+        [
+          "read",
+          "Hajj and Umrah software: what to look for before you buy",
+          "/blog/hajj-umrah-software"
         ],
         [
           "h2",
@@ -16984,6 +19048,11 @@
           "read",
           "Travel CRM for travel agencies",
           "/features/crm"
+        ],
+        [
+          "read",
+          "Omnichannel inbox for travel agencies: WhatsApp, Messenger and Instagram",
+          "/blog/omnichannel-inbox-travel-agency"
         ],
         [
           "h2",
