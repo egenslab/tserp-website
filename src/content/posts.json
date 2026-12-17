@@ -9,6 +9,2091 @@
   ],
   "items": [
     {
+      "slug": "b2b-flight-portal-sub-agents",
+      "cat": "Guides",
+      "icon": "i-layers",
+      "color": "#2c5d3f",
+      "cover": "/assets/img/blog/b2b-flight-portal-sub-agents-guide.jpg",
+      "date": "17 December 2026",
+      "title": "B2B flight portal for sub-agents: how to set one up",
+      "seoTitle": "B2B flight portal for sub-agents: how to set one up",
+      "metaDescription": "How to set up a B2B flight portal for sub-agents: content, ticketing, markup, wallets and credit limits, features to look for and mistakes to avoid.",
+      "excerpt": "Let your sub-agents search, book and issue tickets themselves, under your rules. What you need, how to set up a B2B flight portal and how to control credit and pricing.",
+      "tags": [
+        "B2B Flight Portal",
+        "Sub-Agents",
+        "B2B Travel",
+        "Consolidator",
+        "Flight Booking",
+        "Travel Agency Software"
+      ],
+      "body": [
+        [
+          "p",
+          "A B2B flight portal for sub-agents is a private booking website where the travel agents you supply can search fares, book and issue tickets themselves, using a wallet or credit limit you control. Instead of taking requests on WhatsApp and issuing every ticket at your own counter, you set the rules once: which airlines and fares each agent sees, what markup applies and how much credit they have. The portal does the rest, and every ticket lands in your accounts."
+        ],
+        [
+          "p",
+          "This guide explains how a B2B flight portal works, what you need before you launch, how to set one up step by step, how to handle markup, commission and credit, and the mistakes that cost consolidators money. It is written for B2B consolidators, ticketing agencies and wholesalers in Bangladesh, Malaysia, Indonesia, the Gulf, Türkiye, the UK and the USA who sell flights through a network of smaller agencies."
+        ],
+        [
+          "h2",
+          "What is a B2B flight portal for sub-agents?"
+        ],
+        [
+          "p",
+          "A consolidator buys airline content through a GDS, NDC connections, low-cost carriers or other suppliers, and resells it to smaller agencies called sub-agents. Those sub-agents usually do not have their own IATA accreditation or GDS contract, so they depend on the consolidator to price and issue tickets for their customers."
+        ],
+        [
+          "p",
+          "A B2B flight portal turns that relationship into self-service. Each sub-agent gets a login, searches the content you allow, sees prices with your markup applied and issues tickets against their balance. You stay in control of the content, the price and the risk, but your staff no longer have to handle every booking by hand."
+        ],
+        [
+          "table",
+          [
+            "Topic",
+            "Manual model",
+            "B2B flight portal"
+          ],
+          [
+            [
+              "How agents book",
+              "Requests by phone, WhatsApp or email",
+              "Agents search and book themselves"
+            ],
+            [
+              "Pricing",
+              "Staff add markup by hand",
+              "Markup rules applied automatically"
+            ],
+            [
+              "Payment",
+              "Bank transfers checked one by one",
+              "Wallet or credit limit checked before ticketing"
+            ],
+            [
+              "Working hours",
+              "Only when your team is online",
+              "Agents book at any time"
+            ],
+            [
+              "Accounts",
+              "Tickets entered again in accounting",
+              "Every ticket posts to the agent ledger"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The difference grows with volume. With a handful of agents, manual work is manageable. With fifty or a hundred agents across several cities, it becomes the main limit on how fast you can grow."
+        ],
+        [
+          "h2",
+          "Who needs a B2B flight portal?"
+        ],
+        [
+          "p",
+          "A portal makes sense when sub-agents are a real part of your sales, not an occasional extra. These are the most common cases."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Consolidators with many sub-agents:",
+              "the portal replaces a queue of requests with self-service booking."
+            ],
+            [
+              "IATA-accredited ticketing agencies:",
+              "smaller agencies in your city or region can issue through your accreditation, under your rules."
+            ],
+            [
+              "Hajj and Umrah operators:",
+              "partner agencies book group seats and pilgrims' flights without calling your office."
+            ],
+            [
+              "Wholesalers with partners abroad:",
+              "agents in other countries book in their own time zone and currency."
+            ],
+            [
+              "Growing retail agencies:",
+              "a first group of partner agencies can become a second sales channel."
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "A simple test.",
+          "If your staff spend more time re-keying sub-agent requests than selling, or if agents complain that they wait for prices, a B2B flight portal will usually pay for itself in saved time alone."
+        ],
+        [
+          "read",
+          "B2B travel agent commission: tracking sales from booking to payout",
+          "/blog/b2b-agent-commission-payouts"
+        ],
+        [
+          "h2",
+          "What you need before you launch a B2B flight portal"
+        ],
+        [
+          "p",
+          "The portal is the visible part. Behind it sit your airline content, your ticketing authority and your rules. Prepare these first, because they decide what you can sell and how safely."
+        ],
+        [
+          "image",
+          "/assets/img/blog/b2b-flight-portal-sub-agents-needs.jpg",
+          "What a consolidator needs before launching a B2B flight portal: content, ticketing, rules and accounts",
+          "The four building blocks behind a B2B flight portal."
+        ],
+        [
+          "table",
+          [
+            "Building block",
+            "What it means",
+            "Questions to answer"
+          ],
+          [
+            [
+              "Airline content",
+              "GDS, NDC, low-cost and aggregator fares",
+              "Which suppliers and credentials will you connect?"
+            ],
+            [
+              "Ticketing authority",
+              "Your IATA accreditation or a ticketing partner",
+              "Who issues tickets, and under whose code?"
+            ],
+            [
+              "Commercial rules",
+              "Markup, commission, service fees and credit",
+              "How do prices and limits differ per agent?"
+            ],
+            [
+              "Accounts",
+              "Agent ledgers, supplier payables and BSP",
+              "How will each ticket reach your books?"
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Airline content"
+        ],
+        [
+          "p",
+          "Most consolidators connect at least one GDS such as Amadeus, Sabre, Travelport or Galileo. Many add NDC connections for airlines that sell richer fares that way, and low-cost carriers through their own APIs or aggregators. The more sources you connect, the better your prices, but each one needs credentials, testing and support."
+        ],
+        [
+          "h3",
+          "Ticketing authority"
+        ],
+        [
+          "p",
+          "Tickets are issued under an IATA accreditation or through a ticketing partner. If you are IATA accredited, sub-agent sales are issued under your code and settled through IATA's Billing and Settlement Plan (BSP). This means you carry the airline payment risk for every ticket your sub-agents issue, which is why credit control matters so much."
+        ],
+        [
+          "h3",
+          "Commercial rules"
+        ],
+        [
+          "p",
+          "Decide your default markup and service fees, which agents get special terms and how much credit each agent can use. Write these rules down before you configure anything. A clear rule book makes setup faster and avoids arguments with agents later."
+        ],
+        [
+          "read",
+          "IATA accreditation for travel agencies: a step-by-step guide",
+          "/blog/iata-accreditation-travel-agency"
+        ],
+        [
+          "h2",
+          "How to set up a B2B flight portal step by step"
+        ],
+        [
+          "p",
+          "Whether you build the portal yourself or use ready-made software, the setup follows the same order. Doing the steps in this order avoids launching with missing rules or untested content."
+        ],
+        [
+          "image",
+          "/assets/img/blog/b2b-flight-portal-sub-agents-steps.jpg",
+          "Steps to set up a B2B flight portal for sub-agents, from connecting suppliers to onboarding agents",
+          "The setup path for a B2B flight portal."
+        ],
+        [
+          "flow",
+          [
+            "Connect suppliers",
+            "Set markup and fees",
+            "Add agents and limits",
+            "Test bookings",
+            "Launch and train"
+          ],
+          "The usual order for launching a B2B flight portal."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Connect your suppliers:",
+              "add your GDS, NDC, low-cost and aggregator credentials, set the order they are searched in and test real routes."
+            ],
+            [
+              "Set markup, fees and commission:",
+              "configure default rules by airline, route or fare type, plus any agent-specific terms."
+            ],
+            [
+              "Add agents and credit limits:",
+              "create each sub-agent with contact details, status, wallet or credit limit and the content they may see."
+            ],
+            [
+              "Test end to end:",
+              "book, issue, void, reissue and refund test tickets, and check that each one posts correctly to the agent ledger."
+            ],
+            [
+              "Brand and launch:",
+              "put the portal on your own domain with your logo, then train agents and give them a short guide."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Plan for the first month after launch as part of the project. Agents will ask questions, find fares they expected but cannot see and request changes to their limits. A named contact on your team for agent support makes adoption much faster."
+        ],
+        [
+          "h3",
+          "Moving existing agents across"
+        ],
+        [
+          "p",
+          "Most consolidators already have agents and balances in spreadsheets or an older system. Import the agent list and opening balances before launch, so every agent starts with the correct figure. Ask each agent to confirm their opening balance in writing, which prevents disputes later."
+        ],
+        [
+          "cta",
+          "Still issuing sub-agent tickets by hand?",
+          "Book a free demo and see how your agents could search, book and issue from their own portal, with your markup and credit rules applied."
+        ],
+        [
+          "h3",
+          "A simple onboarding plan for sub-agents"
+        ],
+        [
+          "ol",
+          [
+            "Send each agent their login, a one-page guide and the name of their contact on your team.",
+            "Run a short online session that covers search, booking, ticketing and how to top up the wallet.",
+            "Let new agents issue a few tickets on a prepaid wallet before you offer any credit.",
+            "Collect questions from the first two weeks and add the answers to the guide.",
+            "Check each agent's first statement with them, so they trust the figures in the portal."
+          ]
+        ],
+        [
+          "p",
+          "Good onboarding is cheap compared with the cost of agents who give up and go back to WhatsApp. Agents who learn the portal in the first week usually keep using it."
+        ],
+        [
+          "h2",
+          "Build, buy or white-label a B2B flight portal?"
+        ],
+        [
+          "p",
+          "There are three ways to get a B2B flight portal. The right one depends on your volume, your in-house technical team and how quickly you need to launch."
+        ],
+        [
+          "table",
+          [
+            "Option",
+            "Upfront effort",
+            "Ongoing effort",
+            "Best for"
+          ],
+          [
+            [
+              "Build your own",
+              "Very high: search, ticketing, after-sales and accounts",
+              "High: supplier changes and support",
+              "Large consolidators with a strong IT team"
+            ],
+            [
+              "Ready-made software",
+              "Low: configuration, credentials and training",
+              "Low: updates handled by the vendor",
+              "Most consolidators and ticketing agencies"
+            ],
+            [
+              "Supplier's white-label portal",
+              "Very low: branding only",
+              "Low, but limited control",
+              "Testing the B2B model with a few agents"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Building your own gives full control but takes a long time, and the work never ends because suppliers keep changing their APIs. A supplier's white-label portal is quick, but you are limited to that supplier's content and rules, and your agent data sits in their system. Ready-made software with your own supplier connections sits in the middle: you keep control of content, pricing and data without building everything yourself."
+        ],
+        [
+          "lp",
+          "Ask about data ownership.",
+          "Whichever option you choose, make sure you can export your agent list, balances and booking history. Your agent network is one of your most valuable assets, and you should never be locked out of it."
+        ],
+        [
+          "h2",
+          "Markup, commission and service fees on a B2B portal"
+        ],
+        [
+          "p",
+          "Pricing is where a B2B flight portal earns or loses money. You need rules that are simple enough to manage and flexible enough to reward your best agents."
+        ],
+        [
+          "table",
+          [
+            "Pricing element",
+            "How it works",
+            "Typical use"
+          ],
+          [
+            [
+              "Markup",
+              "An amount or percentage you add to the supplier fare",
+              "Your margin on each ticket"
+            ],
+            [
+              "Agent commission",
+              "An amount or percentage you pass to the agent",
+              "Rewarding volume and loyalty"
+            ],
+            [
+              "Service fee",
+              "A fixed charge per ticket or per change",
+              "Covering issuing and after-sales work"
+            ],
+            [
+              "Agent-specific rules",
+              "Different terms for named agents",
+              "Key partners and new markets"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Keep the number of special rules small. Every exception has to be explained to staff, tested after changes and checked when an agent questions a price. Many consolidators use two or three agent tiers instead of a different deal for every agent."
+        ],
+        [
+          "lp",
+          "Show agents a clear price.",
+          "An agent should see the fare, taxes and their own net cost before they issue. If prices are unclear, agents call your office to check, which removes the time the portal was meant to save."
+        ],
+        [
+          "h3",
+          "When commission becomes payable"
+        ],
+        [
+          "p",
+          "Decide when an agent's commission becomes available: when the booking is confirmed or when it is completed. Waiting until completion is safer, because cancelled or refunded tickets never reach the agent's available balance. Whatever you choose, show agents their earned, paid and available amounts, so they do not have to ask."
+        ],
+        [
+          "h2",
+          "Wallets, credit limits and risk control"
+        ],
+        [
+          "p",
+          "If tickets are issued under your IATA code, every ticket a sub-agent issues is money you owe the airline through BSP, whether or not the agent has paid you. Credit control is therefore the most important setting in a B2B flight portal."
+        ],
+        [
+          "image",
+          "/assets/img/blog/b2b-flight-portal-sub-agents-credit.jpg",
+          "Wallet and credit limit options for sub-agents on a B2B flight portal",
+          "Two common ways to control what sub-agents can spend."
+        ],
+        [
+          "table",
+          [
+            "Model",
+            "How it works",
+            "Risk to you"
+          ],
+          [
+            [
+              "Prepaid wallet",
+              "The agent tops up first and tickets are deducted from the balance",
+              "Low"
+            ],
+            [
+              "Credit limit",
+              "The agent can issue up to an agreed amount and pays later",
+              "Medium to high"
+            ],
+            [
+              "Mixed",
+              "A wallet for most agents and credit for trusted partners",
+              "Controlled"
+            ]
+          ]
+        ],
+        [
+          "ul",
+          [
+            "Start new agents on a prepaid wallet and offer credit only after a trading history.",
+            "Set credit limits in line with your own BSP remittance cycle, so agents pay you before you pay airlines.",
+            "Block ticketing automatically when an agent reaches the limit, instead of relying on staff to notice.",
+            "Review overdue balances every week and pause agents who repeatedly pay late.",
+            "Record every top-up and payment against the agent ledger on the same day."
+          ]
+        ],
+        [
+          "p",
+          "A portal that checks the balance before ticketing protects you far better than a monthly statement. The check happens at the moment of risk, not weeks later."
+        ],
+        [
+          "h3",
+          "Reports to check every week"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Agent balances:",
+              "who owes you what, and who is close to their credit limit."
+            ],
+            [
+              "Overdue payments:",
+              "agents who missed their payment date, with the amount and number of days."
+            ],
+            [
+              "Sales by agent:",
+              "which agents are growing and which have stopped booking."
+            ],
+            [
+              "Voids, refunds and ADMs by agent:",
+              "patterns that show an agent needs training or tighter rules."
+            ]
+          ]
+        ],
+        [
+          "read",
+          "Sales are not profit: how to read your travel agency profit and loss",
+          "/blog/travel-agency-profit-and-loss"
+        ],
+        [
+          "h2",
+          "Features to look for in a B2B flight portal"
+        ],
+        [
+          "p",
+          "When you compare software, check these features against your own way of working. A demo with your real routes and agent rules tells you more than any feature list."
+        ],
+        [
+          "image",
+          "/assets/img/blog/b2b-flight-portal-sub-agents-features.jpg",
+          "Checklist of features to look for in a B2B flight portal for sub-agents",
+          "Features worth checking before you choose a B2B flight portal."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Multi-supplier search:",
+              "GDS, NDC and low-cost fares in one result list, with a priority order and fallback if a supplier does not respond."
+            ],
+            [
+              "Content control per agent:",
+              "the ability to decide which airlines and fares each agent can see and issue."
+            ],
+            [
+              "Agent-wise pricing:",
+              "markup, commission and service fees by agent or agent group."
+            ],
+            [
+              "Wallet and credit control:",
+              "balance checks before ticketing and automatic blocks at the limit."
+            ],
+            [
+              "Full ticket life cycle:",
+              "issue, void, reissue and refund from the portal, with penalties and fees posted automatically."
+            ],
+            [
+              "Time-limit alerts:",
+              "warnings before held bookings expire, so agents do not lose seats."
+            ],
+            [
+              "Agent ledgers and statements:",
+              "every ticket, payment and refund on the agent's account in real time."
+            ],
+            [
+              "BSP and supplier reconciliation:",
+              "sales, refunds and ADMs recorded per airline and billing period."
+            ],
+            [
+              "White-label branding:",
+              "your domain, logo and colours, so agents see your brand."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Also ask how the portal connects to the rest of your business. If hotels, packages, visas or Hajj and Umrah are part of what you sell, agents and accounts should work the same way across all of them."
+        ],
+        [
+          "h2",
+          "Common mistakes when launching a B2B flight portal"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Launching without credit rules:",
+              "agents issue more than they can pay, and you carry the airline debt."
+            ],
+            [
+              "Too many special deals:",
+              "pricing becomes impossible to check and staff lose track of exceptions."
+            ],
+            [
+              "Showing every fare to every agent:",
+              "agents issue fares with complex rules they do not understand, which leads to ADMs and complaints."
+            ],
+            [
+              "Skipping after-sales testing:",
+              "voids, reissues and refunds fail in the first busy week."
+            ],
+            [
+              "Keeping accounts separate:",
+              "tickets are re-entered by hand and agent balances drift from reality."
+            ],
+            [
+              "No onboarding plan:",
+              "agents keep calling your office because nobody showed them how the portal works."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Most of these mistakes come from treating the portal as a website project. It is really a change to how your business sells, prices and collects money, so involve your ticketing, accounts and agent support teams from the start."
+        ],
+        [
+          "read",
+          "Flight booking API for travel agencies: GDS vs NDC vs LCC compared",
+          "/blog/flight-booking-api-travel-agency"
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP is travel agency software with a flight module and B2B agent management in one system. Sub-agents book and issue from their portal using their wallet or credit limit, and you control which airlines and fares they see."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Airline content:",
+              "connect Amadeus, Sabre, Travelport and Galileo, airline NDC APIs, low-cost carriers and aggregators such as Duffel or TBO with your own credentials."
+            ],
+            [
+              "Agent-wise pricing:",
+              "markup, commission and service fees per agent, with a default commission as a percentage or a fixed amount per booking."
+            ],
+            [
+              "Full ticketing flow:",
+              "PNR creation, ticket issue, reissue, void and refund, with time-limit alerts for held bookings."
+            ],
+            [
+              "Commission and payouts:",
+              "earned, paid and available commission for every agent, with payouts recorded against the balance."
+            ],
+            [
+              "Accounts built in:",
+              "every ticket creates invoice and ledger entries, and BSP sales, refunds and ADMs are recorded per airline and billing period."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "B2B agents with commission and payouts are part of the Business plan, and GDS API integrations are part of the Enterprise plan. Suppliers charge their own fees under your contracts with them, and we quote separately for connecting each integration. We import your agent list and opening balances from Excel during setup, and most businesses go live in 7 to 14 days."
+        ],
+        [
+          "figure",
+          "plans"
+        ],
+        [
+          "cta",
+          "Ready to give your sub-agents their own portal?",
+          "Book a free demo with your routes and agent rules, and we will show how bookings, credit and commission would run in TravelSuite ERP."
+        ],
+        [
+          "links",
+          [
+            [
+              "B2B & B2C Booking",
+              "/features/b2b"
+            ],
+            [
+              "Flight Tickets",
+              "/features/flights"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "B2B consolidators",
+              "/solutions/b2b-consolidators"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ],
+            [
+              "Success stories",
+              "/success-stories"
+            ]
+          ]
+        ],
+        [
+          "sources",
+          [
+            [
+              "IATA: Billing and Settlement Plan (BSP)",
+              "https://www.iata.org/en/services/finance/bsp/"
+            ],
+            [
+              "IATA: BSPlink",
+              "https://www.iata.org/en/services/finance/bsp/bsplink/"
+            ],
+            [
+              "IATA: BSP Manual for Agents",
+              "https://www.iata.org/en/fmc-documents/0067436c-e840-469b-b815-18153ac972d2/"
+            ],
+            [
+              "IATA: Distribution with Offers and Orders (NDC)",
+              "https://www.iata.org/en/programs/airline-distribution/retailing/ndc/"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "A B2B flight portal lets your sub-agents sell more while your team does less re-keying and chasing. If you want to see how it would work with your own agents, content and credit rules, book a free demo with TravelSuite ERP."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "A B2B portal turns sub-agent requests into self-service bookings",
+          "Prepare content, ticketing, pricing rules and accounts before launch",
+          "Credit control is the most important setting",
+          "Keep agent pricing rules simple and visible",
+          "Every ticket should post to the agent ledger automatically"
+        ],
+        "faqs": [
+          [
+            "What is a B2B flight portal?",
+            "A B2B flight portal is a private booking website for travel agents. A consolidator gives each sub-agent a login, and the agent searches fares, books and issues tickets against a wallet or credit limit. The consolidator controls the content, markup, commission and credit, and every ticket posts to the agent's ledger and the consolidator's accounts automatically."
+          ],
+          [
+            "Do I need IATA accreditation to run a B2B flight portal?",
+            "You need a way to issue tickets. IATA-accredited consolidators issue sub-agent tickets under their own code and settle through BSP. Without accreditation, you can issue through a ticketing partner or consolidator's API. Your choice affects your margins and your risk, because tickets issued under your code are your payment responsibility to the airlines."
+          ],
+          [
+            "How do sub-agents pay on a B2B flight portal?",
+            "The two common models are a prepaid wallet and a credit limit. With a wallet, the agent tops up first and tickets are deducted from the balance. With credit, the agent can issue up to an agreed amount and pays later. Many consolidators start new agents on a wallet and offer credit only after a trading history."
+          ],
+          [
+            "Can I set different prices for different agents?",
+            "Yes, most B2B flight portals let you set markup, commission and service fees by agent or agent group. Keep the number of special rules small, because every exception must be managed and checked. Many consolidators use two or three agent tiers rather than a separate deal for every agent."
+          ],
+          [
+            "Can sub-agents handle refunds and reissues themselves?",
+            "That depends on the software and on your rules. A complete portal lets agents request or process voids, reissues and refunds from the booking, with penalties and service fees posted automatically. Many consolidators allow simple changes in the portal and keep complex reissues with their own ticketing team."
+          ],
+          [
+            "How long does it take to launch a B2B flight portal?",
+            "With ready-made software, the main factors are your supplier credentials, your pricing rules and moving existing agents across. Configuration and training can take one to two weeks once credentials are ready. Building a portal from scratch takes much longer, because search, ticketing, after-sales and accounting all have to be developed and tested."
+          ]
+        ]
+      },
+      "read": 15
+    },
+    {
+      "slug": "bsp-reconciliation-travel-agency",
+      "cat": "Guides",
+      "icon": "i-receipt",
+      "color": "#5a3e8a",
+      "cover": "/assets/img/blog/bsp-reconciliation-travel-agency-guide.jpg",
+      "date": "17 December 2026",
+      "title": "BSP reconciliation for travel agencies: a step-by-step guide",
+      "seoTitle": "BSP reconciliation for travel agencies: step-by-step guide",
+      "metaDescription": "BSP reconciliation for travel agencies step by step: how BSP billing works, matching tickets, fixing differences, handling ADMs and a routine checklist.",
+      "excerpt": "Match every BSP billing to your own sales before you remit. How BSP billing works, how to reconcile ticket by ticket, how to handle ADMs and a checklist for every period.",
+      "tags": [
+        "BSP Reconciliation",
+        "BSP",
+        "IATA",
+        "ADM",
+        "Travel Agency Accounting",
+        "Flight Ticketing"
+      ],
+      "body": [
+        [
+          "p",
+          "BSP reconciliation for travel agencies means checking, every billing period, that the tickets, refunds and memos IATA bills you for match what your own records say you sold. If the two lists agree, you remit the right amount on time. If they do not, you find the difference before the money leaves your account: a ticket issued twice, a refund that never reached billing, a wrong commission or an Agency Debit Memo (ADM) you could still dispute."
+        ],
+        [
+          "p",
+          "This step-by-step guide explains how BSP billing works, which BSPlink reports to use, how to reconcile a billing period, how to handle ADMs and ACMs and how to set up a routine that takes hours instead of days. It is written for owners, accountants and ticketing managers of IATA-accredited travel agencies and consolidators."
+        ],
+        [
+          "note",
+          "General information based on IATA's public BSP material available in December 2026. BSP rules, calendars and dispute timelines vary by market and change over time, so always follow the BSP Manual for Agents and the local procedures for your country. This is not accounting or legal advice."
+        ],
+        [
+          "h2",
+          "What is BSP and why reconciliation matters"
+        ],
+        [
+          "p",
+          "IATA's Billing and Settlement Plan (BSP) sits between accredited travel agents and the airlines they sell for. Instead of paying every airline separately, an agent receives one billing per period and makes one remittance, and IATA distributes the money to the airlines. BSPlink is IATA's online system where agents see their billings, memos and reports."
+        ],
+        [
+          "p",
+          "For cash sales, IATA's BSP Manual explains that the agent holds the money in trust for the airline until the remittance date. Card sales work differently: the airline receives payment directly from the card processor. This is why your BSP billing does not equal your total ticket sales, and why you need to reconcile both sides carefully."
+        ],
+        [
+          "table",
+          [
+            "Term",
+            "What it means",
+            "Why it matters"
+          ],
+          [
+            [
+              "Billing period",
+              "The period for which IATA renders a billing",
+              "The unit you reconcile"
+            ],
+            [
+              "Remittance date",
+              "The date your payment must reach the clearing bank",
+              "Your hard deadline"
+            ],
+            [
+              "Billing analysis",
+              "The detailed list of transactions billed to your code",
+              "Your main reconciliation report"
+            ],
+            [
+              "ADM",
+              "Agency Debit Memo: a charge an airline raises against you",
+              "Money you may be able to dispute"
+            ],
+            [
+              "ACM",
+              "Agency Credit Memo: a credit an airline raises for you",
+              "Money you should make sure you receive"
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "Why it matters.",
+          "BSP is usually the largest payment a ticketing agency makes. A small error repeated across many tickets, or a missed ADM dispute, can wipe out the margin of a whole billing period. Reconciliation is how you catch it while you can still act."
+        ],
+        [
+          "h2",
+          "How BSP billing and remittance work"
+        ],
+        [
+          "p",
+          "The frequency of billings and remittances is set for each market. IATA's BSP Manual says the Passenger Agency Conference sets it on the recommendation of the local joint council, and the BSP calendar for your country lists the dates. In recent years IATA has been moving many markets towards weekly remittance, so check your local calendar rather than relying on what you did a few years ago."
+        ],
+        [
+          "image",
+          "/assets/img/blog/bsp-reconciliation-travel-agency-cycle.jpg",
+          "The BSP billing cycle for a travel agency: sell, report, bill, reconcile and remit",
+          "The BSP cycle a travel agency goes through every billing period."
+        ],
+        [
+          "flow",
+          [
+            "Issue tickets",
+            "Transactions reported",
+            "Billing published",
+            "Reconcile",
+            "Remit by the due date"
+          ],
+          "The BSP cycle repeats every billing period."
+        ],
+        [
+          "p",
+          "IATA's manual also asks agents to log in to BSPlink frequently, at least once per billing period, to review pending ADMs and verify their billings. It notes that billing reports stay available in BSPlink for a limited time before they are archived, so download and keep each period's reports as part of your routine."
+        ],
+        [
+          "h3",
+          "What appears in your BSP billing"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Sales:",
+              "tickets and EMDs issued on your IATA code, with fare, taxes and commission."
+            ],
+            [
+              "Refunds:",
+              "refunds processed through BSP, which reduce the amount you owe."
+            ],
+            [
+              "Memos:",
+              "ADMs that increase the amount you owe and ACMs that reduce it."
+            ],
+            [
+              "Card and cash split:",
+              "card sales are settled by the airline with the card processor, so only cash amounts are remitted by you."
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Card sales and BSP"
+        ],
+        [
+          "p",
+          "Card sales still appear in your BSP billing, but the airline collects the money from the card processor, not from you. Your reconciliation should check that each card sale is billed as card, not cash. If a card sale is billed as cash, you could end up paying the airline for money you never collected, so treat form-of-payment errors as urgent."
+        ],
+        [
+          "read",
+          "IATA accreditation for travel agencies: a step-by-step guide",
+          "/blog/iata-accreditation-travel-agency"
+        ],
+        [
+          "h2",
+          "BSP reconciliation step by step"
+        ],
+        [
+          "p",
+          "A good reconciliation follows the same steps every period. The aim is simple: every line in IATA's billing should match a line in your records, and every line in your records should appear in the billing."
+        ],
+        [
+          "image",
+          "/assets/img/blog/bsp-reconciliation-travel-agency-steps.jpg",
+          "Step-by-step BSP reconciliation process for travel agencies",
+          "Six steps to reconcile a BSP billing period."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Download the billing:",
+              "save the billing analysis and memo reports for the period from BSPlink."
+            ],
+            [
+              "Export your own sales:",
+              "list every ticket, EMD, void, refund and reissue issued on your IATA code in the same period, from your booking or accounting system."
+            ],
+            [
+              "Match ticket by ticket:",
+              "match on ticket number first, then compare fare, taxes, commission and form of payment."
+            ],
+            [
+              "Investigate differences:",
+              "list every unmatched or different line and find its cause before the remittance date."
+            ],
+            [
+              "Review memos:",
+              "check every new ADM and ACM, and dispute ADMs you believe are wrong within the allowed time."
+            ],
+            [
+              "Remit and record:",
+              "pay the agreed amount by the remittance date and post the billing, payment and any differences to your accounts."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Matching on ticket number is essential. Matching on totals alone hides errors that cancel each other out, such as one ticket billed twice and another missing."
+        ],
+        [
+          "h3",
+          "What to compare on each ticket"
+        ],
+        [
+          "table",
+          [
+            "Field",
+            "Your records",
+            "BSP billing"
+          ],
+          [
+            [
+              "Ticket number",
+              "From the issued ticket",
+              "Must appear once"
+            ],
+            [
+              "Fare and taxes",
+              "As sold and ticketed",
+              "Should match exactly"
+            ],
+            [
+              "Commission",
+              "As agreed with the airline",
+              "Should match the airline's set-up"
+            ],
+            [
+              "Form of payment",
+              "Cash or card as collected",
+              "Decides what you remit"
+            ],
+            [
+              "Status",
+              "Issued, void, refunded or reissued",
+              "Must reflect the same status"
+            ]
+          ]
+        ],
+        [
+          "cta",
+          "Spending days on BSP every billing period?",
+          "Book a free demo and see how tickets, refunds and ADMs can be recorded per airline and billing period, ready to match against your BSP billing."
+        ],
+        [
+          "h2",
+          "Common BSP reconciliation differences and how to fix them"
+        ],
+        [
+          "p",
+          "Most differences fall into a few groups. Knowing them makes investigation much faster, because you know where to look first."
+        ],
+        [
+          "image",
+          "/assets/img/blog/bsp-reconciliation-travel-agency-issues.jpg",
+          "Common BSP reconciliation differences for travel agencies, from missing voids to commission errors",
+          "The differences that come up most often in BSP reconciliation."
+        ],
+        [
+          "table",
+          [
+            "Difference",
+            "Likely cause",
+            "What to do"
+          ],
+          [
+            [
+              "Ticket billed but not in your records",
+              "Issued outside your system or not recorded",
+              "Find the booking, record it and bill the customer"
+            ],
+            [
+              "Ticket in your records but not billed",
+              "Issued late in the period or on another code",
+              "Check the next billing and the issuing office"
+            ],
+            [
+              "Void still billed",
+              "Void done after the allowed time",
+              "Check void timing and contact the airline if needed"
+            ],
+            [
+              "Refund missing",
+              "Refund not processed or pending with the airline",
+              "Follow up the refund status"
+            ],
+            [
+              "Commission different",
+              "Rate set up differently by the airline",
+              "Check the airline's commission instructions"
+            ],
+            [
+              "Card sale billed as cash",
+              "Wrong form of payment entered",
+              "Correct the process and check with the airline"
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Voids and refunds"
+        ],
+        [
+          "p",
+          "Voids and refunds cause many of the largest differences. A void done too late becomes a refund, and a refund that is processed but not yet approved by the airline may not appear in the billing you expect. Keep a list of open refunds with dates, so you can follow them up and match them when they arrive."
+        ],
+        [
+          "h3",
+          "Reissues and exchanges"
+        ],
+        [
+          "p",
+          "Reissues create new ticket numbers linked to old ones, with additional collections, penalties and sometimes residual value. They are also a common source of ADMs. Record each reissue with both ticket numbers and the amounts collected, so you can match it to the billing and defend it if an airline questions it."
+        ],
+        [
+          "read",
+          "Sales are not profit: how to read your travel agency profit and loss",
+          "/blog/travel-agency-profit-and-loss"
+        ],
+        [
+          "h2",
+          "How to handle ADMs and ACMs"
+        ],
+        [
+          "p",
+          "An Agency Debit Memo is an accounting tool airlines use to collect adjustments on tickets and refunds issued by agents. IATA's material lists common causes such as incorrect commission and errors on manual or complex fares, exchanges and refunds. An Agency Credit Memo is the opposite: a credit from the airline that reduces what you owe."
+        ],
+        [
+          "p",
+          "ADMs are not automatically final. BSPlink lets agents view each memo, communicate with the airline and dispute memos they believe are wrong within the time allowed. The exact timelines and conditions are set out in the BSP Manual for Agents and can differ by market, so check the current rules for your country."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Review every new ADM promptly:",
+              "dispute windows are short, so check BSPlink at least once per billing period, and ideally more often."
+            ],
+            [
+              "Find the original booking:",
+              "pull the ticket, fare rules, reissue history and any airline instructions you followed."
+            ],
+            [
+              "Decide quickly:",
+              "accept ADMs that are correct and dispute those that are not, with a clear reason and written evidence."
+            ],
+            [
+              "Record the outcome:",
+              "post accepted ADMs to the right booking, staff member or sub-agent, so the cost is visible."
+            ],
+            [
+              "Fix the cause:",
+              "if the same airline or fare type keeps causing ADMs, change your process or training."
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "Charge ADMs to the right place.",
+          "If a sub-agent issued the ticket under your code, the ADM usually belongs on their account. If it was your own staff, it belongs in your costs. Recording this consistently shows you where the problem really is."
+        ],
+        [
+          "h3",
+          "How to prevent ADMs"
+        ],
+        [
+          "ul",
+          [
+            "Follow each airline's commission and fare instructions, and keep them where staff can find them.",
+            "Limit manual pricing and complex reissues to trained staff.",
+            "Check form of payment and card rules before issuing.",
+            "Do voids within the allowed time, and refund through the correct process.",
+            "Review ADM reports by airline, staff member and sub-agent every month."
+          ]
+        ],
+        [
+          "h2",
+          "Setting up a BSP reconciliation routine"
+        ],
+        [
+          "p",
+          "Reconciliation becomes easy when it is a routine, not a rescue. Agree who does what, and when, for every billing period."
+        ],
+        [
+          "image",
+          "/assets/img/blog/bsp-reconciliation-travel-agency-routine.jpg",
+          "Weekly BSP reconciliation routine for a travel agency accounts team",
+          "A simple routine for each BSP billing period."
+        ],
+        [
+          "table",
+          [
+            "When",
+            "Task",
+            "Owner"
+          ],
+          [
+            [
+              "Daily",
+              "Record every ticket, void, refund and reissue as it happens",
+              "Ticketing team"
+            ],
+            [
+              "Billing published",
+              "Download billing and memo reports from BSPlink",
+              "Accounts"
+            ],
+            [
+              "Matching",
+              "Match, investigate and resolve differences",
+              "Accounts with ticketing"
+            ],
+            [
+              "Memo review",
+              "Review and dispute ADMs, check ACMs",
+              "Ticketing manager"
+            ],
+            [
+              "Remittance date",
+              "Pay the agreed amount and post it to accounts",
+              "Accounts"
+            ],
+            [
+              "Monthly",
+              "Review ADMs, differences and open refunds",
+              "Management"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The daily step decides how hard the rest will be. If every ticket is recorded in one system as it is issued, reconciliation is mostly a matching exercise. If tickets are recorded later from memory, every billing becomes an investigation."
+        ],
+        [
+          "h3",
+          "Spreadsheet or software?"
+        ],
+        [
+          "p",
+          "Many agencies start with a spreadsheet: one tab for the BSP billing, one for their own sales and formulas to match ticket numbers. This works at low volume, but it breaks down as tickets, refunds and reissues grow, and it depends on one person who knows how it works. Software that records tickets, refunds and memos per airline and billing period removes most of the manual steps."
+        ],
+        [
+          "h3",
+          "Common BSP reconciliation mistakes"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Matching on totals only:",
+              "errors that cancel each other out stay hidden."
+            ],
+            [
+              "Starting on the remittance date:",
+              "there is no time left to investigate or dispute anything."
+            ],
+            [
+              "Ignoring small differences:",
+              "small errors repeated every period add up to real money."
+            ],
+            [
+              "Not keeping reports:",
+              "billing reports are archived after a while, and questions often come months later."
+            ],
+            [
+              "Leaving it to one person:",
+              "when that person is away, nobody knows how the reconciliation works."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Each of these mistakes is easy to fix with a written routine and a second person who can cover. Write the steps down once and review them when your volume or your market's BSP calendar changes."
+        ],
+        [
+          "read",
+          "Travel agency automation: 15 workflows to automate from enquiry to invoice",
+          "/blog/travel-agency-automation"
+        ],
+        [
+          "h3",
+          "What a good reconciliation report shows"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Matched lines:",
+              "tickets, refunds and memos that agree on both sides."
+            ],
+            [
+              "Unmatched lines:",
+              "items found only in the billing or only in your records."
+            ],
+            [
+              "Value differences:",
+              "matched tickets where fare, taxes or commission differ."
+            ],
+            [
+              "Open items:",
+              "refunds and disputes still waiting, carried to the next period."
+            ],
+            [
+              "Net amount to remit:",
+              "the figure you approve, with the reasons for any change."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Keep each period's report with the BSP billing and your remittance proof. When an airline or auditor asks a question months later, you can answer it in minutes."
+        ],
+        [
+          "h2",
+          "Reconciling sub-agent tickets and supplier statements"
+        ],
+        [
+          "p",
+          "If you are a consolidator, many tickets on your IATA code are issued by sub-agents. BSP bills you for all of them, so your reconciliation must also show which agent issued each ticket and whether that agent has paid you."
+        ],
+        [
+          "ul",
+          [
+            "Record the issuing agent on every ticket, so billed lines can be traced to an agent ledger.",
+            "Charge sub-agents for ADMs on tickets they issued, according to your agreement with them.",
+            "Compare agent payments received with the BSP amount you remit for their tickets.",
+            "Watch agents whose tickets cause repeated voids, refunds or ADMs."
+          ]
+        ],
+        [
+          "p",
+          "Not every ticket goes through BSP. Tickets bought from consolidators, low-cost carriers or other suppliers are paid against their own statements. Reconcile those statements with the same discipline: match each booking, check the amounts and record the payment, so your supplier payables are as accurate as your BSP balance."
+        ],
+        [
+          "read",
+          "B2B travel agent commission: tracking sales from booking to payout",
+          "/blog/b2b-agent-commission-payouts"
+        ],
+        [
+          "h2",
+          "BSP reconciliation checklist"
+        ],
+        [
+          "p",
+          "Use this checklist for every billing period. Print it or keep it next to your accounting calendar."
+        ],
+        [
+          "image",
+          "/assets/img/blog/bsp-reconciliation-travel-agency-checklist.jpg",
+          "BSP reconciliation checklist for each billing period",
+          "A checklist for each BSP billing period."
+        ],
+        [
+          "ul",
+          [
+            "Billing and memo reports downloaded and saved.",
+            "All tickets, voids, refunds and reissues for the period recorded in your system.",
+            "Every billed ticket matched to your records by ticket number.",
+            "Every ticket in your records found in this or an expected later billing.",
+            "Fare, taxes, commission and form of payment checked on each matched ticket.",
+            "Differences listed with cause, owner and action.",
+            "New ADMs reviewed and disputes raised where justified.",
+            "ACMs checked and expected credits confirmed.",
+            "Remittance amount approved and paid before the deadline.",
+            "Billing, payment and differences posted to your accounts."
+          ]
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP is travel agency software with a flight module and accounts in one system. Every ticket creates the invoice and ledger entries, and ticket sales, refunds and ADMs are recorded per airline and billing period, so you can match them against your BSP billing and supplier statements."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Full ticketing flow:",
+              "PNR creation, ticket issue, reissue, void and refund, with penalties and service fees posted to accounts automatically."
+            ],
+            [
+              "BSP records:",
+              "sales, refunds and ADMs organised by airline and billing period, ready for reconciliation."
+            ],
+            [
+              "B2B agents:",
+              "sub-agent tickets post to the agent's ledger, so an ADM can be charged to the right account."
+            ],
+            [
+              "Finance and reports:",
+              "supplier payables, payments and a profit and loss report on a cash or accrual basis."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "GDS API integrations are part of the Enterprise plan, and B2B agents with commission and payouts are part of the Business plan. Suppliers charge their own fees under your contracts with them. Most agencies start selling flights in two to four weeks, depending on how quickly supplier credentials are ready."
+        ],
+        [
+          "figure",
+          "plans"
+        ],
+        [
+          "cta",
+          "Want BSP reconciliation to be a report, not a project?",
+          "Book a free demo and bring a recent billing period. We will show how your tickets, refunds and ADMs would look in TravelSuite ERP."
+        ],
+        [
+          "links",
+          [
+            [
+              "Flight Tickets",
+              "/features/flights"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "B2B & B2C Booking",
+              "/features/b2b"
+            ],
+            [
+              "B2B consolidators",
+              "/solutions/b2b-consolidators"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "sources",
+          [
+            [
+              "IATA: Billing and Settlement Plan (BSP)",
+              "https://www.iata.org/en/services/finance/bsp/"
+            ],
+            [
+              "IATA: BSPlink",
+              "https://www.iata.org/en/services/finance/bsp/bsplink/"
+            ],
+            [
+              "IATA: BSP Manual for Agents (NewGen ISS)",
+              "https://www.iata.org/en/fmc-documents/0067436c-e840-469b-b815-18153ac972d2/"
+            ],
+            [
+              "IATA: Recent changes to BSP remittance rules",
+              "https://www.iata.org/contentassets/2e17a392af2549e688bf04aa8065a05b/recent-changes-to-bsp-remittance-rules.pdf"
+            ],
+            [
+              "IATA Customer Portal: What is an ADM and ACM?",
+              "https://portal.iata.org/faq/articles/en_US/FAQ/What-is-an-ADM-AND-ACM-1415811051020"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "BSP reconciliation protects the largest payment your agency makes. If you want to see how a reconciliation routine would work with your own tickets and billing periods, book a free demo with TravelSuite ERP."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Reconcile every billing period before the remittance date",
+          "Match ticket by ticket, not on totals",
+          "Voids, refunds and reissues cause most differences",
+          "Review ADMs promptly, because dispute windows are short",
+          "Recording every ticket as it happens makes reconciliation easy"
+        ],
+        "faqs": [
+          [
+            "What is BSP reconciliation?",
+            "BSP reconciliation is the process of checking that the tickets, refunds and memos IATA bills you for in a billing period match your own records. You match each billed ticket to your sales by ticket number, compare fare, taxes, commission and form of payment, investigate differences and review ADMs before you remit. The goal is to pay exactly what you owe, on time."
+          ],
+          [
+            "How often should a travel agency reconcile BSP?",
+            "Reconcile every billing period, before the remittance date. Billing and remittance frequency is set for each market and shown in the local BSP calendar, and many markets now remit weekly. IATA's BSP Manual also asks agents to log in to BSPlink at least once per billing period to review pending ADMs and verify their billings."
+          ],
+          [
+            "What is an ADM in BSP?",
+            "An Agency Debit Memo is an accounting tool airlines use to collect adjustments on tickets and refunds issued by agents. Common causes include incorrect commission and errors on manual or complex fares, exchanges and refunds. ADMs appear in BSPlink, where agents can review them, communicate with the airline and dispute them within the time allowed by the BSP rules."
+          ],
+          [
+            "Can I dispute an ADM?",
+            "Yes. BSPlink lets agents dispute ADMs they believe are wrong, with a reason and supporting evidence. The time limits and conditions are set out in the BSP Manual for Agents and can differ by market, so check the current rules for your country. Review new ADMs promptly, because dispute windows are short."
+          ],
+          [
+            "Why does my BSP billing not match my total sales?",
+            "BSP billing covers transactions issued on your IATA code and settled through BSP. Card sales are paid to the airline by the card processor, so only cash amounts are remitted by you. Refunds, ADMs, ACMs and timing differences between periods also change the total. Reconcile ticket by ticket to see exactly where the difference comes from."
+          ],
+          [
+            "Can software do BSP reconciliation automatically?",
+            "Software can remove most of the manual work. If every ticket, void, refund and reissue is recorded as it happens, organised by airline and billing period, reconciliation becomes a matching exercise rather than an investigation. Someone still needs to review differences and ADMs, but the time needed drops sharply compared with spreadsheets."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
+      "slug": "lcc-integration-travel-agency",
+      "cat": "Guides",
+      "icon": "i-plane",
+      "color": "#a34a12",
+      "cover": "/assets/img/blog/lcc-integration-travel-agency-guide.jpg",
+      "date": "17 December 2026",
+      "title": "Low-cost carrier (LCC) integration: how agencies sell budget airlines",
+      "seoTitle": "LCC integration: how travel agencies sell budget airlines",
+      "metaDescription": "LCC integration for travel agencies: how low-cost carriers distribute fares, direct API vs aggregator vs GDS, extras, payment and supplier questions.",
+      "excerpt": "Show budget airline fares next to GDS fares and book them from one screen. How LCC integration works, the three routes to choose from and how to handle extras and payment.",
+      "tags": [
+        "LCC Integration",
+        "Low-Cost Carriers",
+        "Flight Booking API",
+        "NDC",
+        "GDS",
+        "Travel Agency Software"
+      ],
+      "body": [
+        [
+          "p",
+          "Low-cost carrier (LCC) integration lets a travel agency show budget airline fares next to GDS fares and book them from the same screen, instead of opening each airline's website in a separate tab. Many low-cost carriers sell little or nothing through the traditional GDS channel, so without LCC integration your staff, sub-agents and online customers simply do not see some of the cheapest fares on many routes."
+        ],
+        [
+          "p",
+          "This guide explains how low-cost carriers distribute their fares, the three main ways to integrate them, how LCC bookings differ from GDS tickets, how to handle bags, seats and payment, and what to check before you choose a supplier. It is written for travel agency owners, ticketing managers and B2B consolidators who want to sell budget airlines properly."
+        ],
+        [
+          "h2",
+          "Why LCC integration matters for travel agencies"
+        ],
+        [
+          "p",
+          "Customers compare prices before they call you. If they found a low-cost fare online and your agent only quotes full-service GDS fares, you look expensive or out of touch. On short-haul and regional routes, budget airlines are often the first choice for price-sensitive travellers, students, workers and families."
+        ],
+        [
+          "p",
+          "Booking those fares by hand on airline websites works for a few tickets, but it does not scale. Staff retype passenger details, pay with a company card, copy the confirmation into your system and calculate the markup in their heads. Every step is a chance to make a mistake, and none of it reaches your accounts automatically."
+        ],
+        [
+          "table",
+          [
+            "Topic",
+            "Booking on airline websites",
+            "Integrated LCC content"
+          ],
+          [
+            [
+              "Search",
+              "One website at a time",
+              "LCC and GDS fares in one result list"
+            ],
+            [
+              "Data entry",
+              "Passenger details typed again",
+              "Entered once in your system"
+            ],
+            [
+              "Pricing",
+              "Markup worked out by hand",
+              "Markup rules applied automatically"
+            ],
+            [
+              "Payment",
+              "Company card on each website",
+              "Supplier deposit, card or agreed method"
+            ],
+            [
+              "Accounts",
+              "Confirmations copied by hand",
+              "Every booking posts to your ledgers"
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "The real benefit.",
+          "LCC integration does not only save time. It lets you sell budget fares to sub-agents and online customers under your own rules, which is impossible when the booking happens on someone else's website."
+        ],
+        [
+          "h2",
+          "How low-cost carriers distribute their fares"
+        ],
+        [
+          "p",
+          "Full-service airlines have sold through GDSs for decades. Low-cost carriers built their business on direct sales through their own websites and apps, with simple fares and extras sold separately. Their distribution today usually combines several channels."
+        ],
+        [
+          "image",
+          "/assets/img/blog/lcc-integration-travel-agency-channels.jpg",
+          "How low-cost carriers distribute fares to travel agencies: airline website, direct API, aggregators and GDS or NDC",
+          "The main channels low-cost carriers use to reach travel agencies."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Own website and app:",
+              "the airline's main channel, built for travellers booking for themselves."
+            ],
+            [
+              "Direct API or agency connection:",
+              "some airlines offer an API or agency programme for travel sellers."
+            ],
+            [
+              "NDC connections:",
+              "IATA describes NDC as an open standard that lets airlines, including low-cost carriers, distribute their full product range, with ancillaries and promotional fares."
+            ],
+            [
+              "Aggregators:",
+              "companies that connect many airlines once and resell the content to agencies through one API."
+            ],
+            [
+              "GDS:",
+              "some low-cost and hybrid carriers also sell part of their content through GDSs."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Which channels exist depends on the airline and your market. Before you plan an integration, list the low-cost airlines your customers ask for most, then check which channels each one offers to agencies in your country."
+        ],
+        [
+          "read",
+          "Flight booking API for travel agencies: GDS vs NDC vs LCC compared",
+          "/blog/flight-booking-api-travel-agency"
+        ],
+        [
+          "h3",
+          "Why many LCCs avoid traditional distribution"
+        ],
+        [
+          "p",
+          "Low-cost carriers keep costs low wherever they can, and distribution is one of those costs. Selling directly lets them control how fares and extras are shown and keep the customer relationship. Agencies matter most to them where travellers need help, pay in cash, travel in groups or book through a local agent they trust, which describes many agencies in South Asia, South-East Asia and the Gulf. That is why many budget airlines also offer channels for travel sellers alongside their own websites."
+        ],
+        [
+          "h2",
+          "Three ways to integrate low-cost carriers"
+        ],
+        [
+          "p",
+          "There are three practical routes. Most agencies use more than one, because no single route covers every airline they sell."
+        ],
+        [
+          "image",
+          "/assets/img/blog/lcc-integration-travel-agency-routes.jpg",
+          "Three ways for a travel agency to integrate low-cost carriers: direct airline API, aggregator and GDS or NDC",
+          "Three routes to low-cost carrier content compared."
+        ],
+        [
+          "table",
+          [
+            "Route",
+            "Coverage",
+            "Effort",
+            "Best for"
+          ],
+          [
+            [
+              "Direct airline API",
+              "One airline, full content",
+              "High: one integration per airline",
+              "Agencies with large volume on one LCC"
+            ],
+            [
+              "Aggregator API",
+              "Many airlines through one connection",
+              "Medium: one integration, supplier terms",
+              "Most agencies and consolidators"
+            ],
+            [
+              "GDS or NDC",
+              "Airlines that sell through these channels",
+              "Lower if you already use them",
+              "Agencies already connected to a GDS"
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Direct airline API"
+        ],
+        [
+          "p",
+          "A direct connection gives you the airline's full content and often the best service, but each airline has its own API, contract, certification and payment terms. IATA notes that a direct connection requires the travel agent to build its own technical capability. It makes sense for the one or two low-cost carriers that bring you the most volume."
+        ],
+        [
+          "h3",
+          "Aggregator API"
+        ],
+        [
+          "p",
+          "Aggregators connect many airlines and offer them through one API. Duffel, for example, says its flights API lets sellers search, book and sell flights from hundreds of airlines through a single integration, and its airline pages list low-cost carriers such as easyJet, Jetstar, Scoot and flydubai. TBO is another supplier many agencies use. Check each aggregator's airline list for your routes, plus its fees, payment terms and support hours."
+        ],
+        [
+          "h3",
+          "GDS and NDC"
+        ],
+        [
+          "p",
+          "If an airline sells through your GDS or through NDC, you may already have access to part of its content. The question is how complete that content is: some airlines offer only certain fares or limited ancillaries through these channels. Compare what you see there with the airline's own website before you rely on it."
+        ],
+        [
+          "cta",
+          "Losing budget-fare customers to airline websites?",
+          "Book a free demo and see low-cost fares next to GDS fares in one search, with your markup and accounts applied automatically."
+        ],
+        [
+          "h2",
+          "How to add low-cost carriers step by step"
+        ],
+        [
+          "p",
+          "Adding budget airlines is a small project, not a single switch. Following these steps keeps the first weeks smooth for staff, sub-agents and customers."
+        ],
+        [
+          "flow",
+          [
+            "List airlines",
+            "Choose supplier",
+            "Agree payment",
+            "Test bookings",
+            "Launch and review"
+          ],
+          "A simple path to selling low-cost carriers."
+        ],
+        [
+          "ol",
+          [
+            [
+              "List the airlines that matter:",
+              "check your enquiries, lost quotes and staff notes for the low-cost carriers customers ask for most."
+            ],
+            [
+              "Choose the supplier route:",
+              "compare aggregators, direct APIs and your GDS or NDC content for those airlines on your real routes."
+            ],
+            [
+              "Agree payment and terms:",
+              "set up the deposit, card or credit arrangement and read the supplier's change and refund rules."
+            ],
+            [
+              "Configure and test:",
+              "connect credentials, set markup and fees, then book, change and cancel test bookings with extras."
+            ],
+            [
+              "Launch and review:",
+              "start with staff, then open the fares to sub-agents and online customers, and review results after a month."
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Which low-cost carriers to add first"
+        ],
+        [
+          "p",
+          "Start with the airlines that already appear in your lost quotes. If customers keep saying they found a cheaper fare on a particular budget airline, that carrier should be first. Then add airlines that fly from your main airports on the routes your sub-agents sell most. A short list of well-integrated carriers is worth more than a long list nobody uses."
+        ],
+        [
+          "h3",
+          "Showing LCC and GDS fares fairly"
+        ],
+        [
+          "p",
+          "When budget fares sit next to full-service fares, the cheapest price is not always the best value. Show baggage, change rules and the airline's name clearly in the results, so staff and customers compare like with like. A full-service fare with bags included can cost less in total than a basic budget fare plus a checked bag."
+        ],
+        [
+          "h2",
+          "How LCC bookings differ from GDS tickets"
+        ],
+        [
+          "p",
+          "Low-cost bookings follow different rules from traditional GDS tickets. Your staff, systems and processes need to handle these differences, or your customers will meet surprises at the airport."
+        ],
+        [
+          "image",
+          "/assets/img/blog/lcc-integration-travel-agency-differences.jpg",
+          "Differences between low-cost carrier bookings and GDS tickets for travel agencies",
+          "Key differences between LCC bookings and GDS tickets."
+        ],
+        [
+          "table",
+          [
+            "Topic",
+            "Typical GDS ticket",
+            "Typical LCC booking"
+          ],
+          [
+            [
+              "Fare structure",
+              "Fare classes with rules",
+              "Simple fares plus paid extras"
+            ],
+            [
+              "Baggage",
+              "Often included",
+              "Often paid separately"
+            ],
+            [
+              "Holding",
+              "PNR can usually be held",
+              "Often must be paid at booking"
+            ],
+            [
+              "Payment",
+              "Usually settled through BSP",
+              "Often by card or supplier deposit"
+            ],
+            [
+              "Changes",
+              "Reissue under fare rules",
+              "Airline's own change rules and fees"
+            ],
+            [
+              "Document",
+              "E-ticket number",
+              "Booking reference from the airline"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "These are common patterns, not fixed rules. Each airline and each supplier has its own terms, so read them for every carrier you sell."
+        ],
+        [
+          "h3",
+          "Settlement and accounts"
+        ],
+        [
+          "p",
+          "Many low-cost bookings are not settled through IATA's BSP. You pay the airline or aggregator directly, often from a prepaid deposit or by card. Your accounts need to record these bookings against the right supplier, not against BSP, so your supplier balances and BSP reconciliation both stay correct."
+        ],
+        [
+          "read",
+          "BSP reconciliation for travel agencies: a step-by-step guide",
+          "/blog/bsp-reconciliation-travel-agency"
+        ],
+        [
+          "h2",
+          "Selling bags, seats and other extras"
+        ],
+        [
+          "p",
+          "Low-cost carriers earn a large part of their revenue from extras. For a travel agency, extras are both a service and an opportunity: customers expect you to add the right bag, and you can earn on what you sell."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Checked baggage:",
+              "show bag options and prices clearly before the customer pays."
+            ],
+            [
+              "Seat selection:",
+              "offer seats where the supplier supports it, especially for families and groups."
+            ],
+            [
+              "Meals and priority:",
+              "add them on request, and make sure they appear on the itinerary."
+            ],
+            [
+              "Fare bundles:",
+              "some airlines sell fares with bags or flexibility included; compare them with the basic fare plus extras."
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "Avoid airport surprises.",
+          "The most common complaint on low-cost bookings is a bag fee at the airport. Always confirm the baggage allowance in writing on the itinerary, and make adding a bag part of your booking checklist."
+        ],
+        [
+          "h3",
+          "Pricing extras and service fees"
+        ],
+        [
+          "p",
+          "Decide whether you add a markup to extras or charge a service fee per booking. Many agencies keep LCC fares close to the airline's price, because customers compare, and earn through a clear service fee and extras instead. Whatever you choose, apply it the same way for staff, sub-agents and online customers."
+        ],
+        [
+          "h3",
+          "Group bookings on low-cost carriers"
+        ],
+        [
+          "p",
+          "Groups such as students, workers, sports teams and pilgrims often travel on budget airlines. Many low-cost carriers handle groups through a separate request process rather than the normal booking flow, with their own deposit and name-change rules. Ask your supplier how group requests work before you quote, and keep group bookings in the same system as individual ones so payments and names are tracked in one place."
+        ],
+        [
+          "h2",
+          "Payment, changes and refunds on LCC bookings"
+        ],
+        [
+          "p",
+          "Payment and after-sales work are where low-cost bookings most often go wrong. Plan them before you launch, not after the first complaint."
+        ],
+        [
+          "ul",
+          [
+            "Agree a payment method with each supplier: prepaid deposit, card or credit, and how you top it up.",
+            "Collect payment from the customer or sub-agent before you book, because many LCC fares cannot be held.",
+            "Record each airline's change and cancellation rules where staff can find them quickly.",
+            "Decide your own service fee for changes and cancellations, and show it to customers before they book.",
+            "Track refunds and credits from airlines, which are sometimes issued as vouchers rather than money."
+          ]
+        ],
+        [
+          "p",
+          "Schedule changes need attention too. Low-cost carriers change schedules like any airline, and the supplier may notify you through the API, by email or not at all. Ask each supplier how changes are communicated, and check upcoming departures regularly."
+        ],
+        [
+          "read",
+          "B2B flight portal for sub-agents: how to set one up",
+          "/blog/b2b-flight-portal-sub-agents"
+        ],
+        [
+          "h3",
+          "Training staff and sub-agents"
+        ],
+        [
+          "p",
+          "Staff used to GDS ticketing need a short briefing on how low-cost bookings work. Cover payment at booking, extras, change rules and where the airline booking reference appears. Give sub-agents the same briefing with a one-page guide, because they will meet the same questions from their customers."
+        ],
+        [
+          "ul",
+          [
+            "Explain which fares include bags and which do not.",
+            "Show how to add bags and seats before payment.",
+            "Explain what can and cannot be changed after booking.",
+            "Show where to find the airline booking reference and itinerary."
+          ]
+        ],
+        [
+          "h2",
+          "Questions to ask an LCC supplier"
+        ],
+        [
+          "p",
+          "Use these questions when you compare aggregators or direct airline connections. Ask for the answers in writing."
+        ],
+        [
+          "image",
+          "/assets/img/blog/lcc-integration-travel-agency-checklist.jpg",
+          "Checklist of questions to ask a low-cost carrier or aggregator supplier",
+          "Questions to ask before you choose an LCC supplier."
+        ],
+        [
+          "ol",
+          [
+            "Which low-cost airlines do you cover on our routes and in our market?",
+            "Which fares, bundles and extras can we book through the API?",
+            "How do we pay: deposit, card or credit, and in which currency?",
+            "What fees do you charge per booking, per change or per month?",
+            "Can we change, cancel and refund bookings through the API?",
+            "How are schedule changes and cancellations notified to us?",
+            "What test access and certification do you require before going live?",
+            "What support do you offer, in which hours and languages?",
+            "Can we sell these fares to sub-agents and on our own website?"
+          ]
+        ],
+        [
+          "p",
+          "The last question is important for consolidators. Some suppliers limit how their content can be resold, so confirm that your B2B and B2C plans are allowed."
+        ],
+        [
+          "h3",
+          "Common LCC integration mistakes"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Connecting airlines nobody asks for:",
+              "start with the carriers your customers request most."
+            ],
+            [
+              "Ignoring extras:",
+              "basic fares look cheap until the customer adds a bag."
+            ],
+            [
+              "Keeping LCC bookings out of accounts:",
+              "supplier balances drift and month-end becomes a search."
+            ],
+            [
+              "No change process:",
+              "staff do not know the rules when a customer wants to move a flight."
+            ],
+            [
+              "Underfunded deposits:",
+              "bookings fail at busy times because the supplier balance ran out."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Measuring results after adding LCCs"
+        ],
+        [
+          "p",
+          "Review the first three months against clear measures. They show whether the integration is paying off and where to improve."
+        ],
+        [
+          "table",
+          [
+            "Measure",
+            "What it tells you",
+            "What to do"
+          ],
+          [
+            [
+              "LCC bookings per month",
+              "Whether staff and agents use the new content",
+              "Train teams that are not using it"
+            ],
+            [
+              "Quotes won on price",
+              "Whether you lose fewer price-sensitive customers",
+              "Add carriers on routes you still lose"
+            ],
+            [
+              "Extras per booking",
+              "Whether bags and seats are being sold",
+              "Improve the booking checklist"
+            ],
+            [
+              "Changes and complaints",
+              "Whether rules are explained well",
+              "Update guides and itinerary notes"
+            ],
+            [
+              "Supplier balance alerts",
+              "Whether deposits are funded in time",
+              "Raise the deposit or alert level"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Share the results with your team. When staff see that budget fares win customers back, they use the content more, and the integration pays for itself faster."
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP is travel agency software with a flight module that shows low-cost fares in the same search as GDS and NDC fares, so staff and agents compare every option in one list. Budget and regional airlines connect through their own APIs or aggregators such as Duffel or TBO, using your own supplier credentials."
+        ],
+        [
+          "ul",
+          [
+            [
+              "One search:",
+              "Amadeus, Sabre, Travelport and Galileo, airline NDC APIs and low-cost carriers side by side."
+            ],
+            [
+              "Agent-wise pricing:",
+              "markup, commission and service fees applied for each agent and channel."
+            ],
+            [
+              "B2B and B2C:",
+              "sub-agents book from their portal using a wallet or credit limit, and online customers book on your website."
+            ],
+            [
+              "Accounts built in:",
+              "every booking updates the passenger record, the agent's balance and your supplier payable."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "What you can sell depends on the airlines and suppliers you connect. Suppliers charge their own fees under your contracts with them, and we quote separately for connecting each integration; GDS API integrations are part of the Enterprise plan. Most agencies start selling flights in two to four weeks, depending on how quickly supplier credentials are ready."
+        ],
+        [
+          "figure",
+          "plans"
+        ],
+        [
+          "cta",
+          "Want budget fares and GDS fares in one search?",
+          "Book a free demo with your busiest routes, and we will show how low-cost carriers would sit next to your GDS content in TravelSuite ERP."
+        ],
+        [
+          "links",
+          [
+            [
+              "Flight Tickets",
+              "/features/flights"
+            ],
+            [
+              "B2B & B2C Booking",
+              "/features/b2b"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "Online travel agencies",
+              "/solutions/online-travel-agencies"
+            ],
+            [
+              "B2B consolidators",
+              "/solutions/b2b-consolidators"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "sources",
+          [
+            [
+              "IATA: Distribution with Offers and Orders (NDC)",
+              "https://www.iata.org/en/programs/airline-distribution/retailing/ndc/"
+            ],
+            [
+              "IATA: Get Started with NDC",
+              "https://www.iata.org/contentassets/6de4dce5f38b45ce82b0db42acd23d1c/get-started-ndc.pdf"
+            ],
+            [
+              "Duffel: easyJet API",
+              "https://duffel.com/flights/airlines/easyjet"
+            ],
+            [
+              "Duffel: Scoot API",
+              "https://duffel.com/flights/airlines/scoot"
+            ],
+            [
+              "Duffel: flydubai API",
+              "https://duffel.com/flights/airlines/flydubai"
+            ],
+            [
+              "IATA: Billing and Settlement Plan (BSP)",
+              "https://www.iata.org/en/services/finance/bsp/"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Low-cost carriers are part of what your customers want to buy. If you want to see budget fares, extras and accounts working together for your agency, book a free demo with TravelSuite ERP."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Many low-cost fares are not fully available through the GDS",
+          "Aggregators are the easiest way to add many LCCs at once",
+          "LCC bookings differ from GDS tickets in bags, payment and changes",
+          "Show extras clearly to avoid airport surprises",
+          "Record LCC bookings against the right supplier in your accounts"
+        ],
+        "faqs": [
+          [
+            "What is LCC integration for a travel agency?",
+            "LCC integration connects low-cost airline content to your booking system, so budget fares appear next to GDS fares and can be booked from the same screen. It removes the need to book on each airline's website, applies your markup automatically and records every booking in your accounts. Agencies usually integrate through aggregators, direct airline APIs, NDC or a GDS."
+          ],
+          [
+            "Can I book low-cost airlines through a GDS?",
+            "Sometimes. Some low-cost and hybrid carriers sell part of their content through GDSs, but many sell mainly through their own channels, direct APIs or aggregators. Even where an airline is in a GDS, the fares and extras available may be limited. Compare GDS content with the airline's own website before relying on it."
+          ],
+          [
+            "What is the easiest way to add low-cost carriers?",
+            "For most agencies, an aggregator is the easiest route. One integration gives access to many airlines, with a single contract, payment method and support team. Direct airline APIs make sense later for the one or two carriers that bring you the most volume. Check each aggregator's airline coverage on your own routes before you sign."
+          ],
+          [
+            "Are low-cost bookings settled through BSP?",
+            "Many are not. Low-cost bookings are often paid directly to the airline or aggregator by card or from a prepaid deposit, and confirmed with an airline booking reference. Record them against the right supplier in your accounts, so your supplier balances and your BSP reconciliation both stay correct. Terms vary by airline and supplier."
+          ],
+          [
+            "Can sub-agents book low-cost carriers on my B2B portal?",
+            "Yes, if your software and your supplier contract allow it. Low-cost fares can appear in the same search as GDS fares on a B2B portal, with your markup applied and the cost deducted from the agent's wallet or credit. Confirm with each supplier that reselling their content to sub-agents is permitted."
+          ],
+          [
+            "How do I avoid baggage problems on LCC bookings?",
+            "Show baggage options and prices before the customer pays, add the right bag at booking and confirm the allowance in writing on the itinerary. Many low-cost fares include only hand baggage, so make adding checked bags part of your booking checklist. This prevents the most common complaint: an unexpected bag fee at the airport."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
       "slug": "amadeus-api-pricing",
       "cat": "Guides",
       "icon": "i-coins",
@@ -3706,6 +5791,11 @@
           "read",
           "GDS integration for travel agencies: Amadeus, Sabre, Travelport explained",
           "/blog/gds-integration-travel-agency"
+        ],
+        [
+          "read",
+          "Low-cost carrier (LCC) integration: how agencies sell budget airlines",
+          "/blog/lcc-integration-travel-agency"
         ],
         [
           "h2",
@@ -8557,6 +10647,11 @@
           "/blog/gds-integration-travel-agency"
         ],
         [
+          "read",
+          "BSP reconciliation for travel agencies: a step-by-step guide",
+          "/blog/bsp-reconciliation-travel-agency"
+        ],
+        [
           "h2",
           "What IATA accreditation for travel agencies gives you"
         ],
@@ -11562,6 +13657,11 @@
           "read",
           "B2B & B2C Booking",
           "/features/b2b"
+        ],
+        [
+          "read",
+          "B2B flight portal for sub-agents: how to set one up",
+          "/blog/b2b-flight-portal-sub-agents"
         ],
         [
           "h2",
