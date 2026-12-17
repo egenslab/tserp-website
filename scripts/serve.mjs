@@ -45,6 +45,11 @@ createServer((req, res) => {
     res.writeHead(400).end("Bad request");
     return;
   }
+  // One address for search engines: travelsuiteerp.com -> https://www.travelsuiteerp.com (same path)
+  if ((req.headers.host ?? "").toLowerCase().split(":")[0] === "travelsuiteerp.com") {
+    res.writeHead(301, { location: `https://www.travelsuiteerp.com${req.url ?? "/"}` }).end();
+    return;
+  }
   const moved = REDIRECTS.find((r) => r.test.test(path.replace(/\/+$/, "") || "/"))?.to;
   if (moved) {
     res.writeHead(301, { location: moved }).end();

@@ -25,6 +25,41 @@
       "source": "/blog/double-entry-accounting-travel",
       "destination": "/blog/travel-agency-profit-and-loss",
       "permanent": true
+    },
+    {
+      "source": "/visa-processing-software",
+      "destination": "/features/visa",
+      "permanent": true
+    },
+    {
+      "source": "/umrah-travel-agency-software",
+      "destination": "/solutions/hajj-umrah",
+      "permanent": true
+    },
+    {
+      "source": "/agent-management-software",
+      "destination": "/features/b2b",
+      "permanent": true
+    },
+    {
+      "source": "/hotel-reservation-system",
+      "destination": "/features/hotels",
+      "permanent": true
+    },
+    {
+      "source": "/travel-suite-erp-bangladesh",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/core-modules/flight-booking",
+      "destination": "/features/flights",
+      "permanent": true
+    },
+    {
+      "source": "/faq",
+      "destination": "/pricing",
+      "permanent": true
     }
   ]
 }
