@@ -9,6 +9,1991 @@
   ],
   "items": [
     {
+      "slug": "iata-golite-accreditation",
+      "cat": "Guides",
+      "icon": "i-award",
+      "color": "#14507a",
+      "cover": "/assets/img/blog/iata-golite-accreditation-guide.jpg",
+      "date": "17 December 2026",
+      "title": "IATA GoLite accreditation: requirements and who it suits",
+      "seoTitle": "IATA GoLite accreditation: requirements and how it works",
+      "metaDescription": "IATA GoLite accreditation explained: requirements, EasyPay and card payments, financial security, GoLite vs GoStandard and how to apply step by step.",
+      "excerpt": "Issue tickets under your own IATA code with no cash facility and no bank guarantee in most cases. IATA GoLite requirements, how EasyPay works and when to choose GoStandard instead.",
+      "tags": [
+        "IATA GoLite",
+        "IATA Accreditation",
+        "IATA EasyPay",
+        "BSP",
+        "IATA",
+        "Travel Agency Licence"
+      ],
+      "body": [
+        [
+          "p",
+          "IATA GoLite accreditation is the lightest way for a travel agency to issue airline tickets under its own IATA code. GoLite agents sell through IATA's Billing and Settlement Plan (BSP) using only card payments and IATA EasyPay, with no cash facility. Because there is no deferred cash payment, IATA asks for no minimum financial security in most cases and no annual financial review, which is why many small and new agencies start with GoLite."
+        ],
+        [
+          "p",
+          "This guide explains the IATA GoLite requirements, how GoLite works day to day, how EasyPay and card sales are settled, who GoLite suits and who should choose GoStandard instead, and how to apply step by step. It is written for travel agency owners in Bangladesh, Malaysia, Indonesia, the Gulf, Türkiye, the UK and the USA who are deciding how to get their own ticketing authority."
+        ],
+        [
+          "note",
+          "General information based on IATA's public NewGen ISS and BSP material available in December 2026. IATA rules, fees and local criteria change and differ by market, so always check the IATA Customer Portal and the BSP Manual for Agents for your country. This is not legal or financial advice."
+        ],
+        [
+          "h2",
+          "What is IATA GoLite accreditation?"
+        ],
+        [
+          "p",
+          "IATA's NewGen ISS programme offers travel agents a choice of accreditation models instead of one fixed type. Each model decides which BSP payment methods you can use and what financial checks apply. GoLite is the entry model: IATA describes it as allowing agents to transact with airlines through BSP exclusively with IATA EasyPay and card forms of payment."
+        ],
+        [
+          "p",
+          "The key word is cash. In BSP, a cash sale means the agent collects the money and pays it to IATA later, on the remittance date. That delay is a credit risk for airlines, so it needs financial security. GoLite removes the cash facility, so there is no deferred payment and far less risk to cover."
+        ],
+        [
+          "table",
+          [
+            "Topic",
+            "GoLite",
+            "GoStandard"
+          ],
+          [
+            [
+              "Payment methods",
+              "Card and IATA EasyPay",
+              "Cash, card and IATA EasyPay"
+            ],
+            [
+              "Cash facility",
+              "No",
+              "Yes, up to a holding limit"
+            ],
+            [
+              "Financial security",
+              "No minimum in most cases",
+              "Set by local financial criteria"
+            ],
+            [
+              "Annual financial review",
+              "Not required",
+              "Required under local criteria"
+            ],
+            [
+              "Best for",
+              "New and smaller agencies",
+              "Agencies with cash and credit customers"
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "In short.",
+          "GoLite gives you your own IATA code and the ability to issue tickets through BSP, with lighter paperwork and no money tied up in a bank guarantee. The trade-off is that every ticket must be paid by card or from your EasyPay balance at the moment of issue."
+        ],
+        [
+          "h3",
+          "GoLite vs a TIDS code"
+        ],
+        [
+          "p",
+          "IATA's Travel Industry Designator Service (TIDS) gives non-accredited sellers an industry code so suppliers can identify them. IATA says TIDS is free and available in most markets, but a TIDS agent cannot issue tickets through BSP. GoLite is real accreditation: you issue tickets on your own IATA code. Some agencies hold a TIDS code first, then apply for GoLite when their ticket volume justifies it."
+        ],
+        [
+          "h2",
+          "IATA GoLite requirements"
+        ],
+        [
+          "p",
+          "GoLite applicants must meet IATA's general accreditation standards plus the local requirements of their country. The financial side is lighter, but the business and legal checks are the same as for other models."
+        ],
+        [
+          "image",
+          "/assets/img/blog/iata-golite-accreditation-requirements.jpg",
+          "IATA GoLite requirements checklist for travel agencies",
+          "The main IATA GoLite requirements to prepare before you apply."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Legal registration:",
+              "your company must be registered and licensed to operate as a travel agency under local law."
+            ],
+            [
+              "Premises and staff:",
+              "you need a business location and qualified staff, as set out in your market's requirements."
+            ],
+            [
+              "Company documents:",
+              "registration certificates, ownership details and other documents on IATA's country checklist."
+            ],
+            [
+              "Bank account:",
+              "a business bank account, including one that can fund IATA EasyPay."
+            ],
+            [
+              "Card readiness:",
+              "if you accept customer cards for BSP sales, you must follow IATA's card rules, including PCI DSS compliance."
+            ],
+            [
+              "Signed agreement:",
+              "the Passenger Sales Agency Agreement, signed and returned to IATA."
+            ],
+            [
+              "Fees:",
+              "the GoLite application fee and, once accredited, the annual agency fee."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "IATA publishes a checklist for each country on its website. Open the checklist for your market and work through it line by line before you apply. Missing or inconsistent documents are the most common reason applications slow down."
+        ],
+        [
+          "h3",
+          "Is there any financial security under GoLite?"
+        ],
+        [
+          "p",
+          "IATA's NewGen ISS pages say GoLite has no minimum financial security. IATA's current BSP Manual for Agents adds one condition: a minimal security may be required if an agent's ADM turnover through BSP passes a defined threshold. In other words, GoLite agents who generate many Agency Debit Memos can be asked for security, so good ticketing discipline protects your light status."
+        ],
+        [
+          "read",
+          "IATA accreditation for travel agencies: a step-by-step guide",
+          "/blog/iata-accreditation-travel-agency"
+        ],
+        [
+          "h2",
+          "How GoLite works day to day"
+        ],
+        [
+          "p",
+          "Once accredited, a GoLite agency issues tickets on its own IATA code through its GDS or other ticketing system, and the sale is reported to BSP like any other. What changes is how each ticket is paid."
+        ],
+        [
+          "image",
+          "/assets/img/blog/iata-golite-accreditation-flow.jpg",
+          "How IATA GoLite ticketing works with EasyPay and card payments",
+          "How a GoLite agency pays for each ticket it issues."
+        ],
+        [
+          "flow",
+          [
+            "Customer pays you",
+            "Fund EasyPay or use card",
+            "Issue the ticket",
+            "BSP settles the airline",
+            "Reconcile in BSPlink"
+          ],
+          "The usual flow for a GoLite ticket."
+        ],
+        [
+          "h3",
+          "IATA EasyPay"
+        ],
+        [
+          "p",
+          "IATA EasyPay is IATA's own pay-as-you-go payment method for agents. In most BSP markets it works as an e-wallet: you fund your EasyPay account from your bank, and when you issue a ticket the amount is taken from that balance and settled by IATA to the airline. IATA's BSP Manual says there is no minimum balance and no fee to keep the account open, though transaction fees may apply, so check the current terms for your market."
+        ],
+        [
+          "ul",
+          [
+            "An EasyPay payment is final once it is authorised, and it has no chargeback rights.",
+            "If your EasyPay balance is too low, the ticket cannot be issued until you top up or use another payment method.",
+            "An EasyPay account issues tickets in the BSP market where it was opened, in that market's currency."
+          ]
+        ],
+        [
+          "h3",
+          "Card sales"
+        ],
+        [
+          "p",
+          "With a customer card sale, the customer's card pays the airline through the card processor, not through your BSP remittance. IATA's resolutions set conditions for card sales, including PCI DSS compliance, and airlines can raise ADMs if card rules are not followed."
+        ],
+        [
+          "lp",
+          "Plan your cash flow.",
+          "Because you pay at the moment of issue, you need enough EasyPay balance or card limit for your busiest days. Agencies that run out of balance during peak season lose sales, so set a daily top-up routine and watch upcoming departures."
+        ],
+        [
+          "cta",
+          "Planning to issue tickets under your own IATA code?",
+          "Book a free demo and see how tickets, EasyPay top-ups and BSP records can be tracked in one system from your first day as a GoLite agent."
+        ],
+        [
+          "h2",
+          "GoLite vs GoStandard: which should you choose?"
+        ],
+        [
+          "p",
+          "The right model depends on how your customers pay and how much you sell. Ask yourself these questions before you decide."
+        ],
+        [
+          "image",
+          "/assets/img/blog/iata-golite-accreditation-compare.jpg",
+          "IATA GoLite vs GoStandard comparison for travel agencies",
+          "GoLite and GoStandard compared on the points that matter most."
+        ],
+        [
+          "table",
+          [
+            "Question",
+            "Choose GoLite if",
+            "Choose GoStandard if"
+          ],
+          [
+            [
+              "How do customers pay?",
+              "Mostly in advance, by transfer or card",
+              "Often on credit or in cash after travel"
+            ],
+            [
+              "Do you give sub-agents credit?",
+              "No, or only small amounts",
+              "Yes, and you need time to collect"
+            ],
+            [
+              "Can you fund tickets upfront?",
+              "Yes, from your own working capital",
+              "No, you need the remittance delay"
+            ],
+            [
+              "Can you provide a bank guarantee?",
+              "You prefer not to tie up money",
+              "Yes, and the cash facility is worth it"
+            ],
+            [
+              "How large is your volume?",
+              "Starting out or moderate",
+              "Large and growing quickly"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Many agencies start on GoLite and move to GoStandard later, once their volume and credit customers justify the financial security and reviews. IATA allows agents to change accreditation type, subject to the requirements of the new model, so GoLite does not lock you in. Plan the change before a busy season, so the new financial security and checks are in place when you need the cash facility."
+        ],
+        [
+          "h3",
+          "When GoLite is not enough"
+        ],
+        [
+          "ul",
+          [
+            "You sell large group or corporate bookings that are paid after issue.",
+            "Your B2B sub-agents expect credit terms and you cannot fund their tickets upfront.",
+            "EasyPay is not available or practical in your market.",
+            "Your peak-season volume needs more working capital than you can keep in EasyPay."
+          ]
+        ],
+        [
+          "h3",
+          "Why GoStandard has a holding limit"
+        ],
+        [
+          "p",
+          "GoStandard agents receive a Remittance Holding Capacity, which IATA defines as the maximum amount of airline money held in trust that an agent may have outstanding for cash sales. When an agent reaches it, IATA can ask the booking systems to remove the cash payment method in markets where EasyPay is available. GoLite has no such limit because it has no cash sales, but your EasyPay balance and card limits play a similar role in practice."
+        ],
+        [
+          "h2",
+          "GoLite for B2B consolidators and sub-agents"
+        ],
+        [
+          "p",
+          "GoLite can work for agencies that sell through sub-agents, but only if the money arrives before the ticket is issued. Since every GoLite ticket is paid at issue, you cannot offer sub-agents credit without funding their tickets from your own working capital."
+        ],
+        [
+          "ul",
+          [
+            "Put sub-agents on a prepaid wallet, so their balance funds your EasyPay top-ups.",
+            "Check the agent's balance before each ticket is issued, not at the end of the month.",
+            "Keep top-ups and EasyPay payments visible in one ledger, so cash flow is clear every day.",
+            "Move to GoStandard if your agent network needs credit terms you cannot fund."
+          ]
+        ],
+        [
+          "p",
+          "This model is common for agencies building a first B2B network. It keeps risk low while you learn which agents pay reliably."
+        ],
+        [
+          "read",
+          "B2B flight portal for sub-agents: how to set one up",
+          "/blog/b2b-flight-portal-sub-agents"
+        ],
+        [
+          "h2",
+          "How to apply for IATA GoLite step by step"
+        ],
+        [
+          "p",
+          "The application runs through IATA's online Customer Portal. The steps below follow IATA's published process; local details vary by country."
+        ],
+        [
+          "image",
+          "/assets/img/blog/iata-golite-accreditation-steps.jpg",
+          "Steps to apply for IATA GoLite accreditation",
+          "The path from preparation to your first GoLite ticket."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Check your local licence:",
+              "make sure your travel agency registration and company papers are valid and consistent."
+            ],
+            [
+              "Read your country checklist:",
+              "open IATA's checklist for your market and prepare every document it lists."
+            ],
+            [
+              "Apply on the Customer Portal:",
+              "choose GoLite, complete the online application and upload your documents."
+            ],
+            [
+              "Sign and pay:",
+              "sign the Passenger Sales Agency Agreement and pay the accreditation fees."
+            ],
+            [
+              "Set up payment:",
+              "open and fund your IATA EasyPay account, and prepare your card processes."
+            ],
+            [
+              "Connect your ticketing system:",
+              "link your IATA code to your GDS or ticketing provider and test issuing."
+            ],
+            [
+              "Go live:",
+              "issue your first tickets and check them in BSPlink in the first billing period."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Answer IATA's questions on the portal quickly and keep every document consistent: the same company name, address and owners everywhere. Small differences between documents are a common reason for delays."
+        ],
+        [
+          "h3",
+          "Preparing your documents"
+        ],
+        [
+          "table",
+          [
+            "Document",
+            "Why IATA asks for it",
+            "Tip"
+          ],
+          [
+            [
+              "Travel agency licence",
+              "Proves you may trade as an agency locally",
+              "Renew well before it expires"
+            ],
+            [
+              "Company registration",
+              "Shows the legal entity applying",
+              "Use the exact same name everywhere"
+            ],
+            [
+              "Ownership details",
+              "Identifies owners and managers",
+              "Update IATA if owners change"
+            ],
+            [
+              "Premises evidence",
+              "Confirms your business location",
+              "Match the address on every document"
+            ],
+            [
+              "Staff qualifications",
+              "Shows ticketing competence",
+              "Keep certificates in one folder"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The exact list differs by country, so treat this table as a starting point and follow IATA's checklist for your market."
+        ],
+        [
+          "h3",
+          "What GoLite costs"
+        ],
+        [
+          "p",
+          "GoLite has a one-time application fee and an annual agency fee, both set by IATA's Passenger Agency Conference in Swiss francs. The annual fee is tiered by your gross annual BSP sales, with bands at USD 200,000 and USD 2 million. Check the current amounts in IATA's accreditation brochure or on the Customer Portal before you budget, because IATA updates them."
+        ],
+        [
+          "read",
+          "IATA accreditation cost: fees, financial security and budget",
+          "/blog/iata-accreditation-cost"
+        ],
+        [
+          "h2",
+          "Staying compliant as a GoLite agent"
+        ],
+        [
+          "p",
+          "GoLite is light on finance, but not on rules. Airlines and IATA still expect correct ticketing, timely voids and refunds, and careful card handling."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Review BSPlink every billing period:",
+              "check your billing, pending ADMs and EasyPay transactions."
+            ],
+            [
+              "Prevent ADMs:",
+              "follow airline fare and commission rules, because high ADM turnover can lead to a security request."
+            ],
+            [
+              "Protect card data:",
+              "follow PCI DSS and never store full card details in emails or spreadsheets."
+            ],
+            [
+              "Keep documents current:",
+              "renew your local licence on time and update IATA when owners, address or names change."
+            ],
+            [
+              "Pay annual fees on time:",
+              "IATA invoices the annual agency fee for the following calendar year."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Software helps here. When every ticket, payment and refund is recorded as it happens, BSP reconciliation and ADM reviews take minutes instead of days."
+        ],
+        [
+          "read",
+          "BSP reconciliation for travel agencies: a step-by-step guide",
+          "/blog/bsp-reconciliation-travel-agency"
+        ],
+        [
+          "h2",
+          "Common GoLite mistakes"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Underfunding EasyPay:",
+              "tickets fail at busy times because the balance ran out."
+            ],
+            [
+              "Careless card handling:",
+              "card rules are strict, and mistakes lead to ADMs."
+            ],
+            [
+              "Ignoring ADMs:",
+              "a high ADM turnover can end your no-security status."
+            ],
+            [
+              "Choosing GoLite for a credit business:",
+              "if most customers pay after travel, GoLite will squeeze your cash flow."
+            ],
+            [
+              "Forgetting the local licence:",
+              "an expired local registration can put your IATA accreditation at risk."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Another common mistake is waiting too long to apply. Preparing documents, answering IATA's questions and connecting your ticketing system all take time, so start well before the season when you want to issue your own tickets."
+        ],
+        [
+          "p",
+          "Most of these are process problems, not IATA problems. Write down who tops up EasyPay, who checks BSPlink and who handles ADMs, and review the routine every quarter."
+        ],
+        [
+          "h2",
+          "Is GoLite right for your agency? A quick checklist"
+        ],
+        [
+          "p",
+          "Answer these questions honestly. If most answers are yes, GoLite is likely a good fit for your first IATA accreditation."
+        ],
+        [
+          "ul",
+          [
+            "Most of your customers pay before you issue their tickets.",
+            "You can keep enough money in EasyPay or card limits for your busiest week.",
+            "You do not need to offer long credit terms to sub-agents or companies.",
+            "You prefer not to tie up money in a bank guarantee.",
+            "Your staff can follow airline fare and card rules carefully, keeping ADMs low.",
+            "You want your own IATA code now and can upgrade to GoStandard later."
+          ]
+        ],
+        [
+          "p",
+          "If several answers are no, compare GoLite with GoStandard using your real numbers: monthly ticket sales, how long customers take to pay and the financial security your market requires. Your local IATA office and the Customer Portal can confirm what applies to you."
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP is travel agency software with a flight module and accounts in one system. Whether you are a new GoLite agent or move to GoStandard later, every ticket you issue updates the passenger file, your accounts and your BSP records at the same time."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Flights:",
+              "connect Amadeus, Sabre, Travelport or Galileo with your own IATA and GDS credentials, plus NDC and low-cost content."
+            ],
+            [
+              "Full ticketing flow:",
+              "PNR creation, ticket issue, reissue, void and refund, with time-limit alerts for held bookings."
+            ],
+            [
+              "BSP records:",
+              "ticket sales, refunds and ADMs recorded per airline and billing period, ready to match against BSPlink."
+            ],
+            [
+              "Accounts:",
+              "every ticket creates the invoice and ledger entries, and supplier payments and profit are tracked in the same system."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "If you are not accredited yet, you can start by selling through a consolidator's API and connect your own IATA and GDS credentials once your accreditation is approved. GDS API integrations are part of the Enterprise plan, and suppliers charge their own fees under your contracts with them."
+        ],
+        [
+          "figure",
+          "plans"
+        ],
+        [
+          "cta",
+          "Getting ready for your IATA code?",
+          "Book a free demo and we will show how your tickets, payments and BSP records would run in TravelSuite ERP, before and after accreditation."
+        ],
+        [
+          "links",
+          [
+            [
+              "Flight Tickets",
+              "/features/flights"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "Travel agencies",
+              "/solutions/travel-agencies"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ],
+            [
+              "Contact",
+              "/contact"
+            ]
+          ]
+        ],
+        [
+          "sources",
+          [
+            [
+              "IATA NewGen ISS: Accreditation overview",
+              "https://newgeniss.iata.org/travel-agents/accreditation/"
+            ],
+            [
+              "IATA: Travel Agent Accreditation",
+              "https://www.iata.org/en/services/travel-agency-program/accreditation-travel/"
+            ],
+            [
+              "IATA: BSP Manual for Agents (NewGen ISS)",
+              "https://www.iata.org/en/fmc-documents/0067436c-e840-469b-b815-18153ac972d2/"
+            ],
+            [
+              "IATA: Travel Agent Services accreditation brochure",
+              "https://www.iata.org/contentassets/b07f1b4f067e4608856515c0cc26d6c4/boost-credibility-travel-accreditation-brochure.pdf"
+            ],
+            [
+              "IATA: NewGen ISS overview",
+              "https://www.iata.org/contentassets/aa1af9700ee94258b18a9b773c01b0e2/ngiss-overview.pdf"
+            ],
+            [
+              "IATA: Accreditation country checklists",
+              "https://www.iata.org/en/services/travel-agency-program/accreditation-travel/country-requirements/"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "GoLite is a practical first step to your own IATA code. If you want to see how ticketing, payments and BSP records would work for your agency, book a free demo with TravelSuite ERP."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "GoLite lets you issue tickets on your own IATA code without a cash facility",
+          "Tickets are paid by card or IATA EasyPay at the moment of issue",
+          "There is no minimum financial security in most cases",
+          "High ADM turnover can lead to a security request",
+          "Many agencies start on GoLite and move to GoStandard later"
+        ],
+        "faqs": [
+          [
+            "What is IATA GoLite?",
+            "IATA GoLite is an accreditation model under IATA's NewGen ISS programme. GoLite agents issue airline tickets on their own IATA code and settle through BSP using only card payments and IATA EasyPay, with no cash facility. Because there is no deferred payment, GoLite has lighter financial requirements than GoStandard, with no minimum financial security in most cases and no annual financial review."
+          ],
+          [
+            "What are the IATA GoLite requirements?",
+            "You need a registered and licensed travel agency, business premises and qualified staff as set out in your market's rules, the documents on IATA's country checklist, a bank account for EasyPay, compliance with IATA card rules including PCI DSS, a signed Passenger Sales Agency Agreement and payment of the accreditation fees. Check your country checklist for local details."
+          ],
+          [
+            "Does GoLite need a bank guarantee?",
+            "In most cases, no. IATA says GoLite has no minimum financial security because there is no cash facility. IATA's BSP Manual adds that a minimal security may be required if an agent's ADM turnover through BSP passes a defined threshold. Keeping ADMs low therefore helps you keep the no-security status."
+          ],
+          [
+            "How does IATA EasyPay work?",
+            "IATA EasyPay is IATA's pay-as-you-go payment method for agents. In most markets it works as an e-wallet that you fund from your bank. When you issue a ticket, the amount is taken from your balance and settled to the airline. Payments are final once authorised, with no chargeback rights, and the account works in the BSP market where it was opened."
+          ],
+          [
+            "Can I move from GoLite to GoStandard later?",
+            "Yes. IATA allows agents to change accreditation type, as long as they meet the requirements of the new model. Moving to GoStandard gives you a cash facility, but you will need to meet your market's local financial criteria, which can include financial security and annual reviews. Many agencies start on GoLite and upgrade as volume grows."
+          ],
+          [
+            "How much does IATA GoLite cost?",
+            "GoLite has a one-time application fee and an annual agency fee, both set by IATA in Swiss francs. The annual fee is tiered by your gross annual BSP sales, with bands at USD 200,000 and USD 2 million. IATA updates its fees, so check the current amounts in IATA's accreditation brochure or on the Customer Portal before you budget."
+          ]
+        ]
+      },
+      "read": 15
+    },
+    {
+      "slug": "iata-accreditation-cost",
+      "cat": "Guides",
+      "icon": "i-coins",
+      "color": "#6b4a12",
+      "cover": "/assets/img/blog/iata-accreditation-cost-guide.jpg",
+      "date": "17 December 2026",
+      "title": "IATA accreditation cost: fees, financial security and budget",
+      "seoTitle": "IATA accreditation cost: fees, security and budget",
+      "metaDescription": "IATA accreditation cost explained: application and annual fees, financial security, GoLite vs GoStandard, local costs and a three-year budget plan.",
+      "excerpt": "What an IATA licence really costs a travel agency: IATA's fees, the financial security that often costs more, local running costs and a simple three-year budget.",
+      "tags": [
+        "IATA Accreditation",
+        "IATA Licence Cost",
+        "IATA GoLite",
+        "BSP",
+        "IATA",
+        "Travel Agency Licence"
+      ],
+      "body": [
+        [
+          "p",
+          "IATA accreditation cost is not one fee. It is the sum of IATA's application fee, a yearly agency fee that grows with your BSP sales, any financial security your model and market require, and the local costs of running a licensed ticketing agency. For a small agency choosing GoLite, the total can be modest. For an agency that wants a cash facility under GoStandard, the bank guarantee or other security usually costs far more than IATA's own fees."
+        ],
+        [
+          "p",
+          "This guide breaks the IATA licence cost into its parts, explains how each one is set, shows how the cost differs between GoLite, GoStandard and GoGlobal, and gives you a simple way to budget your first three years. It is written for travel agency owners in Bangladesh, Malaysia, Indonesia, the Gulf, Türkiye, the UK and the USA who want a realistic number before they apply."
+        ],
+        [
+          "note",
+          "General information based on IATA's public accreditation and BSP material available in December 2026. IATA sets and updates its fees, and financial criteria differ by country, so always confirm current amounts on the IATA Customer Portal or with your local IATA office. This is not financial or legal advice."
+        ],
+        [
+          "h2",
+          "How much does IATA accreditation cost?"
+        ],
+        [
+          "p",
+          "There is no single IATA licence price, because the cost depends on four things: the accreditation model you choose, the country you trade in, how much you sell through BSP and how many locations you register. IATA's fees are set by its Passenger Agency Conference in Swiss francs and published in IATA's accreditation brochure and on the Customer Portal."
+        ],
+        [
+          "image",
+          "/assets/img/blog/iata-accreditation-cost-parts.jpg",
+          "The parts of IATA accreditation cost for a travel agency: IATA fees, financial security and local running costs",
+          "The three groups of costs that make up the real price of IATA accreditation."
+        ],
+        [
+          "table",
+          [
+            "Cost group",
+            "What it includes",
+            "One-time or ongoing"
+          ],
+          [
+            [
+              "IATA fees",
+              "Application fee and annual agency fee",
+              "Both"
+            ],
+            [
+              "Financial security",
+              "Bank guarantee or other security, where required",
+              "Ongoing while required"
+            ],
+            [
+              "Local and running costs",
+              "Licence, premises, staff, systems and compliance",
+              "Ongoing"
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "The short answer.",
+          "IATA's own fees are usually the smallest part of the bill. The bigger costs are financial security, if your model needs it, and the people and systems you need to issue tickets correctly every day."
+        ],
+        [
+          "h2",
+          "IATA fees: application and annual agency fee"
+        ],
+        [
+          "p",
+          "IATA charges two kinds of fee directly. Both depend on the accreditation model you choose."
+        ],
+        [
+          "h3",
+          "Application fee"
+        ],
+        [
+          "p",
+          "You pay a one-time fee when IATA reviews your application. The amount differs by model: GoLite has a lighter fee than GoStandard, and GoGlobal, which covers several countries, has its own fee. Check the current amount on the Customer Portal before you apply, because IATA updates its fee schedule."
+        ],
+        [
+          "h3",
+          "Annual agency fee"
+        ],
+        [
+          "p",
+          "Once accredited, IATA invoices you each year for the following calendar year. According to IATA, the annual agency fee includes the accreditation fee for your head office, fees for each associate location, a Travel Agency Commissioner fee and any optional services you use. IATA may also charge administrative fees for occasional work outside normal operations, such as certain changes to your accreditation."
+        ],
+        [
+          "table",
+          [
+            "Tier",
+            "Gross annual BSP sales",
+            "Effect on your fee"
+          ],
+          [
+            [
+              "Tier 1",
+              "Below USD 200,000",
+              "Lowest annual fee"
+            ],
+            [
+              "Tier 2",
+              "USD 200,000 to USD 2 million",
+              "Middle annual fee"
+            ],
+            [
+              "Tier 3",
+              "Above USD 2 million",
+              "Highest annual fee"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The tier is based on your gross annual sales through BSP, and fees for associate locations are added on top. If you plan to open branches, include their fees in your budget from the start."
+        ],
+        [
+          "h3",
+          "Costs when you add branches or make changes"
+        ],
+        [
+          "p",
+          "Each associate location adds its own fee to your annual invoice, so opening a branch has a yearly IATA cost as well as rent and staff. Changes to your accreditation, such as a new owner, a new legal name or a move to another address, must be reported to IATA and can involve administrative fees and new documents. Plan these changes with IATA's rules in mind, rather than reporting them after the fact."
+        ],
+        [
+          "read",
+          "IATA accreditation for travel agencies: a step-by-step guide",
+          "/blog/iata-accreditation-travel-agency"
+        ],
+        [
+          "h2",
+          "Financial security: often the largest cost"
+        ],
+        [
+          "p",
+          "Financial security protects airlines against the risk that an agent collects money for cash sales and does not pay it to BSP. Whether you need it, and how much, depends on your model and your country's Local Financial Criteria."
+        ],
+        [
+          "image",
+          "/assets/img/blog/iata-accreditation-cost-security.jpg",
+          "IATA financial security by accreditation model: GoLite, GoStandard and GoGlobal",
+          "Financial security depends on your model and your country's criteria."
+        ],
+        [
+          "table",
+          [
+            "Model",
+            "Cash facility",
+            "Financial security"
+          ],
+          [
+            [
+              "GoLite",
+              "No",
+              "No minimum in most cases"
+            ],
+            [
+              "GoStandard",
+              "Yes",
+              "Set by Local Financial Criteria"
+            ],
+            [
+              "GoGlobal",
+              "Yes, across markets",
+              "Set by multi-country criteria"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "IATA's material says agents with a cash facility generally provide security that stays in place for at least their first two years as an accredited agent. The amount is set by each market's criteria, and IATA's country pages show that some markets set different amounts by city. Do not use a figure from another country: read the requirement for your own market."
+        ],
+        [
+          "h3",
+          "What financial security really costs you"
+        ],
+        [
+          "p",
+          "Security is not a fee to IATA, but it still has a cost. A bank guarantee usually means the bank charges you a fee and may ask you to keep a deposit or collateral. A cash deposit ties up working capital you could otherwise use for the business. Ask your bank for a written quote early, because it often decides whether GoStandard is affordable."
+        ],
+        [
+          "h3",
+          "GoLite and the ADM threshold"
+        ],
+        [
+          "p",
+          "GoLite has no minimum financial security because it has no cash facility. IATA's BSP Manual for Agents notes that a minimal security may be required if a GoLite agent's ADM turnover through BSP passes a defined threshold. Careful ticketing therefore protects your budget as well as your margin."
+        ],
+        [
+          "read",
+          "IATA GoLite accreditation: requirements and who it suits",
+          "/blog/iata-golite-accreditation"
+        ],
+        [
+          "cta",
+          "Working out whether IATA accreditation pays off?",
+          "Book a free demo and bring your ticket volume. We will show how your tickets, payments and BSP records would run in TravelSuite ERP once you have your own IATA code."
+        ],
+        [
+          "h2",
+          "Local and running costs of an IATA agency"
+        ],
+        [
+          "p",
+          "IATA expects an accredited agent to be a properly run business. These costs are set by your own government, landlord, staff and suppliers, not by IATA, but they belong in any honest IATA licence cost estimate."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Local licence and company costs:",
+              "travel agency registration, trade licence, company filings and any association membership your market expects."
+            ],
+            [
+              "Premises:",
+              "a business location that meets your market's requirements."
+            ],
+            [
+              "Qualified staff:",
+              "ticketing staff with the training your market requires, plus their salaries."
+            ],
+            [
+              "Ticketing systems:",
+              "a GDS or other ticketing system, booking software and their fees."
+            ],
+            [
+              "Card compliance:",
+              "if you accept customer cards for BSP sales, the cost of meeting IATA's card rules, including PCI DSS."
+            ],
+            [
+              "Payment costs:",
+              "IATA EasyPay may have transaction fees, and banks charge for transfers and guarantees."
+            ],
+            [
+              "ADMs and errors:",
+              "debit memos from airlines for fare, commission or card mistakes."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Many of these costs exist whether you are accredited or not. The question is how much accreditation adds, and how much extra margin your own IATA code brings in return."
+        ],
+        [
+          "h3",
+          "Bangladesh: local registration first"
+        ],
+        [
+          "p",
+          "In Bangladesh, travel agencies are regulated under the Bangladesh Travel Agency (Registration and Control) Act, 2013, and its rules, overseen by the Ministry of Civil Aviation and Tourism. You need a valid local registration before applying to IATA, so include its fees and renewal in your budget. Confirm current amounts with the ministry, because they are set by the government and can change."
+        ],
+        [
+          "h3",
+          "Hidden costs agencies often miss"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Peak-season working capital:",
+              "GoLite tickets are paid at issue, so busy seasons need more money in EasyPay or on cards."
+            ],
+            [
+              "Guarantee renewals:",
+              "banks may charge again each year the guarantee is renewed."
+            ],
+            [
+              "Staff time for BSP:",
+              "checking billings, ADMs and refunds every period takes hours unless it is automated."
+            ],
+            [
+              "Late or missed remittances:",
+              "these can lead to irregularities and extra requirements from IATA."
+            ],
+            [
+              "System changes:",
+              "moving GDS or ticketing systems takes setup and training time."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "None of these appears on IATA's invoice, but each one affects whether accreditation pays off. Add a realistic amount for each to your budget."
+        ],
+        [
+          "h2",
+          "GoLite vs GoStandard vs GoGlobal: cost compared"
+        ],
+        [
+          "p",
+          "The model you choose changes the cost more than anything else. This table compares the main cost items without figures, because IATA updates fees and local criteria differ."
+        ],
+        [
+          "image",
+          "/assets/img/blog/iata-accreditation-cost-models.jpg",
+          "IATA accreditation cost compared across GoLite, GoStandard and GoGlobal",
+          "How the main costs differ between the three IATA models."
+        ],
+        [
+          "table",
+          [
+            "Cost item",
+            "GoLite",
+            "GoStandard",
+            "GoGlobal"
+          ],
+          [
+            [
+              "Application fee",
+              "Lowest",
+              "Higher",
+              "Highest"
+            ],
+            [
+              "Annual fee",
+              "Tiered by BSP sales",
+              "Tiered by BSP sales",
+              "Own fee structure"
+            ],
+            [
+              "Financial security",
+              "No minimum in most cases",
+              "Local criteria",
+              "Multi-country criteria"
+            ],
+            [
+              "Financial reviews",
+              "Not required",
+              "Under local criteria",
+              "Group-wide reviews"
+            ],
+            [
+              "Working capital",
+              "Tickets paid at issue",
+              "Remittance delay helps",
+              "Remittance delay helps"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "GoLite keeps fixed costs low but needs working capital, because every ticket is paid at the moment of issue. GoStandard costs more to hold, mainly because of financial security, but the delay before remittance helps your cash flow. GoGlobal is for agency groups in several countries and is rarely the right first step."
+        ],
+        [
+          "h2",
+          "How to budget your first three years"
+        ],
+        [
+          "p",
+          "A three-year view shows the real cost better than the first invoice. Use your own quotes and IATA's current fee schedule in this simple worksheet."
+        ],
+        [
+          "image",
+          "/assets/img/blog/iata-accreditation-cost-budget.jpg",
+          "Three-year IATA accreditation budget worksheet for a travel agency",
+          "A simple worksheet for your three-year IATA budget."
+        ],
+        [
+          "ol",
+          [
+            [
+              "List one-time costs:",
+              "IATA application fee, local licence fees, document preparation and system setup."
+            ],
+            [
+              "List yearly IATA costs:",
+              "the annual agency fee for your expected tier, plus fees for any branch locations."
+            ],
+            [
+              "Price your security:",
+              "the bank's yearly guarantee fee or the working capital tied up in a deposit, for each year it is required."
+            ],
+            [
+              "Add running costs:",
+              "staff, systems, card compliance and payment fees for each year."
+            ],
+            [
+              "Estimate the gain:",
+              "the extra margin from issuing on your own code instead of through a consolidator."
+            ],
+            [
+              "Compare:",
+              "set the three-year total against the three-year gain, and repeat it for GoLite and GoStandard."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Use conservative sales estimates. Agencies often expect their volume to grow quickly once they have their own code, but airlines, sub-agents and customers take time to follow. A plan that works with modest numbers is safer than one that needs a perfect year."
+        ],
+        [
+          "p",
+          "If the gain is smaller than the cost, selling through a consolidator may still be the better choice for now. Many agencies revisit the numbers every year as their volume grows."
+        ],
+        [
+          "h3",
+          "Ways to keep IATA costs down"
+        ],
+        [
+          "ul",
+          [
+            "Start on GoLite if your customers pay before ticketing, and move to GoStandard when the numbers justify it.",
+            "Ask several banks for guarantee quotes, and ask about the fee, the deposit and the renewal terms.",
+            "Register only the locations you need, because each associate location adds to the annual fee.",
+            "Keep ADMs low with clear fare rules, careful card handling and timely voids and refunds.",
+            "Use software that records tickets, refunds and BSP billings, so reconciliation does not need extra staff."
+          ]
+        ],
+        [
+          "h2",
+          "Is IATA accreditation worth the cost?"
+        ],
+        [
+          "p",
+          "Your own IATA code means you issue tickets directly, keep more margin and build direct relationships with airlines. It also means you carry the payment risk, the compliance work and the yearly fees. The decision is a business case, not a badge."
+        ],
+        [
+          "table",
+          [
+            "Factor",
+            "Through a consolidator",
+            "Own IATA accreditation"
+          ],
+          [
+            [
+              "Upfront cost",
+              "Low",
+              "Fees and possibly security"
+            ],
+            [
+              "Margin per ticket",
+              "Shared with the consolidator",
+              "Kept by you"
+            ],
+            [
+              "Payment risk",
+              "Mostly with the consolidator",
+              "With you"
+            ],
+            [
+              "Compliance work",
+              "Light",
+              "BSP, ADMs and annual checks"
+            ],
+            [
+              "Control",
+              "Limited",
+              "Full control of ticketing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "A useful rule of thumb is to compare your yearly consolidator margin with your yearly IATA cost. When the margin you give away is clearly larger than the cost of accreditation, it is usually time to apply."
+        ],
+        [
+          "h3",
+          "What a consolidator really costs you"
+        ],
+        [
+          "p",
+          "When you sell through a consolidator, you rarely see an invoice called a fee. The cost is hidden in the price: the consolidator keeps part of the commission or adds a margin on each ticket, and may charge service fees for issuing, reissuing and refunds. Add these up for a full year using your own sales records. That number is what accreditation has to beat."
+        ],
+        [
+          "p",
+          "Also count what you cannot do today. Without your own code, you may not access some fares, you depend on the consolidator's working hours and you cannot offer sub-agents your own ticketing. These are harder to price, but they matter when you plan growth."
+        ],
+        [
+          "h3",
+          "TIDS: the free first step"
+        ],
+        [
+          "p",
+          "If accreditation is not yet worth it, IATA's Travel Industry Designator Service is a free way to get an industry code in most markets. A TIDS code helps suppliers recognise your bookings, but it does not let you issue tickets through BSP. Many agencies use TIDS while they build volume through a consolidator, then apply for GoLite."
+        ],
+        [
+          "read",
+          "BSP reconciliation for travel agencies: a step-by-step guide",
+          "/blog/bsp-reconciliation-travel-agency"
+        ],
+        [
+          "h3",
+          "Paying IATA fees on time"
+        ],
+        [
+          "p",
+          "IATA invoices the annual agency fee in advance for the next calendar year, and unpaid fees can put your accreditation at risk. Put the invoice date in your finance calendar, keep the amount aside during the year and check that the tier on the invoice matches your actual BSP sales. If your sales moved to a new tier, the fee will change with them."
+        ],
+        [
+          "h2",
+          "IATA cost checklist before you apply"
+        ],
+        [
+          "p",
+          "Collect these answers before you submit your application. They turn a rough guess into a budget you can defend to partners or a bank."
+        ],
+        [
+          "ol",
+          [
+            "Which model will you apply for, and why: GoLite, GoStandard or GoGlobal?",
+            "What is the current application fee for that model in your market?",
+            "Which annual fee tier do you expect in your first and third year?",
+            "How many locations will you register, and what does each one add?",
+            "What financial security does your market require, and what will your bank charge?",
+            "What will your GDS or ticketing system cost once you issue on your own code?",
+            "How much working capital will you need in your busiest month?",
+            "Who will check BSPlink, ADMs and refunds every billing period?"
+          ]
+        ],
+        [
+          "p",
+          "Keep the answers with your application papers. When you review the decision a year later, you can compare the plan with what actually happened."
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP is travel agency software with a flight module and accounts in one system. It does not change IATA's fees, but it lowers the running cost of being accredited, because tickets, payments and BSP records are kept in one place instead of in spreadsheets."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Flights:",
+              "connect Amadeus, Sabre, Travelport or Galileo with your own IATA and GDS credentials, or start through a consolidator's API."
+            ],
+            [
+              "Full ticketing flow:",
+              "PNR creation, ticket issue, reissue, void and refund, with time-limit alerts for held bookings."
+            ],
+            [
+              "BSP records:",
+              "ticket sales, refunds and ADMs recorded per airline and billing period, ready to match against BSPlink."
+            ],
+            [
+              "Accounts:",
+              "every ticket creates the invoice and ledger entries, with supplier payments and a profit and loss report in the same system."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "GDS API integrations are part of the Enterprise plan, and suppliers charge their own fees under your contracts with them. If you are not accredited yet, you can start with a consolidator and connect your own IATA credentials later."
+        ],
+        [
+          "figure",
+          "plans"
+        ],
+        [
+          "cta",
+          "Want to see the running side of an IATA agency?",
+          "Book a free demo and we will show how ticketing, BSP records and accounts work together in TravelSuite ERP."
+        ],
+        [
+          "links",
+          [
+            [
+              "Flight Tickets",
+              "/features/flights"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "Travel agencies",
+              "/solutions/travel-agencies"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ],
+            [
+              "Contact",
+              "/contact"
+            ]
+          ]
+        ],
+        [
+          "sources",
+          [
+            [
+              "IATA: Travel Agent Accreditation",
+              "https://www.iata.org/en/services/travel-agency-program/accreditation-travel/"
+            ],
+            [
+              "IATA: Travel Agent Services accreditation brochure",
+              "https://www.iata.org/contentassets/b07f1b4f067e4608856515c0cc26d6c4/boost-credibility-travel-accreditation-brochure.pdf"
+            ],
+            [
+              "IATA NewGen ISS: Accreditation overview",
+              "https://newgeniss.iata.org/travel-agents/accreditation/"
+            ],
+            [
+              "IATA: BSP Manual for Agents (NewGen ISS)",
+              "https://www.iata.org/en/fmc-documents/0067436c-e840-469b-b815-18153ac972d2/"
+            ],
+            [
+              "IATA: Accreditation country checklists",
+              "https://www.iata.org/en/services/travel-agency-program/accreditation-travel/country-requirements/"
+            ],
+            [
+              "Ministry of Civil Aviation and Tourism, Bangladesh: Travel Agency Act and Rules",
+              "https://mocat.gov.bd/site/page/2bc3c66c-b143-4a89-a047-821afe3372e3/Travel-Agency-Act-Rules"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The real IATA accreditation cost is fees plus security plus the work of running ticketing well. If you want to see how that work could run in one system, book a free demo with TravelSuite ERP."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "IATA accreditation cost is fees plus security plus running costs",
+          "The annual fee is tiered by gross BSP sales",
+          "Financial security is often the largest cost for cash agents",
+          "GoLite keeps fixed costs low but needs working capital",
+          "Compare three-year cost with the margin you gain"
+        ],
+        "faqs": [
+          [
+            "How much does IATA accreditation cost?",
+            "There is no single price. You pay a one-time application fee and a yearly agency fee, both set by IATA in Swiss francs and depending on your model. The annual fee is tiered by gross BSP sales. Models with a cash facility usually need financial security set by local criteria. Add local licence, staff and system costs to get the real total."
+          ],
+          [
+            "What is the IATA annual agency fee?",
+            "It is a yearly fee IATA invoices for the following calendar year. It covers the accreditation fee for your head office, fees for each associate location, a Travel Agency Commissioner fee and any optional services. It is tiered by gross annual BSP sales, with bands at USD 200,000 and USD 2 million. Check current amounts on the Customer Portal."
+          ],
+          [
+            "Do I need a bank guarantee for IATA accreditation?",
+            "It depends on your model and country. GoLite has no minimum financial security in most cases, because it has no cash facility. GoStandard and GoGlobal agents with a cash facility usually provide security set by local or multi-country criteria, often for at least their first two years. Check your market's requirements before you apply."
+          ],
+          [
+            "Is GoLite cheaper than GoStandard?",
+            "Usually, yes. GoLite has a lower application fee, no minimum financial security in most cases and no annual financial review. The trade-off is working capital, because every GoLite ticket is paid by card or IATA EasyPay at the moment of issue. GoStandard costs more to hold but gives you a cash facility and a delay before remittance."
+          ],
+          [
+            "What costs are there besides IATA's fees?",
+            "Local travel agency registration and company costs, premises, qualified staff, a GDS or ticketing system, card compliance including PCI DSS, bank fees for guarantees and transfers, possible EasyPay transaction fees and the cost of ADMs. Many of these exist without accreditation too, so focus on what accreditation adds and what extra margin it brings."
+          ],
+          [
+            "When is IATA accreditation worth it?",
+            "Compare the margin you give a consolidator each year with the yearly cost of your own accreditation, including fees, security and compliance work. When the margin you give away is clearly larger, accreditation usually pays off. Many agencies start through a consolidator, move to GoLite and later to GoStandard as their volume grows."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
+      "slug": "travel-management-pricing",
+      "cat": "Guides",
+      "icon": "i-receipt",
+      "color": "#1f5f4a",
+      "cover": "/assets/img/blog/travel-management-pricing-guide.jpg",
+      "date": "17 December 2026",
+      "title": "Travel management pricing: how corporate travel fees work",
+      "seoTitle": "Travel management pricing: corporate travel fees explained",
+      "metaDescription": "Travel management pricing explained: transaction fees, management fees and hybrid models, what changes the fee, what costs extra and how to set yours.",
+      "excerpt": "How travel management companies and agencies charge for corporate travel: the main fee models, what makes a booking cost more and how to set fees you can defend.",
+      "tags": [
+        "Travel Management Pricing",
+        "Corporate Travel",
+        "TMC Fees",
+        "Transaction Fees",
+        "Travel Agency Pricing"
+      ],
+      "body": [
+        [
+          "p",
+          "Travel management pricing is how a travel management company, or a travel agency running a corporate desk, charges a business for handling its staff travel. Most providers charge a fee for each transaction, some charge a fixed management fee, and many combine the two. The fee pays for the service around the booking: finding the right option, handling changes, supporting travellers, invoicing and reporting."
+        ],
+        [
+          "p",
+          "This guide explains the main travel management fee models, what makes one booking cost more than another, what is usually included and what is charged separately. It is written for two readers: travel agencies that want to price a corporate travel desk profitably, and companies that want to compare offers from travel management companies fairly."
+        ],
+        [
+          "note",
+          "General information based on public material from GBTA and IATA available in December 2026. Fee levels differ by market, provider and contract, so this guide explains structures rather than prices. Any figures shown are example data."
+        ],
+        [
+          "h2",
+          "How travel management pricing works"
+        ],
+        [
+          "p",
+          "A business that books travel through a travel management company, often called a TMC, pays for two different things. The first is the travel itself: the air fare, hotel room, rail ticket or visa fee, which goes to the supplier. The second is the service of the TMC, which is what travel management pricing describes."
+        ],
+        [
+          "p",
+          "According to GBTA, the global business travel association, a fee for each transaction is by far the most common way TMCs charge. Some companies instead agree a flat monthly management fee, set case by case. GBTA also notes that the fee pays for all the services the TMC provides, not only the act of making a booking."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-management-pricing-models.jpg",
+          "Travel management pricing models: transaction fee, management fee and hybrid",
+          "The three most common ways a corporate travel provider charges for its service."
+        ],
+        [
+          "table",
+          [
+            "Model",
+            "How it works",
+            "Suits"
+          ],
+          [
+            [
+              "Transaction fee",
+              "A set fee for each booking, change or refund",
+              "Most companies, easy to compare"
+            ],
+            [
+              "Management fee",
+              "A fixed fee per month or year",
+              "Steady, predictable travel volume"
+            ],
+            [
+              "Hybrid",
+              "A lower base fee plus lower transaction fees",
+              "Larger accounts with extra services"
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "The short answer.",
+          "Expect to pay per transaction unless your volume is steady enough for a fixed fee. Whatever the model, ask for a written fee schedule that lists every service and its price."
+        ],
+        [
+          "h2",
+          "The main travel management fee models"
+        ],
+        [
+          "p",
+          "Each model shares the cost of service in a different way. None is right for every client, so it helps to understand how each one behaves when travel goes up, goes down or becomes more complex."
+        ],
+        [
+          "h3",
+          "Transaction fees"
+        ],
+        [
+          "p",
+          "With transaction fees, the client pays a set amount each time the provider does something: issues a ticket, books a hotel, changes a trip or processes a refund. The client pays only for what it uses, so the cost follows travel volume. It is easy to check, because every fee appears on an invoice next to the booking it belongs to."
+        ],
+        [
+          "p",
+          "The weakness is that a complex trip and a simple one can look the same on paper. That is why most fee schedules set different fees for different kinds of transaction, as explained in the next section."
+        ],
+        [
+          "h3",
+          "Management fees"
+        ],
+        [
+          "p",
+          "With a management fee, the client pays a fixed amount each month or year, and individual bookings carry no service fee or a very small one. The client gets a predictable cost, and the provider gets predictable income. This works best when travel volume is steady and both sides can agree what level of service the fee covers."
+        ],
+        [
+          "p",
+          "The risk is on both sides. If travel drops, the client pays for service it did not use. If travel rises sharply, the provider does more work for the same money. A good contract says how often the fee is reviewed and what happens when volume moves outside an agreed range."
+        ],
+        [
+          "h3",
+          "Hybrid pricing"
+        ],
+        [
+          "p",
+          "Hybrid pricing combines a smaller fixed fee with lower transaction fees. The fixed part often pays for account management, reporting and policy work, while the transaction fees pay for bookings. It suits larger clients that want dedicated support but still want costs to follow their travel."
+        ],
+        [
+          "h3",
+          "Markup and supplier income"
+        ],
+        [
+          "p",
+          "Some providers do not show a separate fee and instead add a markup to the fare or rate. Others earn commissions or incentives from airlines, hotels or other suppliers. Corporate clients usually prefer a visible fee, because a markup hidden inside the fare is hard to compare. If supplier income exists, the contract should say how it is treated, for example whether it is kept by the provider or shared with the client."
+        ],
+        [
+          "read",
+          "Sales are not profit: how to read your travel agency profit and loss",
+          "/blog/travel-agency-profit-and-loss"
+        ],
+        [
+          "h2",
+          "What changes the fee for a booking"
+        ],
+        [
+          "p",
+          "GBTA points out that agent-assisted bookings usually cost more than online bookings, and international bookings more than domestic ones. The reason is simple: they take more time, more skill and more risk. Most fee schedules are built around a handful of such factors."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-management-pricing-drivers.jpg",
+          "Factors that change a corporate travel management fee",
+          "The factors that usually decide how much a corporate travel booking costs to serve."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Booking channel:",
+              "a booking the traveller makes online costs less to serve than one handled by a travel consultant by phone, email or chat."
+            ],
+            [
+              "Domestic or international:",
+              "international trips involve more fare rules, more connections and often visas, so they cost more to handle."
+            ],
+            [
+              "Complexity:",
+              "multi-city routes, group bookings and events take far longer than a simple return trip."
+            ],
+            [
+              "Changes and refunds:",
+              "a reissue, refund or cancellation is extra work and is often priced as its own transaction."
+            ],
+            [
+              "Out-of-hours support:",
+              "help at night, at weekends or during disruption costs more to staff and is often charged separately."
+            ],
+            [
+              "Service level:",
+              "a named account manager, VIP handling or on-site staff raises the cost of service."
+            ],
+            [
+              "Volume:",
+              "higher and steadier volume usually earns a lower fee per transaction."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "A clear fee schedule turns these factors into a short list of prices that both sides understand. A schedule with too many lines becomes hard to check, so most providers group similar services together."
+        ],
+        [
+          "table",
+          [
+            "Transaction",
+            "Typical fee level",
+            "Why"
+          ],
+          [
+            [
+              "Online domestic air",
+              "Lowest",
+              "Little staff time"
+            ],
+            [
+              "Online international air",
+              "Low",
+              "More fare rules"
+            ],
+            [
+              "Agent-assisted domestic air",
+              "Medium",
+              "Staff time on each booking"
+            ],
+            [
+              "Agent-assisted international air",
+              "Higher",
+              "Staff time and complexity"
+            ],
+            [
+              "Hotel or car only",
+              "Low to medium",
+              "Depends on channel"
+            ],
+            [
+              "Change, reissue or refund",
+              "Priced separately",
+              "Extra work and risk"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Fee levels are relative and shown as an example. Actual amounts depend on the provider, the market and the contract."
+        ],
+        [
+          "h2",
+          "What is included and what costs extra"
+        ],
+        [
+          "p",
+          "The service fee usually covers the core work of booking and supporting a trip. Extra services, especially those that need dedicated staff or special systems, are often priced separately or negotiated. IATA's material on airline distribution also notes that travel management companies may charge separately for some services, so the line between included and extra should always be written down."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-management-pricing-included.jpg",
+          "What a corporate travel management fee usually includes and what is charged separately",
+          "Agree in writing which services the fee covers and which are extra."
+        ],
+        [
+          "table",
+          [
+            "Service",
+            "Usually included",
+            "Often extra or negotiated"
+          ],
+          [
+            [
+              "Booking and ticketing",
+              "Yes",
+              "Complex or group trips"
+            ],
+            [
+              "Changes and refunds",
+              "Sometimes",
+              "Often per transaction"
+            ],
+            [
+              "Traveller support",
+              "Office hours",
+              "Out-of-hours and emergencies"
+            ],
+            [
+              "Invoicing",
+              "Standard invoices",
+              "Custom formats or splits"
+            ],
+            [
+              "Reporting",
+              "Standard reports",
+              "Custom reports and reviews"
+            ],
+            [
+              "Visas and documents",
+              "Advice",
+              "Visa processing"
+            ],
+            [
+              "Account management",
+              "Basic",
+              "Named manager or on-site staff"
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "One-off costs"
+        ],
+        [
+          "p",
+          "Some providers charge a setup fee to load the client's travel policy, traveller profiles and billing rules, or to connect an online booking tool. Ask whether a setup fee applies and what it covers. A provider that sets up quickly and correctly saves both sides time for the rest of the contract."
+        ],
+        [
+          "cta",
+          "Running a corporate travel desk on spreadsheets?",
+          "Book a free demo and see how company clients, travel requests, invoices and service fees work together in TravelSuite ERP."
+        ],
+        [
+          "h2",
+          "How to price a corporate travel desk as an agency"
+        ],
+        [
+          "p",
+          "If you run a travel agency and want to win corporate clients, your fee has to cover the real cost of serving them and still look fair next to other offers. Guessing a number usually ends in one of two problems: a fee so low that busy clients lose you money, or a fee so high that you do not win the account. These steps help you set travel management pricing that you can defend."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-management-pricing-steps.jpg",
+          "Steps to price a corporate travel desk for a travel agency",
+          "Six steps from your real costs to a fee schedule you can defend."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Work out your cost to serve.",
+              "Add up the monthly cost of the staff, systems and office time spent on corporate work."
+            ],
+            [
+              "Count your transactions.",
+              "Count bookings, changes and refunds for the same period, split by type."
+            ],
+            [
+              "Find your cost per transaction.",
+              "Divide the cost by the number of transactions, then weight complex work more heavily."
+            ],
+            [
+              "Choose a model.",
+              "Use transaction fees for most clients and consider a management or hybrid fee for steady, larger ones."
+            ],
+            [
+              "Write a clear fee schedule.",
+              "List each transaction type, what it includes and its price, plus the extra services you offer."
+            ],
+            [
+              "Review every quarter.",
+              "Compare the fees you earned with the work you did for each client and adjust at renewal."
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "A simple example"
+        ],
+        [
+          "p",
+          "Say your corporate desk costs USD 6,000 a month in staff, systems and office time, and it handles 500 transactions in that month. Your average cost is USD 12 per transaction. Agent-assisted international tickets take much more time than online hotel bookings, so a fee schedule might charge more than USD 12 for the first and less for the second, while the average still covers your cost and a margin."
+        ],
+        [
+          "table",
+          [
+            "Item",
+            "Example figure",
+            "Note"
+          ],
+          [
+            [
+              "Monthly desk cost",
+              "USD 6,000",
+              "Staff, systems, office"
+            ],
+            [
+              "Transactions per month",
+              "500",
+              "Bookings, changes, refunds"
+            ],
+            [
+              "Average cost per transaction",
+              "USD 12",
+              "Before margin"
+            ],
+            [
+              "Target margin",
+              "Set by you",
+              "Agreed in your pricing policy"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data. Use your own costs and transaction counts."
+        ],
+        [
+          "h3",
+          "Track every fee from booking to payment"
+        ],
+        [
+          "p",
+          "Pricing only works if every fee reaches the invoice. Service fees on changes and refunds are the easiest to forget, because the work happens in a rush. Use a system where each booking, change and refund carries its fee and posts it to the client's account, so nothing depends on someone remembering at month end."
+        ],
+        [
+          "read",
+          "Travel agency automation: 15 workflows to automate from enquiry to invoice",
+          "/blog/travel-agency-automation"
+        ],
+        [
+          "h2",
+          "How companies should compare TMC fees"
+        ],
+        [
+          "p",
+          "For a company choosing a travel management company, the lowest fee per booking is not always the lowest cost. A provider that finds better fares, prevents mistakes and reports spending clearly can save more than it charges. Compare offers on the same basis and look at the whole picture."
+        ],
+        [
+          "ul",
+          [
+            "Ask each provider for the same fee schedule format, with every transaction type priced.",
+            "Use your own last twelve months of travel to estimate total yearly fees under each offer.",
+            "Check how changes, refunds and out-of-hours calls are charged, because these add up during disruption.",
+            "Ask whether the provider earns supplier commissions or incentives and how they are treated.",
+            "Look at the reports you will receive, such as spending by department, traveller and service.",
+            "Read how fees are reviewed and what happens if your travel volume changes.",
+            "Check how quickly requests are handled and who is responsible for each one."
+          ]
+        ],
+        [
+          "p",
+          "Price matters, but service is what travellers feel. A clear process for urgent requests, one place where every message is kept and invoices that match the company's own records often decide whether the relationship lasts."
+        ],
+        [
+          "read",
+          "WhatsApp for travel agencies: how to turn chats into bookings",
+          "/blog/whatsapp-for-travel-agencies"
+        ],
+        [
+          "h2",
+          "Matching the fee model to the client"
+        ],
+        [
+          "p",
+          "Corporate clients are not all alike, and the same fee schedule rarely suits every one of them. Grouping clients by how they travel helps an agency offer a model that is fair to both sides and easy to explain."
+        ],
+        [
+          "table",
+          [
+            "Client type",
+            "How they travel",
+            "Model that often fits"
+          ],
+          [
+            [
+              "Small company",
+              "A few trips a month, often urgent",
+              "Transaction fees"
+            ],
+            [
+              "Mid-size company",
+              "Regular trips across several departments",
+              "Transaction fees with volume tiers"
+            ],
+            [
+              "Large company",
+              "Steady volume, many travellers",
+              "Management or hybrid fee"
+            ],
+            [
+              "Project or event client",
+              "Large groups at fixed dates",
+              "Fee per project or group"
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Small and growing companies"
+        ],
+        [
+          "p",
+          "Small companies usually want simple prices they can check on each invoice. Transaction fees work well, because the company pays only when its staff travel. As the client grows, volume tiers can lower the fee per booking and reward the extra business without changing the model."
+        ],
+        [
+          "h3",
+          "Large accounts and projects"
+        ],
+        [
+          "p",
+          "Large companies often ask for a dedicated account manager, monthly reviews and custom reports. A hybrid fee lets you charge for that service separately, while keeping booking fees low. For conferences, incentive trips and project teams, a fee per group or per project is often clearer than dozens of separate transaction fees."
+        ],
+        [
+          "p",
+          "Whatever model you offer, put it in the contract with the services it covers, the review date and the way changes in volume are handled. Clear terms protect the relationship as much as they protect your margin."
+        ],
+        [
+          "h2",
+          "Common travel management pricing mistakes"
+        ],
+        [
+          "p",
+          "Most pricing problems come from unclear agreements rather than wrong numbers. These are the mistakes that cost agencies and their clients the most."
+        ],
+        [
+          "ul",
+          [
+            [
+              "No written fee schedule:",
+              "if fees are agreed by phone, invoices lead to disputes."
+            ],
+            [
+              "One fee for everything:",
+              "a flat fee for both simple and complex work means simple clients pay too much and complex ones too little."
+            ],
+            [
+              "Forgetting changes and refunds:",
+              "unbilled changes quietly turn a profitable account into a loss."
+            ],
+            [
+              "Hidden markups:",
+              "corporate clients who discover a markup they did not expect often stop trusting every invoice."
+            ],
+            [
+              "No regular review:",
+              "travel patterns change, and a fee set two years ago may no longer cover the work."
+            ],
+            [
+              "Poor reporting:",
+              "if a client cannot see what it spent, it cannot see the value it got."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Avoiding these mistakes is mostly about discipline: a clear contract, a system that records every fee and a regular look at the numbers for each client."
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "TravelSuite ERP is travel agency software with a solution for corporate travel desks on the Growth plan. It does not set your prices, but it keeps the records that make travel management pricing work in practice."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Company clients:",
+              "company clients and their travellers are kept in the CRM, with every booking, invoice and payment."
+            ],
+            [
+              "Requests as tasks:",
+              "each travel request becomes a task with an owner, a priority and a deadline, so urgent trips are not missed."
+            ],
+            [
+              "Shared inbox:",
+              "emails and WhatsApp messages are kept with the client's record."
+            ],
+            [
+              "Service fees on flights:",
+              "agent-wise markup, commission and service fees are applied, and refunds, reissues and voids post penalties and service fees to accounts automatically."
+            ],
+            [
+              "Invoices per client:",
+              "invoices are created from bookings, and outstanding balances are tracked per client."
+            ],
+            [
+              "Reports:",
+              "sales reports by service, staff and period help you show each client what it spent."
+            ],
+            [
+              "Expenses:",
+              "office and trip expenses are recorded with categories and approvals, so you can see the real cost of your desk."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Most agencies go live in 7 to 14 days, including data import and staff training. Supplier fees, such as GDS or airline charges, are not included in the plan price."
+        ],
+        [
+          "cta",
+          "Pricing corporate travel for the first time?",
+          "Book a free demo and bring a sample month of bookings. We will show how fees, invoices and client reports would look in TravelSuite ERP."
+        ],
+        [
+          "sources",
+          [
+            [
+              "GBTA: Top 5 TMC questions asked and answered",
+              "https://gbta.org/top-5-tmc-questions-asked-and-answered/"
+            ],
+            [
+              "IATA: NDC, Time to Fly",
+              "https://www.iata.org/contentassets/6de4dce5f38b45ce82b0db42acd23d1c/ndc-time-to-fly.pdf"
+            ]
+          ]
+        ],
+        [
+          "links",
+          [
+            [
+              "Corporate travel desks",
+              "/solutions/corporate-travel"
+            ],
+            [
+              "Flight Tickets",
+              "/features/flights"
+            ],
+            [
+              "Invoice & Payment",
+              "/features/invoices"
+            ],
+            [
+              "Tasks & Workflows",
+              "/features/tasks"
+            ],
+            [
+              "Reports & Analytics",
+              "/features/reports"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Travel management pricing is easier when every request, fee and invoice is in one place. Book a free demo of TravelSuite ERP to see how your corporate travel desk could run, with your own clients and bookings as the example."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Transaction fees are the most common TMC pricing model",
+          "Agent-assisted and international bookings usually cost more",
+          "Write down what the fee includes and what is extra",
+          "Price from your real cost per transaction",
+          "Bill every change and refund to keep accounts profitable"
+        ],
+        "faqs": [
+          [
+            "What is travel management pricing?",
+            "Travel management pricing is how a travel management company or travel agency charges a business for handling its staff travel. It covers the service, not the fare or hotel rate itself. The most common model is a fee for each transaction, such as a ticket, hotel booking, change or refund. Some providers charge a fixed monthly management fee instead, and many larger accounts use a mix of both."
+          ],
+          [
+            "How do TMCs charge for corporate travel?",
+            "Most TMCs charge a transaction fee for each booking or service, according to GBTA. Fees are usually higher for agent-assisted bookings than for online ones, and higher for international than domestic travel. Some clients agree a fixed management fee, and some providers earn supplier commissions or add markups. A written fee schedule should list every service and its price."
+          ],
+          [
+            "What is the difference between a transaction fee and a management fee?",
+            "A transaction fee is charged each time the provider does something, such as issuing a ticket or processing a refund, so the cost follows travel volume. A management fee is a fixed amount per month or year that covers an agreed level of service. Transaction fees suit changing volumes, while management fees suit companies whose travel is steady and predictable."
+          ],
+          [
+            "What should a corporate travel fee include?",
+            "A fee usually covers booking and ticketing, standard traveller support during office hours, invoices and standard reports. Out-of-hours support, complex or group trips, visa processing, custom reports and a dedicated account manager are often priced separately or negotiated. Agree in writing which services are included, so neither side is surprised when the invoice arrives."
+          ],
+          [
+            "How should a travel agency set its corporate travel fees?",
+            "Start with the real monthly cost of serving corporate clients, including staff, systems and office time. Divide it by the number of transactions to find your average cost, then set higher fees for complex work and lower ones for simple bookings. Add your margin, write a clear fee schedule and review each client's fees against the work every quarter."
+          ],
+          [
+            "Can travel agency software help with travel management pricing?",
+            "Software does not set your prices, but it makes them work. Look for a system that keeps company clients and travellers together, applies service fees to bookings, changes and refunds, creates invoices per client and shows spending by service and period. TravelSuite ERP does this in its corporate travel solution on the Growth plan."
+          ]
+        ]
+      },
+      "read": 15
+    },
+    {
       "slug": "b2b-flight-portal-sub-agents",
       "cat": "Guides",
       "icon": "i-layers",
@@ -10838,6 +12823,11 @@
           "Summary based on IATA's public descriptions. Exact rules depend on your market and change over time."
         ],
         [
+          "read",
+          "IATA GoLite accreditation: requirements and who it suits",
+          "/blog/iata-golite-accreditation"
+        ],
+        [
           "h2",
           "IATA travel agent requirements: who can apply"
         ],
@@ -11132,6 +13122,11 @@
         [
           "note",
           "Fees and criteria change. Use IATA's current accreditation brochure and the Customer Portal for exact amounts in your market."
+        ],
+        [
+          "read",
+          "IATA accreditation cost: fees, financial security and budget",
+          "/blog/iata-accreditation-cost"
         ],
         [
           "h2",
@@ -14302,6 +16297,11 @@
           "read",
           "B2B travel sales: tracking agent commission from booking to payout",
           "/blog/b2b-agent-commission-payouts"
+        ],
+        [
+          "read",
+          "Travel management pricing: how corporate travel fees work",
+          "/blog/travel-management-pricing"
         ],
         [
           "h2",
