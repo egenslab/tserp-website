@@ -9,6 +9,1460 @@
   ],
   "items": [
     {
+      "slug": "travel-crm-software",
+      "cat": "Guides",
+      "icon": "i-users",
+      "color": "#3b2f7a",
+      "cover": "/assets/img/blog/travel-crm-software-guide.jpg",
+      "date": "18 December 2026",
+      "title": "Travel CRM: how travel agencies turn enquiries into bookings",
+      "seoTitle": "Travel CRM software: turn enquiries into bookings",
+      "metaDescription": "Most lost bookings are lost to silence. Learn what a travel CRM does, the features that matter, a 30-day rollout plan and how to choose the right one.",
+      "excerpt": "Every enquiry needs an owner, a stage and a next step. Here is how a travel CRM makes that happen, which features matter and how to roll one out in 30 days.",
+      "tags": [
+        "Travel CRM",
+        "Travel Agency CRM",
+        "CRM Software",
+        "Lead Management",
+        "Sales Pipeline",
+        "Customer Retention"
+      ],
+      "body": [
+        [
+          "p",
+          "A family asks about a Dubai holiday on WhatsApp on Monday. A company emails about three business trips on Tuesday. A walk-in customer takes a printed Umrah quotation on Wednesday. By Friday, nobody remembers who was supposed to call whom back. That gap between the first enquiry and the confirmed booking is where most travel agencies lose money, and it is exactly the gap a travel CRM is built to close."
+        ],
+        [
+          "p",
+          "A travel CRM is customer relationship management software made for travel agencies. It keeps every lead, traveller profile, quotation, conversation and booking in one record, moves each enquiry through clear sales stages and reminds the right person to follow up. This guide answers the questions agency owners ask most before choosing one: what it does, which features matter, how it differs from a generic CRM, and how to roll it out without disrupting the sales desk."
+        ],
+        [
+          "h2",
+          "What is a travel CRM, in plain words?"
+        ],
+        [
+          "lp",
+          "Definition.",
+          "A travel CRM is a system that records every person who contacts your agency, tracks each enquiry from first message to paid booking, and keeps the traveller's documents, trips, payments and conversations together, so any staff member can continue the conversation where it stopped."
+        ],
+        [
+          "p",
+          "The difference from an address book or spreadsheet is movement. A spreadsheet stores names. A travel CRM shows what happens next: which enquiries are new, which have a quotation waiting, which customers owe a balance and which follow-ups are due today. It turns a list of contacts into a sales process that the whole team can see."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-crm-software-record.jpg",
+          "What a travel CRM keeps on one customer record: profile, documents, trips, quotations and conversations",
+          "One customer record holds everything the sales desk needs."
+        ],
+        [
+          "h3",
+          "Key terms you will see"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Lead:",
+              "a person or company that has asked about a trip but has not booked yet."
+            ],
+            [
+              "Pipeline:",
+              "the stages an enquiry moves through, from new to converted or lost."
+            ],
+            [
+              "Follow-up:",
+              "a scheduled call, message or meeting with a date and an owner."
+            ],
+            [
+              "Lead source:",
+              "where the enquiry came from, such as the website, WhatsApp, Facebook, a referral or a walk-in visit."
+            ],
+            [
+              "Segment:",
+              "a group of customers with something in common, such as past Umrah travellers or corporate clients."
+            ],
+            [
+              "Conversion rate:",
+              "the share of enquiries that become paid bookings."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Why do travel agencies need a CRM built for travel?"
+        ],
+        [
+          "p",
+          "Generic CRM tools are built for companies that sell one product many times. A travel agency sells a different combination of flights, hotels, visas and packages to every customer, often for several travellers at once, with passports, dates and payment plans attached. A CRM made for travel understands that shape of work."
+        ],
+        [
+          "table",
+          [
+            "Need",
+            "Generic CRM",
+            "Travel CRM"
+          ],
+          [
+            [
+              "Traveller details",
+              "Name, email and phone",
+              "Passports, family members, travel history"
+            ],
+            [
+              "Deals",
+              "One value per deal",
+              "Quotations for flights, hotels, visas and packages"
+            ],
+            [
+              "After the sale",
+              "Handed to another system",
+              "Booking, invoice and payments on the same record"
+            ],
+            [
+              "Reminders",
+              "Generic tasks",
+              "Follow-ups, birthdays and passport expiry"
+            ],
+            [
+              "Channels",
+              "Email first",
+              "WhatsApp, Messenger, Instagram, walk-ins"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The biggest difference is what happens after the customer says yes. In a generic CRM, the deal closes and the booking is retyped into another system. In a travel CRM connected to bookings and accounts, the same record carries on into the quotation, the booking, the invoice and the payments, so nothing is copied and nothing is lost between teams."
+        ],
+        [
+          "h2",
+          "Has your agency outgrown spreadsheets?"
+        ],
+        [
+          "p",
+          "Many agencies run for years on spreadsheets, notebooks and chat history. The question is not whether a CRM is modern, but whether the current way is costing you bookings. If several of these sound familiar, it probably is."
+        ],
+        [
+          "ul",
+          [
+            "Customers message twice because nobody replied the first time.",
+            "Two staff members quote the same family different prices.",
+            "You cannot say which channel brought last month's bookings.",
+            "Quotations expire without anyone following up.",
+            "When a staff member is on leave, their customers wait.",
+            "Returning customers have to send their passport copies again."
+          ]
+        ],
+        [
+          "p",
+          "Each of these is a small leak. Together, across a busy season, they add up to many trips that were asked about, priced and then quietly lost."
+        ],
+        [
+          "h2",
+          "Which travel CRM features matter most?"
+        ],
+        [
+          "p",
+          "Feature lists can run to hundreds of lines. In daily agency work, a small set of features decides whether the CRM is used or ignored. Test these first."
+        ],
+        [
+          "h3",
+          "Customer profiles that hold the whole relationship"
+        ],
+        [
+          "p",
+          "Each profile should keep contact details, passport copies, family members, past trips, bookings, payments and notes. When a returning customer calls, staff should see in seconds what they booked last time and whether anything is still due."
+        ],
+        [
+          "h3",
+          "A pipeline you can see at a glance"
+        ],
+        [
+          "p",
+          "Every enquiry should sit in a stage, such as New, Contacted, Qualified, Proposal Sent, Negotiation, Converted or Lost. A list view suits daily work, and a board view where leads are dragged between stages helps managers see where enquiries get stuck."
+        ],
+        [
+          "h3",
+          "Follow-ups that nobody can forget"
+        ],
+        [
+          "p",
+          "Each follow-up needs a type, a date, a time and an owner. The CRM should remind that person in advance and highlight today's and overdue follow-ups on the dashboard. Most lost bookings are not lost to competitors; they are lost to silence."
+        ],
+        [
+          "h3",
+          "Lead sources and channels"
+        ],
+        [
+          "p",
+          "Record where every lead came from: website forms, WhatsApp, Messenger, Instagram, phone, referral, sub-agent or walk-in. Over a season, this shows which channels bring enquiries and, more importantly, which bring paid bookings."
+        ],
+        [
+          "h3",
+          "Quotations connected to the lead"
+        ],
+        [
+          "p",
+          "Staff should prepare a quotation from the lead without retyping names or passport numbers, revise it when the customer asks for changes and turn the accepted version into a booking and an invoice."
+        ],
+        [
+          "h3",
+          "Segments and reminders for repeat business"
+        ],
+        [
+          "p",
+          "Segments let you reach past Umrah customers before the season, families before school holidays or corporate clients before peak travel. Birthday and passport-expiry reminders give staff a natural reason to get back in touch."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-crm-software-features.jpg",
+          "Travel CRM feature checklist for travel agencies",
+          "The features to test first when you compare travel CRM software."
+        ],
+        [
+          "ul",
+          [
+            "Customer profiles with passports, family and travel history",
+            "Pipeline stages in list and board views",
+            "Follow-up reminders with an owner and a due time",
+            "Lead source tracking for every channel",
+            "Quotations created from the lead",
+            "Segments for seasonal offers",
+            "Birthday and passport-expiry reminders",
+            "Reports on conversion by source and staff"
+          ]
+        ],
+        [
+          "cta",
+          "Losing enquiries between WhatsApp, email and the counter?",
+          "Book a free demo and see how every enquiry gets an owner, a stage and a follow-up date in TravelSuite ERP."
+        ],
+        [
+          "h2",
+          "How does a lead move from enquiry to booking?"
+        ],
+        [
+          "p",
+          "A clear pipeline is the heart of a travel CRM. The stage names matter less than the rule behind them: every enquiry is always in exactly one stage, with one owner and one next step."
+        ],
+        [
+          "flow",
+          [
+            "New",
+            "Contacted",
+            "Qualified",
+            "Proposal sent",
+            "Negotiation",
+            "Converted"
+          ],
+          "Each enquiry sits in one stage with one owner and one next step."
+        ],
+        [
+          "table",
+          [
+            "Stage",
+            "What it means",
+            "Next step"
+          ],
+          [
+            [
+              "New",
+              "The enquiry has just arrived",
+              "Reply and assign an owner"
+            ],
+            [
+              "Contacted",
+              "First reply sent",
+              "Ask for dates, travellers and budget"
+            ],
+            [
+              "Qualified",
+              "The trip details are clear",
+              "Prepare a quotation"
+            ],
+            [
+              "Proposal sent",
+              "The customer has a priced offer",
+              "Follow up before it expires"
+            ],
+            [
+              "Negotiation",
+              "The customer wants changes",
+              "Send a revised quotation"
+            ],
+            [
+              "Converted",
+              "The customer has booked",
+              "Collect payment and documents"
+            ],
+            [
+              "Lost",
+              "The customer chose not to book",
+              "Record the reason"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Recording why leads are lost is as useful as celebrating wins. If many families drop at the proposal stage because of price, your packages may need a cheaper option. If corporate leads stall at negotiation, your response time may be too slow."
+        ],
+        [
+          "read",
+          "Omnichannel inbox for travel agencies: WhatsApp, Messenger and Instagram",
+          "/blog/omnichannel-inbox-travel-agency"
+        ],
+        [
+          "h3",
+          "Three enquiries, followed through a CRM"
+        ],
+        [
+          "p",
+          "Picture the three enquiries from the start of this guide, handled with a travel CRM instead of memory."
+        ],
+        [
+          "lp",
+          "The WhatsApp family.",
+          "The chat creates a lead with the source marked as WhatsApp and an owner assigned. The owner asks for dates and travellers, moves the lead to Qualified and sends a quotation the same day, with a follow-up set for two days later."
+        ],
+        [
+          "lp",
+          "The corporate email.",
+          "The request is linked to the company account, and each of the three trips becomes a task with a deadline. The travel manager receives one quotation that covers all three, and the account owner can see what is still open."
+        ],
+        [
+          "lp",
+          "The walk-in Umrah customer.",
+          "The printed quotation is recorded against a new lead, so the follow-up reminder appears even though the customer left the office. When the customer calls back a week later, any staff member can see the exact package and price that was offered."
+        ],
+        [
+          "note",
+          "Example scenarios for illustration."
+        ],
+        [
+          "p",
+          "None of these steps is complicated. The difference is that the CRM remembers, reminds and shares, so the agency does not depend on one person's memory."
+        ],
+        [
+          "h2",
+          "Which numbers should a travel CRM show you?"
+        ],
+        [
+          "p",
+          "A CRM is only as useful as the decisions it helps you make. These measures, checked weekly, tell an agency owner whether the sales desk is healthy."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-crm-software-metrics.jpg",
+          "Travel CRM reports for agency owners: conversion rate, response time, follow-ups and lead sources",
+          "Four measures that show whether the sales desk is healthy."
+        ],
+        [
+          "table",
+          [
+            "Measure",
+            "Question it answers"
+          ],
+          [
+            [
+              "Conversion rate",
+              "How many enquiries become paid bookings?"
+            ],
+            [
+              "Conversion by source",
+              "Which channels bring buyers, not just questions?"
+            ],
+            [
+              "Overdue follow-ups",
+              "Which customers are waiting for us right now?"
+            ],
+            [
+              "Conversion by staff",
+              "Who needs coaching or a lighter workload?"
+            ],
+            [
+              "Lost reasons",
+              "Why do customers say no?"
+            ],
+            [
+              "Repeat customers",
+              "How many travellers come back?"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Start with two or three measures and look at them every week with the team. A shared habit of reviewing numbers improves results faster than any feature."
+        ],
+        [
+          "read",
+          "Travel agency automation: 15 workflows to automate from enquiry to invoice",
+          "/blog/travel-agency-automation"
+        ],
+        [
+          "h2",
+          "How does a travel CRM fit different kinds of agency?"
+        ],
+        [
+          "p",
+          "The core of a travel CRM is the same for everyone, but each type of agency leans on different parts of it."
+        ],
+        [
+          "table",
+          [
+            "Agency type",
+            "What matters most in the CRM"
+          ],
+          [
+            [
+              "Hajj and Umrah operators",
+              "Family groups, passport reminders and seasonal segments"
+            ],
+            [
+              "Holiday and leisure agencies",
+              "Fast quotations, revisions and follow-ups"
+            ],
+            [
+              "Corporate travel desks",
+              "Company accounts, several travellers and assigned owners"
+            ],
+            [
+              "B2B consolidators",
+              "Agents as customers, balances and repeat activity"
+            ],
+            [
+              "Tour operators and DMCs",
+              "Group enquiries, partner agencies and departure dates"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Pilgrim agencies, for example, often deal with several relatives asking about one family's trip, so linking family members and keeping one owner per family prevents mixed messages. Corporate desks need each request tied to the company account and the traveller, so spend can be reported later. Holiday agencies live on speed: the first good quotation often wins."
+        ],
+        [
+          "read",
+          "Hajj and Umrah software: what to look for before you buy",
+          "/blog/hajj-umrah-software"
+        ],
+        [
+          "h2",
+          "How do you choose the right travel CRM?"
+        ],
+        [
+          "p",
+          "The best way to choose is to test each system with your own enquiries rather than a demo script. Use this scorecard to compare two or three options side by side."
+        ],
+        [
+          "table",
+          [
+            "Question",
+            "Why it matters",
+            "Weight"
+          ],
+          [
+            [
+              "Is it built for travel?",
+              "Passports, travellers and services fit naturally",
+              "High"
+            ],
+            [
+              "Does it connect to bookings and accounts?",
+              "No retyping after the sale",
+              "High"
+            ],
+            [
+              "Does it capture every channel?",
+              "WhatsApp and walk-ins are where leads start",
+              "High"
+            ],
+            [
+              "Is it easy for counter staff?",
+              "A CRM nobody uses has no value",
+              "High"
+            ],
+            [
+              "Are reports clear?",
+              "Owners need conversion and follow-up numbers",
+              "Medium"
+            ],
+            [
+              "Does it support our languages and currency?",
+              "Staff and customers work in their own language",
+              "Medium"
+            ],
+            [
+              "What does setup include?",
+              "Data import and training decide the first month",
+              "Medium"
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Questions to ask in a demo"
+        ],
+        [
+          "ul",
+          [
+            "Show me a WhatsApp enquiry becoming a lead, a quotation and a booking.",
+            "How does a staff member see their follow-ups for today?",
+            "Where are passport copies and family members stored?",
+            "Can a manager see conversion by lead source and by staff member?",
+            "What happens to a customer's record when the booking is paid?",
+            "How do we import our current customer list?"
+          ]
+        ],
+        [
+          "read",
+          "Best travel agency software in 2027: how to pick the right one",
+          "/blog/best-travel-agency-software"
+        ],
+        [
+          "h2",
+          "What does a 30-day travel CRM rollout look like?"
+        ],
+        [
+          "p",
+          "Most CRM projects fail quietly: the system goes live, staff keep their old habits and the CRM slowly empties. A short, clear rollout plan prevents that."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-crm-software-rollout.jpg",
+          "A 30-day plan to roll out a travel CRM in a travel agency",
+          "Four weeks from clean data to a weekly sales review."
+        ],
+        [
+          "table",
+          [
+            "Week",
+            "Focus",
+            "Done when"
+          ],
+          [
+            [
+              "Week 1",
+              "Clean and import customers, set stages and sources",
+              "Active customers and open enquiries are in the CRM"
+            ],
+            [
+              "Week 2",
+              "Train staff and connect channels",
+              "Every new enquiry is entered or captured automatically"
+            ],
+            [
+              "Week 3",
+              "Run quotations and follow-ups from the CRM",
+              "No follow-up lives outside the system"
+            ],
+            [
+              "Week 4",
+              "Start the weekly review",
+              "The team reviews conversion and overdue follow-ups together"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example plan. Adjust the pace to your team size and season."
+        ],
+        [
+          "p",
+          "Avoid launching in the middle of your busiest weeks. Pick a quieter period, name one person in the team as the CRM owner, and give them time to answer questions during the first month. Small problems solved quickly keep the whole team on board."
+        ],
+        [
+          "h3",
+          "Three rules that make adoption stick"
+        ],
+        [
+          "ol",
+          [
+            [
+              "Every enquiry goes in.",
+              "If it is not in the CRM, it does not exist."
+            ],
+            [
+              "Every lead has an owner and a next step.",
+              "No lead is left without a name and a date."
+            ],
+            [
+              "Every lost lead has a reason.",
+              "Short notes become your best market research."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Is customer data in a travel CRM safe and legal to use?"
+        ],
+        [
+          "p",
+          "A travel CRM holds passports, phone numbers and travel plans, so it needs care. Give each staff member their own login, limit who can export data and remove access when someone leaves. Store passport copies on the customer record rather than in personal phones and email."
+        ],
+        [
+          "p",
+          "Marketing rules also apply. In the UK, for example, the Information Commissioner's Office explains that sending marketing by email, text or direct message often requires the person's consent, that consent must be a clear opt-in and that anyone can object to direct marketing at any time. Other countries have their own data protection laws, so check the rules where your customers live before you send campaigns from your CRM."
+        ],
+        [
+          "note",
+          "General information, not legal advice. Data protection and marketing rules differ by country."
+        ],
+        [
+          "h2",
+          "How does the travel CRM work in TravelSuite ERP?"
+        ],
+        [
+          "p",
+          "TravelSuite ERP includes a travel CRM built into the booking system, not bolted on beside it. The CRM is part of every plan from Starter, and it shares one database with sales, bookings and accounts."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Profiles:",
+              "customer records keep passports, family members, travel history, bookings, payments and conversations together."
+            ],
+            [
+              "Pipeline:",
+              "leads move through New, Contacted, Qualified, Proposal Sent, Negotiation, Converted or Lost, in a list or a Kanban board, with tags and priorities."
+            ],
+            [
+              "Follow-ups:",
+              "calls, meetings and messages are scheduled with a date, time and owner, with reminders and a calendar view."
+            ],
+            [
+              "Sources:",
+              "leads from the website, WhatsApp, Messenger, Instagram, phone, referrals, agents and walk-ins record their source."
+            ],
+            [
+              "Quotations:",
+              "a lead becomes a quotation and then a booking without retyping, and revisions keep the original number."
+            ],
+            [
+              "Repeat business:",
+              "segments, birthday reminders and passport-expiry reminders help your team win the next trip."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "With the omnichannel inbox, WhatsApp, Messenger and Instagram chats link to the right lead or customer, so the conversation and the sale stay on one record. Most agencies go live in 7 to 14 days, including data import and staff training."
+        ],
+        [
+          "cta",
+          "Want to see your own enquiries in a travel CRM?",
+          "Book a free demo and bring a week of enquiries. We will show how each one would move from first message to paid booking in TravelSuite ERP."
+        ],
+        [
+          "sources",
+          [
+            [
+              "ICO: Marketing and data protection in detail",
+              "https://ico.org.uk/for-organisations/advice-for-small-organisations/direct-marketing-and-data-protection/marketing-and-data-protection-in-detail/"
+            ],
+            [
+              "ICO: When is consent appropriate?",
+              "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/consent/when-is-consent-appropriate/"
+            ]
+          ]
+        ],
+        [
+          "links",
+          [
+            [
+              "CRM",
+              "/features/crm"
+            ],
+            [
+              "Proposals & Quotations",
+              "/features/proposals"
+            ],
+            [
+              "Sales Management",
+              "/features/sales"
+            ],
+            [
+              "Omnichannel Inbox",
+              "/features/omnichannel"
+            ],
+            [
+              "Travel agencies",
+              "/solutions/travel-agencies"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "A travel CRM pays for itself the first time it saves a booking that would have been forgotten. Book a free demo of TravelSuite ERP and see how your enquiries, quotations and customers come together in one place."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "A travel CRM tracks every enquiry from first message to paid booking",
+          "Every lead needs an owner, a stage and a next step",
+          "Connect the CRM to bookings and accounts to avoid retyping",
+          "Measure conversion by source, not just enquiry volume",
+          "Roll out in four weeks with three simple rules"
+        ],
+        "faqs": [
+          [
+            "What is the best CRM for a travel agency?",
+            "The best CRM for a travel agency is one built for travel and connected to bookings and accounts. It should keep passports, family members and travel history on each profile, capture WhatsApp and walk-in enquiries, track each lead through clear stages and turn an accepted quotation into a booking and invoice without retyping. Test it with your own enquiries before you decide."
+          ],
+          [
+            "How is a travel CRM different from a normal CRM?",
+            "A normal CRM tracks contacts and deals with one value each. A travel CRM handles several travellers per booking, passports and documents, quotations for flights, hotels, visas and packages, and channels such as WhatsApp and walk-ins. Connected to bookings and accounts, it also carries the same record into invoices and payments after the sale."
+          ],
+          [
+            "What should a travel agency track in a CRM?",
+            "Track every lead's source, owner, stage and next follow-up date, plus quotations, bookings and payments on the customer record. Record why lost leads said no. Each week, review conversion rate, conversion by source and by staff member, overdue follow-ups and how many customers book again."
+          ],
+          [
+            "Can a travel CRM capture WhatsApp enquiries?",
+            "Yes, when it is connected to a shared inbox. In TravelSuite ERP, the omnichannel inbox links WhatsApp, Messenger and Instagram contacts to CRM leads and customers, so each chat stays with the right record and staff can turn it into a quotation and booking."
+          ],
+          [
+            "How long does it take to set up a travel CRM?",
+            "With clean data and a clear plan, a small or mid-sized agency can start in a few weeks. Import active customers and open enquiries first, set your stages and lead sources, train staff and connect your channels. With TravelSuite ERP, most agencies go live in 7 to 14 days, including data import and training."
+          ],
+          [
+            "Which TravelSuite ERP plan includes the CRM?",
+            "The CRM is included in every TravelSuite ERP plan from Starter, together with invoices, payments and the WhatsApp inbox. Messenger and Instagram inbox channels are added from the Growth plan. Because the CRM shares one database with bookings and accounts, every lead can become a quotation, booking and invoice."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
+      "slug": "white-label-booking-engine",
+      "cat": "Guides",
+      "icon": "i-globe",
+      "color": "#0b5d6b",
+      "cover": "/assets/img/blog/white-label-booking-engine-guide.jpg",
+      "date": "18 December 2026",
+      "title": "White label booking engine: how travel agencies launch their own site",
+      "seoTitle": "White label booking engine for travel agencies: guide",
+      "metaDescription": "Thinking of a white label booking engine? Compare build, buy and white label, see what a good engine includes, how to rank it on Google and what to ask.",
+      "excerpt": "Sell flights, tours and packages on your own branded site. How to choose a white label booking engine, make it rank, take payments safely and spot weak offers.",
+      "tags": [
+        "White Label Booking Engine",
+        "Travel Booking Engine",
+        "B2C Booking",
+        "Travel Agency Website",
+        "Online Booking",
+        "Travel Website SEO"
+      ],
+      "body": [
+        [
+          "p",
+          "A white label booking engine lets a travel agency sell flights, hotels, tours and packages on its own website, under its own name and domain, without building the booking technology from scratch. The software provider supplies the engine; the agency supplies the brand, the products, the prices and the customers. Done well, it turns an agency's website from a brochure into a shop that takes bookings at night and at weekends."
+        ],
+        [
+          "p",
+          "But white label engines differ a lot. Some are little more than a supplier's search box with your logo on top. Others connect to your back office, so every online booking arrives with its invoice, payment and customer record. This guide helps you tell them apart: when white label makes sense, what a good engine includes, how to make the site rank on Google, how payments should work, and the questions that reveal a weak offer."
+        ],
+        [
+          "h2",
+          "Build, buy or white label: which route fits your agency?"
+        ],
+        [
+          "p",
+          "Before comparing vendors, decide which route you are on. Each has a place, and the right one depends on your budget, your timeline and how much control you need."
+        ],
+        [
+          "image",
+          "/assets/img/blog/white-label-booking-engine-routes.jpg",
+          "Build, buy or white label: three ways a travel agency can get an online booking engine",
+          "Three routes to an online booking site, with very different costs and timelines."
+        ],
+        [
+          "table",
+          [
+            "Route",
+            "What you get",
+            "Trade-off"
+          ],
+          [
+            [
+              "Build your own",
+              "Full control over every screen and integration",
+              "High cost, long timeline, ongoing developers"
+            ],
+            [
+              "Supplier white label",
+              "A supplier's search and booking under your logo",
+              "Limited to that supplier's content and rules"
+            ],
+            [
+              "White label on your own ERP",
+              "Your branded site connected to your back office",
+              "Depends on the vendor's features and roadmap"
+            ]
+          ]
+        ],
+        [
+          "lp",
+          "Rule of thumb.",
+          "Build only if technology is your business. For most agencies, a white label engine connected to their own back office gives the best balance of speed, cost and control."
+        ],
+        [
+          "p",
+          "A supplier's white label portal is quick to switch on, but your customers, bookings and margins sit inside that supplier's system, and you can only sell what they offer. A white label engine that runs on your own travel ERP keeps customers and bookings in your records, and lets you mix content from several suppliers with your own tours and packages."
+        ],
+        [
+          "read",
+          "Flight booking API for travel agencies: GDS vs NDC vs LCC compared",
+          "/blog/flight-booking-api-travel-agency"
+        ],
+        [
+          "h2",
+          "What does a good white label booking engine include?"
+        ],
+        [
+          "p",
+          "Branding is the easy part. What separates a useful engine from a showroom is what happens behind the search box."
+        ],
+        [
+          "h3",
+          "Your brand, your domain"
+        ],
+        [
+          "p",
+          "The site should run on your own domain, with your logo, colours, header, footer and contact details. Confirmation emails, e-tickets, vouchers and invoices should carry your brand too, because customers judge the whole experience, not only the home page."
+        ],
+        [
+          "h3",
+          "Products from your back office"
+        ],
+        [
+          "p",
+          "Flights from the suppliers you connect, plus the tours, hotels, visas and packages your team already manages, should appear on the site automatically, with your markup applied. When a price changes in the back office, the website should change with it."
+        ],
+        [
+          "h3",
+          "Customer accounts and guest checkout"
+        ],
+        [
+          "p",
+          "Some customers want an account to see past trips; others want to book quickly as a guest. A good engine supports both, with options such as email or phone verification for new accounts."
+        ],
+        [
+          "h3",
+          "Bookings that land in one place"
+        ],
+        [
+          "p",
+          "Every online booking should create the same booking, invoice and customer record as a booking made at your counter. If online bookings arrive as emails that staff retype, the engine is only half connected."
+        ],
+        [
+          "h3",
+          "Enquiries that become leads"
+        ],
+        [
+          "p",
+          "Many visitors are not ready to pay on their first visit. Enquiry forms and chat should create leads in your CRM with an owner and a follow-up, so interested visitors are not lost."
+        ],
+        [
+          "image",
+          "/assets/img/blog/white-label-booking-engine-checklist.jpg",
+          "White label booking engine checklist for travel agencies",
+          "A checklist to test any white label booking engine before you sign."
+        ],
+        [
+          "ul",
+          [
+            "Runs on your own domain with your branding",
+            "Branded emails, tickets, vouchers and invoices",
+            "Flights plus your own tours, hotels, visas and packages",
+            "Markup applied automatically",
+            "Customer accounts and guest checkout",
+            "Online bookings land in your back office",
+            "Enquiries create CRM leads",
+            "Multi-language and multi-currency",
+            "SEO settings and analytics"
+          ]
+        ],
+        [
+          "cta",
+          "Want your website to take bookings, not just enquiries?",
+          "Book a free demo and see a branded booking site that runs on the same system as your bookings and accounts."
+        ],
+        [
+          "h2",
+          "B2C booking site or B2B portal: do you need both?"
+        ],
+        [
+          "p",
+          "White label is used for two different audiences. A B2C booking site serves travellers who book for themselves. A B2B portal serves sub-agents who book for their own customers, with their own prices, credit limits and commission. Many agencies need both, but not on the same day."
+        ],
+        [
+          "table",
+          [
+            "Question",
+            "B2C booking site",
+            "B2B portal"
+          ],
+          [
+            [
+              "Who books?",
+              "Travellers",
+              "Sub-agents and partner agencies"
+            ],
+            [
+              "Which price do they see?",
+              "Your public price with markup",
+              "Agent price, net or with commission"
+            ],
+            [
+              "How do they pay?",
+              "Online or at your office",
+              "Wallet, deposit or credit limit"
+            ],
+            [
+              "What matters most?",
+              "Trust, speed and clear prices",
+              "Fast search, credit control and reports"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "If most of your sales come from walk-in customers and social media, start with a B2C site. If you already supply other agencies, a B2B portal may bring more revenue sooner. The best setups run both from one back office, so stock, prices and accounts stay consistent."
+        ],
+        [
+          "read",
+          "B2B flight portal for sub-agents: how to set one up",
+          "/blog/b2b-flight-portal-sub-agents"
+        ],
+        [
+          "h2",
+          "Will a white label booking site rank on Google?"
+        ],
+        [
+          "p",
+          "A booking engine brings no visitors by itself. Customers still find agencies through search, maps, social media and word of mouth. The engine's job is to make the site fast, clear and easy for search engines to read, so your content has a fair chance to rank."
+        ],
+        [
+          "h3",
+          "Speed and page experience"
+        ],
+        [
+          "p",
+          "Google's Search Central documentation describes Core Web Vitals, which measure loading speed, responsiveness and visual stability. Google recommends a Largest Contentful Paint within 2.5 seconds, an Interaction to Next Paint under 200 milliseconds and a Cumulative Layout Shift below 0.1. Ask the vendor how their sites perform on these measures, and test a live customer site yourself with Google's PageSpeed Insights."
+        ],
+        [
+          "image",
+          "/assets/img/blog/white-label-booking-engine-seo.jpg",
+          "Core Web Vitals targets for a travel booking website: LCP, INP and CLS",
+          "Google's recommended targets for a fast, stable booking site."
+        ],
+        [
+          "table",
+          [
+            "Measure",
+            "What it checks",
+            "Good result"
+          ],
+          [
+            [
+              "Largest Contentful Paint",
+              "How fast the main content loads",
+              "Within 2.5 seconds"
+            ],
+            [
+              "Interaction to Next Paint",
+              "How quickly the page responds to taps and clicks",
+              "Under 200 milliseconds"
+            ],
+            [
+              "Cumulative Layout Shift",
+              "How much the layout jumps while loading",
+              "Below 0.1"
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Pages search engines can read"
+        ],
+        [
+          "p",
+          "Search engines rank pages, not search boxes. Each package, destination and service should have its own page with a clear title, description and content. Check that you can edit meta titles and descriptions, that page addresses are readable and that you can publish a blog."
+        ],
+        [
+          "h3",
+          "Content only you can write"
+        ],
+        [
+          "p",
+          "The strongest pages answer real questions from your customers: visa steps for a destination, what an Umrah package includes, the best time to visit a city. A white label engine gives every agency the same tools; your knowledge and local content are what make your site different."
+        ],
+        [
+          "read",
+          "Omnichannel inbox for travel agencies: WhatsApp, Messenger and Instagram",
+          "/blog/omnichannel-inbox-travel-agency"
+        ],
+        [
+          "h3",
+          "Design for the phone first"
+        ],
+        [
+          "p",
+          "Many travellers discover agencies on social media and continue on their phones. Test the booking path on a mid-range phone with a normal mobile connection: search, choose, enter traveller details and pay. Count the steps and note anything that needs zooming or typing twice. Each extra step loses customers, especially for families entering details for several travellers."
+        ],
+        [
+          "h2",
+          "How should online payments work?"
+        ],
+        [
+          "p",
+          "Payments decide whether a booking site actually takes bookings. Think about what your customers are used to and what your suppliers require."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Payment methods:",
+              "offer the methods your customers trust, such as bank transfer, mobile wallets or cards, and hide the ones you do not support."
+            ],
+            [
+              "Deposits and balances:",
+              "packages and tours often need a deposit online and the balance later, so check that partial payments are recorded correctly."
+            ],
+            [
+              "Currency:",
+              "show prices in the currency your customers expect, with clear exchange rates if you sell in more than one."
+            ],
+            [
+              "Receipts:",
+              "every payment should create a receipt and update the booking's balance straight away."
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Card payments and PCI DSS"
+        ],
+        [
+          "p",
+          "If you accept card payments, the PCI Data Security Standard applies to businesses that store, process or transmit cardholder data. The PCI Security Standards Council explains that agencies which fully outsource card handling to a validated payment provider can reduce their own obligations, but they must still make sure the provider protects card data. The safest approach for most agencies is a payment gateway that collects card details on its own secure page, so card numbers never touch your systems."
+        ],
+        [
+          "note",
+          "General information, not legal or compliance advice. Check card rules with your payment provider and bank."
+        ],
+        [
+          "read",
+          "Travel management pricing: how corporate travel fees work",
+          "/blog/travel-management-pricing"
+        ],
+        [
+          "h3",
+          "Local search and maps"
+        ],
+        [
+          "p",
+          "Many travellers search for an agency near them before they book. Keep your Google Business Profile complete, with the same name, address and phone number as your website, and link it to your booking site so local searchers land where they can buy."
+        ],
+        [
+          "h2",
+          "What should you sell online first?"
+        ],
+        [
+          "p",
+          "Launching with everything at once usually means launching late. Start with the products that are easiest to sell online and grow from there."
+        ],
+        [
+          "table",
+          [
+            "Product",
+            "Why it suits online sales",
+            "Watch out for"
+          ],
+          [
+            [
+              "Tour packages",
+              "Fixed dates and prices are easy to book online",
+              "Keep availability up to date"
+            ],
+            [
+              "Visa services",
+              "Clear fees, document lists and processing times",
+              "Explain who submits the application"
+            ],
+            [
+              "Hotels",
+              "Customers are used to booking hotels online",
+              "Show cancellation rules clearly"
+            ],
+            [
+              "Flights",
+              "High demand and frequent searches",
+              "Fare rules, baggage and time limits"
+            ],
+            [
+              "Hajj and Umrah packages",
+              "Families compare packages before calling",
+              "Deposits and document checks"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Many agencies take a deposit or an enquiry online for complex products, such as Umrah packages, and let staff complete the booking. That still captures the customer while they are interested, and the team handles the details."
+        ],
+        [
+          "h2",
+          "What makes visitors trust a booking site?"
+        ],
+        [
+          "p",
+          "Travellers hand over passport details and money to a website they may have found an hour ago. Before they book, they look for signs that a real, licensed agency stands behind it. These signals cost little and often decide the sale."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Clear contact details:",
+              "a physical address, phone number and a WhatsApp link that someone answers."
+            ],
+            [
+              "Licences and memberships:",
+              "your travel agency licence number and any accreditation you hold, shown honestly."
+            ],
+            [
+              "Transparent prices:",
+              "what is included, what is not, and the cancellation rules before payment."
+            ],
+            [
+              "Real reviews:",
+              "genuine customer reviews and testimonials, never invented ones."
+            ],
+            [
+              "Secure checkout:",
+              "an HTTPS address and a recognised payment provider."
+            ],
+            [
+              "Fast confirmation:",
+              "an immediate email or message after booking, with the next steps."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Trust also comes from speed after the booking. A customer who receives a clear confirmation and a friendly message from a real person is far more likely to book again and recommend you."
+        ],
+        [
+          "h3",
+          "Costs to budget for"
+        ],
+        [
+          "table",
+          [
+            "Cost",
+            "What it covers"
+          ],
+          [
+            [
+              "Software",
+              "The booking engine or travel software subscription"
+            ],
+            [
+              "Setup",
+              "Branding, domain connection, product loading and training"
+            ],
+            [
+              "Suppliers",
+              "GDS, airline or hotel API fees, where they apply"
+            ],
+            [
+              "Payments",
+              "Payment gateway and bank charges per transaction"
+            ],
+            [
+              "Content and marketing",
+              "Writing pages, photos, ads and social media"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Ask each vendor to list every cost for your first year, so you can compare offers on the same basis. A cheaper engine that needs staff to retype every booking often costs more in the end."
+        ],
+        [
+          "h2",
+          "Which red flags should you watch for?"
+        ],
+        [
+          "p",
+          "Demos are designed to impress. These signs suggest an engine will cost you more work than it saves."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Bookings arrive by email:",
+              "staff have to retype them into another system."
+            ],
+            [
+              "One supplier only:",
+              "you cannot add your own products or other suppliers."
+            ],
+            [
+              "Customer data stays with the vendor:",
+              "you cannot export your customers and bookings."
+            ],
+            [
+              "No SEO controls:",
+              "you cannot edit titles, descriptions or page content."
+            ],
+            [
+              "Hidden costs:",
+              "per-booking fees, setup fees or supplier charges appear only after signing."
+            ],
+            [
+              "Slow live sites:",
+              "the vendor's customer sites load slowly on a phone."
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Questions to ask every vendor"
+        ],
+        [
+          "ul",
+          [
+            "Will the site run on our own domain, and who connects it?",
+            "Which products can we sell, and can we add our own?",
+            "Do online bookings create invoices and customer records automatically?",
+            "Which payment methods are supported in our country?",
+            "Can we edit pages, menus, blog posts and SEO fields ourselves?",
+            "Can we export our customers and bookings at any time?",
+            "What is included in the price, and which supplier fees are extra?"
+          ]
+        ],
+        [
+          "read",
+          "Best travel agency software in 2027: how to pick the right one",
+          "/blog/best-travel-agency-software"
+        ],
+        [
+          "h2",
+          "How do you launch a white label booking site?"
+        ],
+        [
+          "p",
+          "A clear plan keeps the launch on time and makes sure the site works for real customers on day one."
+        ],
+        [
+          "image",
+          "/assets/img/blog/white-label-booking-engine-launch.jpg",
+          "Steps to launch a white label travel booking site",
+          "Six steps from branding to a site that sells."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Set your brand.",
+              "Add your logo, colours, contact details and domain."
+            ],
+            [
+              "Publish your products.",
+              "Activate the tours, hotels, visas and packages you want to sell, and mark a few as featured."
+            ],
+            [
+              "Set checkout.",
+              "Choose currencies, payment methods and whether customers need an account."
+            ],
+            [
+              "Write key pages.",
+              "Prepare titles, descriptions and content for your main services and destinations."
+            ],
+            [
+              "Test real bookings.",
+              "Book each product type yourself, on a phone, and check the invoice and confirmation."
+            ],
+            [
+              "Promote and measure.",
+              "Link the site from WhatsApp, social media and Google Business Profile, and track enquiries and bookings."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "After launch, review the site every month: which pages bring visitors, which products are booked and where visitors leave. Small, regular improvements beat a big redesign every few years."
+        ],
+        [
+          "table",
+          [
+            "Measure",
+            "Where to find it",
+            "What to improve"
+          ],
+          [
+            [
+              "Visitors by page",
+              "Your analytics tool",
+              "Strengthen pages that attract visitors"
+            ],
+            [
+              "Searches without bookings",
+              "Booking engine reports",
+              "Check prices, availability and steps"
+            ],
+            [
+              "Enquiries by product",
+              "CRM leads by source",
+              "Follow up faster on popular products"
+            ],
+            [
+              "Online bookings and revenue",
+              "Back-office sales reports",
+              "Promote what sells, review what does not"
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "How does TravelSuite ERP handle the booking website?"
+        ],
+        [
+          "p",
+          "TravelSuite ERP includes a travel agency website with online booking on every plan from Starter. It runs on the same system as your bookings, CRM and accounts, so the website and the back office always show the same products and prices."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Your brand:",
+              "the site runs on your agency's own domain, with your logo, theme, header and footer set from the admin. Our team connects the domain during onboarding."
+            ],
+            [
+              "Flights:",
+              "customers search one-way, return and multi-city fares, filter by airline, stops and baggage and book with your markup applied, from the flight suppliers you connect with your own credentials."
+            ],
+            [
+              "Your products:",
+              "tours, hotels, visa services and Hajj and Umrah packages publish from the modules that manage them."
+            ],
+            [
+              "Customers:",
+              "registration with optional email or phone verification, administrator approval, or guest checkout."
+            ],
+            [
+              "Leads:",
+              "customer enquiries can create CRM leads automatically and be assigned to staff."
+            ],
+            [
+              "Reach:",
+              "translation settings for several languages, currencies with exchange rates, site-wide SEO settings, a blog with search previews and analytics tracking."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "You choose which payment methods appear at checkout, such as cash, bank transfer, mobile wallet, card or cheque. Online card gateways are not built in yet, so ask our team about the options for your country. An AI chat assistant that helps customers book is available on the Business plan, and GDS API integration is on the Enterprise plan."
+        ],
+        [
+          "cta",
+          "Ready to sell online under your own brand?",
+          "Book a free demo and see your packages on a branded booking site, with every booking landing in TravelSuite ERP."
+        ],
+        [
+          "sources",
+          [
+            [
+              "Google Search Central: Understanding Core Web Vitals",
+              "https://developers.google.com/search/docs/appearance/core-web-vitals"
+            ],
+            [
+              "Google for Developers: About PageSpeed Insights",
+              "https://developers.google.com/speed/docs/insights/v5/about"
+            ],
+            [
+              "PCI Security Standards Council: PCI DSS and outsourced payment processing",
+              "https://www.pcisecuritystandards.org/faqs/does-pci-dss-apply-to-merchants-who-outsource-all-payment-processing-operations-and-never-store-process-or-transmit-cardholder-data/"
+            ]
+          ]
+        ],
+        [
+          "links",
+          [
+            [
+              "Agency Website",
+              "/features/website"
+            ],
+            [
+              "Website CMS",
+              "/features/cms"
+            ],
+            [
+              "B2B & B2C Booking",
+              "/features/b2b"
+            ],
+            [
+              "Flight Tickets",
+              "/features/flights"
+            ],
+            [
+              "Online travel agencies",
+              "/solutions/online-travel-agencies"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "A white label booking engine should make your agency easier to buy from, not harder to run. Book a free demo of TravelSuite ERP and see how your own branded site and back office work as one."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "White label on your own ERP keeps customers and bookings in your records",
+          "Online bookings should create invoices and customer records automatically",
+          "Speed and editable content decide whether the site can rank",
+          "Use a payment gateway that keeps card data off your systems",
+          "Launch with easy products first, then grow"
+        ],
+        "faqs": [
+          [
+            "What is a white label booking engine?",
+            "A white label booking engine is booking software that a travel agency runs under its own brand and domain. The provider supplies the search, booking and checkout technology, while the agency adds its logo, products, prices and markup. Customers book on the agency's website without seeing the provider's name."
+          ],
+          [
+            "How much does a white label travel booking engine cost?",
+            "Prices vary widely. Some vendors charge a monthly subscription, some charge per booking, and some include the website in a wider travel software plan. Also budget for setup, domain and hosting arrangements, payment gateway fees and supplier charges, such as GDS or API fees. Ask for every cost in writing before signing."
+          ],
+          [
+            "Is a white label booking engine better than building my own?",
+            "For most agencies, yes. Building a booking engine needs developers, supplier integrations, security work and constant updates. A white label engine connected to your own back office gives you a branded site much faster and at lower cost, while keeping customers and bookings in your records. Building makes sense mainly when technology is your core business."
+          ],
+          [
+            "Can a white label booking site rank on Google?",
+            "Yes, if the engine is fast and lets you control your content. Google recommends good Core Web Vitals, such as a Largest Contentful Paint within 2.5 seconds. You also need editable titles and descriptions, a page for each product and destination, and useful content written by your own team, such as visa guides and package details."
+          ],
+          [
+            "Do I need PCI DSS compliance to take card payments online?",
+            "PCI DSS applies to businesses that store, process or transmit cardholder data. If you use a validated payment gateway that collects card details on its own secure page, your own obligations are reduced, but you must still make sure the provider protects card data. Check the exact requirements with your payment provider and bank."
+          ],
+          [
+            "Does TravelSuite ERP include a white label booking website?",
+            "Yes. Every plan from Starter includes an agency website with B2C booking on your own domain, with your logo and branding. It sells flights from the suppliers you connect, plus your tours, hotels, visas and Hajj and Umrah packages, and every booking lands in the same system as your CRM and accounts. Online card gateways are not built in yet."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
       "slug": "hajj-umrah-software",
       "cat": "Hajj & Umrah",
       "icon": "i-kaaba",
@@ -1050,6 +2504,11 @@
         [
           "p",
           "Departure details, meeting points and emergency contacts can be shared on the channel the customer already uses. When the customer writes during the trip, the team sees the whole booking next to the chat and can help straight away."
+        ],
+        [
+          "read",
+          "Travel CRM: how travel agencies turn enquiries into bookings",
+          "/blog/travel-crm-software"
         ],
         [
           "h2",
@@ -4427,6 +5886,11 @@
         [
           "p",
           "Decide when an agent's commission becomes available: when the booking is confirmed or when it is completed. Waiting until completion is safer, because cancelled or refunded tickets never reach the agent's available balance. Whatever you choose, show agents their earned, paid and available amounts, so they do not have to ask."
+        ],
+        [
+          "read",
+          "White label booking engine: how travel agencies launch their own site",
+          "/blog/white-label-booking-engine"
         ],
         [
           "h2",
@@ -11365,6 +12829,11 @@
         [
           "p",
           "In this example, System B wins because it is strongest where the weights are highest, even though System A is easier to use. Systems A and C tie, which is useful too: it tells you the decision between them should rest on a pilot, not on a demo. If two totals are within a few tenths of each other, treat them as equal and let a real test decide."
+        ],
+        [
+          "read",
+          "White label booking engine: how travel agencies launch their own site",
+          "/blog/white-label-booking-engine"
         ],
         [
           "h2",
@@ -19107,6 +20576,11 @@
           "read",
           "AI trip planners: what they can and can't do for your agency",
           "/blog/ai-trip-planners"
+        ],
+        [
+          "read",
+          "Travel CRM: how travel agencies turn enquiries into bookings",
+          "/blog/travel-crm-software"
         ],
         [
           "h2",
