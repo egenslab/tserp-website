@@ -9,6 +9,847 @@
   ],
   "items": [
     {
+      "slug": "travel-agency-expense-management",
+      "cat": "Finance",
+      "icon": "i-receipt",
+      "color": "#7a4b0b",
+      "cover": "/assets/img/blog/travel-agency-expense-management-guide.jpg",
+      "date": "21 December 2026",
+      "title": "Travel agency expense management: control costs by branch",
+      "seoTitle": "Travel agency expense management: control branch costs",
+      "metaDescription": "Which branch actually makes money? Set expense categories, budgets and approvals, track trip costs and compare branches on profit, not just sales.",
+      "excerpt": "Sales show which branch is busy. Expenses show which branch is profitable. Categories, budgets, approvals and a monthly review for multi-branch agencies.",
+      "tags": [
+        "Expense Management",
+        "Travel Agency Accounting",
+        "Branch Management",
+        "Cost Control",
+        "Budgeting",
+        "Petty Cash"
+      ],
+      "body": [
+        [
+          "lp",
+          "Short answer.",
+          "Travel agency expense management means recording every cost with a category, a branch and, where it belongs, a booking or trip; approving it before it is paid; and reviewing spending against a budget every month. Done this way, each branch shows its real profit, not just its sales."
+        ],
+        [
+          "p",
+          "Most agency owners know their sales by heart. Far fewer can say what it costs to run the Dhanmondi branch compared with the Uttara branch, or how much cash went on the last Umrah group's ground transport. Sales are recorded because customers demand invoices. Costs are often recorded late, in a notebook, a spreadsheet or not at all, until the accountant asks for receipts at the end of the year."
+        ],
+        [
+          "p",
+          "This guide is for owners and finance managers of agencies with more than one office, or one office and several busy trips a month. It covers where branch costs leak, how to set up categories and budgets, a simple approval policy, the monthly review and how to compare branches fairly."
+        ],
+        [
+          "h2",
+          "Why branch costs get out of control"
+        ],
+        [
+          "p",
+          "Expenses rarely jump in one big step. They drift. A branch manager pays a courier in cash, a staff member tops up a mobile package for a customer call, a guide is paid on the spot in Madinah, and none of it is written down until much later. Each item is small, but multiplied across branches and a season, they can move a branch from profit to loss without anyone noticing."
+        ],
+        [
+          "h3",
+          "Five places money leaks"
+        ],
+        [
+          "ol",
+          [
+            [
+              "Petty cash without receipts.",
+              "Cash goes out for taxis, printing, tea and couriers, and the box is topped up without anyone asking what it was spent on."
+            ],
+            [
+              "Trip costs paid in the field.",
+              "Guides, transfers, porters and tips paid during a tour or pilgrimage are remembered later, if at all, so the package looks more profitable than it was."
+            ],
+            [
+              "Supplier bills paid late or twice.",
+              "Without due dates and a record of what is paid, some bills attract late fees and others are paid twice."
+            ],
+            [
+              "Shared costs nobody owns.",
+              "Software, marketing and head office salaries are not split between branches, so some branches look better than they are."
+            ],
+            [
+              "Spending decided by habit.",
+              "The same costs repeat every month because nobody compares them with a budget."
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-expense-management-leaks.jpg",
+          "Five places travel agency branch costs leak: petty cash, field costs, supplier bills, shared costs and habit spending",
+          "Small leaks add up across branches and seasons."
+        ],
+        [
+          "h2",
+          "Three kinds of expense every agency has"
+        ],
+        [
+          "p",
+          "Before setting up any system, separate costs into three groups. The split decides how each cost is recorded and where it shows up in your reports."
+        ],
+        [
+          "table",
+          [
+            "Kind",
+            "Examples",
+            "Where it belongs"
+          ],
+          [
+            [
+              "Booking costs",
+              "Supplier fares, hotel nights, visa fees, transfers",
+              "Linked to the booking, so its margin is correct"
+            ],
+            [
+              "Trip and group costs",
+              "Guides, coaches, ziyarah tours, group meals, tips",
+              "Assigned to the tour, group or Hajj or Umrah package"
+            ],
+            [
+              "Operating costs",
+              "Rent, salaries, utilities, marketing, software, bank and card charges",
+              "Assigned to a branch, or split between branches"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Booking costs decide gross profit on each sale. Trip costs decide whether a package made money. Operating costs decide whether a branch is worth what it costs to run. Mixing the three is the most common reason owners cannot answer the question \"which branch actually makes money?\""
+        ],
+        [
+          "read",
+          "Sales are not profit: how to read your travel agency profit and loss",
+          "/blog/travel-agency-profit-and-loss"
+        ],
+        [
+          "h2",
+          "Build an expense category list that fits travel"
+        ],
+        [
+          "p",
+          "Categories are the language of your expense reports. Too few and every report says \"miscellaneous\". Too many and staff pick at random. Fifteen to twenty-five categories is usually enough for a multi-branch agency."
+        ],
+        [
+          "table",
+          [
+            "Group",
+            "Suggested categories"
+          ],
+          [
+            [
+              "Premises",
+              "Rent, utilities, internet, office maintenance"
+            ],
+            [
+              "People",
+              "Salaries, commissions, staff travel, training"
+            ],
+            [
+              "Sales and marketing",
+              "Online ads, printing, events and fairs, sponsorships"
+            ],
+            [
+              "Operations",
+              "Courier and documents, transport, mobile and calls, office supplies"
+            ],
+            [
+              "Trip costs",
+              "Guides, ground transport, meals, entrance fees, tips"
+            ],
+            [
+              "Finance",
+              "Bank charges, card and payment fees, currency exchange losses"
+            ],
+            [
+              "Technology",
+              "Software subscriptions, hardware, website"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example category list. Adjust it to your services and the chart of accounts your accountant uses."
+        ],
+        [
+          "p",
+          "Agree the list with your accountant before you start, so the categories map neatly onto the accounts used in your financial statements. Then lock the list: new categories should be added by finance, not created by each branch."
+        ],
+        [
+          "h2",
+          "Set budgets per branch and per category"
+        ],
+        [
+          "p",
+          "A budget turns expense tracking from history into control. It does not need to be complicated. Take last year's spending for each branch and category, adjust it for known changes such as a new lease or an extra staff member, and spread it over the months, allowing for your busy seasons."
+        ],
+        [
+          "table",
+          [
+            "Category",
+            "Monthly budget",
+            "Spent",
+            "Status"
+          ],
+          [
+            [
+              "Rent and utilities",
+              "$2,400",
+              "$2,380",
+              "On budget"
+            ],
+            [
+              "Online ads",
+              "$1,200",
+              "$1,650",
+              "Over by 38%"
+            ],
+            [
+              "Courier and documents",
+              "$300",
+              "$210",
+              "Under budget"
+            ],
+            [
+              "Staff travel",
+              "$500",
+              "$720",
+              "Over by 44%"
+            ],
+            [
+              "Office supplies",
+              "$250",
+              "$240",
+              "On budget"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data for one branch in one month."
+        ],
+        [
+          "p",
+          "The value is in the conversation the table starts. Online ads over budget may be fine if bookings rose with them. Staff travel over budget with no new sales is worth a question. Review the categories that are more than ten or fifteen percent off, not every line."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-expense-management-budget.jpg",
+          "Branch expense budget versus actual spending by category",
+          "Compare budget and actual each month, and question only the big gaps."
+        ],
+        [
+          "h2",
+          "An approval policy that does not slow the branch down"
+        ],
+        [
+          "p",
+          "Approval protects the agency, but a policy that sends every taxi receipt to the owner will be ignored. A good policy matches the level of approval to the size and type of the expense, and is written down so branch managers know the rules."
+        ],
+        [
+          "table",
+          [
+            "Expense",
+            "Who approves",
+            "Paid from"
+          ],
+          [
+            [
+              "Small daily costs within the petty cash limit",
+              "Branch manager, after the fact with a receipt",
+              "Branch petty cash"
+            ],
+            [
+              "Regular bills such as rent and utilities",
+              "Finance, once the amount matches the agreement",
+              "Bank transfer"
+            ],
+            [
+              "Supplier bills for bookings",
+              "Operations confirms the service, finance approves",
+              "Supplier payments, on the supplier's terms"
+            ],
+            [
+              "Trip costs in the field",
+              "Tour leader records, operations approves on return",
+              "Trip cash advance"
+            ],
+            [
+              "Large or unusual costs",
+              "Owner or director, before spending",
+              "Bank transfer"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example policy. Set your own limits by branch size and currency."
+        ],
+        [
+          "h3",
+          "Rules that make approval work"
+        ],
+        [
+          "ul",
+          [
+            "No receipt, no reimbursement. A photo taken at the time is enough.",
+            "The person who spends is not the person who approves.",
+            "Every expense has a category and a branch before approval.",
+            "Approved does not mean paid: keep the two steps separate, so finance controls cash.",
+            "Rejected expenses come back with a reason, not silence."
+          ]
+        ],
+        [
+          "flow",
+          [
+            "Submit with receipt",
+            "Manager review",
+            "Approve or reject",
+            "Pay",
+            "Posted to accounts"
+          ],
+          "Each expense moves through the same five steps."
+        ],
+        [
+          "cta",
+          "Still collecting expense receipts in a shoebox?",
+          "Book a free demo and see staff submit expenses with a receipt photo, managers approve them and approved costs post to accounts by branch in TravelSuite ERP."
+        ],
+        [
+          "h2",
+          "Trip and pilgrimage costs: where package profit is decided"
+        ],
+        [
+          "p",
+          "Group tours, Hajj and Umrah seasons create many small costs in a short time, often in another country and often in cash. If these costs are not tied to the trip, the package price was set on a guess and the result is never checked."
+        ],
+        [
+          "p",
+          "The fix is simple discipline. Give the tour leader a cash advance and a list of categories. Every payment in the field is recorded against the trip with a photo of the receipt. On return, the leader's records are approved, the unused advance is returned and the trip's real cost is compared with the cost used when the package was priced."
+        ],
+        [
+          "table",
+          [
+            "Trip cost line",
+            "Priced at",
+            "Actual",
+            "Difference"
+          ],
+          [
+            [
+              "Ground transport",
+              "$3,200",
+              "$3,450",
+              "+$250"
+            ],
+            [
+              "Guides and ziyarah",
+              "$900",
+              "$900",
+              "$0"
+            ],
+            [
+              "Group meals",
+              "$1,500",
+              "$1,380",
+              "-$120"
+            ],
+            [
+              "Tips and porters",
+              "$300",
+              "$520",
+              "+$220"
+            ],
+            [
+              "Total",
+              "$5,900",
+              "$6,250",
+              "+$350"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data for one Umrah group."
+        ],
+        [
+          "p",
+          "One trip with costs $350 over plan is a detail. The same overrun on every group in a season is a pricing problem, and it only becomes visible when every trip is closed with its actual costs."
+        ],
+        [
+          "read",
+          "Hajj and Umrah software: what to look for before you buy",
+          "/blog/hajj-umrah-software"
+        ],
+        [
+          "h2",
+          "Supplier bills: pay on time, never twice"
+        ],
+        [
+          "p",
+          "Supplier costs are usually an agency's largest expense, and they behave differently from office costs. They arrive as bills with due dates, they relate to specific bookings and they are often paid in parts. Treat them as payables: record the bill when the service is confirmed, link it to the booking and the supplier, approve it and pay it on the supplier's terms."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Record when confirmed:",
+              "the cost belongs to the month of the booking, even if you pay it later."
+            ],
+            [
+              "Link to the booking:",
+              "so the booking's margin includes its real cost."
+            ],
+            [
+              "Track due dates:",
+              "so payments go out on time and overdue bills are visible."
+            ],
+            [
+              "Record part payments:",
+              "so the remaining balance is always clear."
+            ],
+            [
+              "Match statements:",
+              "compare the supplier's statement with your records each month."
+            ]
+          ]
+        ],
+        [
+          "read",
+          "BSP reconciliation for travel agencies: a step-by-step guide",
+          "/blog/bsp-reconciliation-travel-agency"
+        ],
+        [
+          "h2",
+          "How to share head office costs between branches"
+        ],
+        [
+          "p",
+          "Some costs serve every branch: software, the accounts team, brand marketing, the owner's salary. If they all sit in head office, branches look more profitable than they are. If they are split carelessly, a good branch can look bad. Choose one fair basis and use it consistently."
+        ],
+        [
+          "table",
+          [
+            "Basis",
+            "Works well for",
+            "Watch out for"
+          ],
+          [
+            [
+              "Share of sales",
+              "Marketing and management costs",
+              "Penalises the busiest branch"
+            ],
+            [
+              "Number of staff",
+              "Software, HR and training",
+              "Ignores branch size and rent"
+            ],
+            [
+              "Number of bookings",
+              "Operations and accounts team",
+              "Treats small and large bookings alike"
+            ],
+            [
+              "Equal split",
+              "Small shared costs",
+              "Unfair when branches differ in size"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Show branch results twice: before shared costs, which is what the branch manager controls, and after, which is what the branch really earns for the business. Judge managers on the first and make investment decisions on the second."
+        ],
+        [
+          "h2",
+          "The monthly expense review, in 60 minutes"
+        ],
+        [
+          "p",
+          "Expense control is a habit, not a project. Put one hour in the calendar each month, after supplier statements arrive, and work through the same checklist."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-expense-management-review.jpg",
+          "Monthly travel agency expense review checklist",
+          "The same steps every month keep costs in check."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Close the queue.",
+              "Approve or reject every pending expense for the month."
+            ],
+            [
+              "Check receipts.",
+              "Follow up any expense without a receipt."
+            ],
+            [
+              "Reconcile cash.",
+              "Count petty cash and trip advances against recorded spending."
+            ],
+            [
+              "Match supplier statements.",
+              "Confirm bills, payments and balances with each major supplier."
+            ],
+            [
+              "Compare with budget.",
+              "Review categories more than ten to fifteen percent off budget by branch."
+            ],
+            [
+              "Close trips.",
+              "Compare actual costs with priced costs for each finished tour or group."
+            ],
+            [
+              "Review the trend.",
+              "Look at the top expense categories over the last three to six months."
+            ],
+            [
+              "Agree actions.",
+              "Note one or two changes and check them next month."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Compare branches on more than sales"
+        ],
+        [
+          "p",
+          "A branch with the highest sales is not always the best branch. A simple scorecard puts sales, costs and profit side by side so you can see which branches earn their keep."
+        ],
+        [
+          "table",
+          [
+            "Measure",
+            "Branch A",
+            "Branch B",
+            "Branch C"
+          ],
+          [
+            [
+              "Sales",
+              "$180,000",
+              "$120,000",
+              "$95,000"
+            ],
+            [
+              "Gross profit",
+              "$16,200",
+              "$13,200",
+              "$9,500"
+            ],
+            [
+              "Branch operating costs",
+              "$11,000",
+              "$6,800",
+              "$7,900"
+            ],
+            [
+              "Branch profit",
+              "$5,200",
+              "$6,400",
+              "$1,600"
+            ],
+            [
+              "Costs as % of gross profit",
+              "68%",
+              "52%",
+              "83%"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data for one quarter."
+        ],
+        [
+          "p",
+          "Branch A sells the most, but Branch B keeps more of what it earns. Branch C has a cost problem worth investigating: rent, staffing or a marketing spend that is not producing bookings. Without branch-wise expenses, all three would be judged on sales alone."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-expense-management-scorecard.jpg",
+          "Branch scorecard comparing sales, gross profit, operating costs and branch profit",
+          "Look at what each branch keeps, not just what it sells."
+        ],
+        [
+          "h2",
+          "Records you must keep"
+        ],
+        [
+          "p",
+          "Tax authorities expect expenses to be supported by documents. In the United States, the IRS lists supporting documents such as paid bills, invoices, receipts, deposit slips and cancelled cheques, and explains that they support the entries in your books and on your tax return. In the United Kingdom, a limited company must keep records of all money spent, such as receipts and petty cash books, for 6 years from the end of the last company financial year they relate to, or longer in some cases. Other countries set their own periods, so check the rules where each branch operates."
+        ],
+        [
+          "p",
+          "Digital receipts make this easier. A photo attached to the expense record at the time of spending cannot be lost in a drawer, and it is still there when the auditor or tax office asks years later."
+        ],
+        [
+          "note",
+          "General information, not tax or legal advice. Record-keeping rules differ by country."
+        ],
+        [
+          "h2",
+          "What to put in a written expense policy"
+        ],
+        [
+          "p",
+          "Most expense problems are really policy problems. Staff do not know what they may spend, who must approve it or how quickly they must record it, so each branch invents its own rules. A written policy of one or two pages, shared with every branch manager and new staff member, removes the guesswork."
+        ],
+        [
+          "table",
+          [
+            "Section",
+            "What it says"
+          ],
+          [
+            [
+              "Scope",
+              "Which costs the policy covers: office, trip, supplier and staff expenses"
+            ],
+            [
+              "Categories",
+              "The fixed category list and who may add to it"
+            ],
+            [
+              "Limits",
+              "Petty cash limits per branch and the amount above which prior approval is needed"
+            ],
+            [
+              "Receipts",
+              "What counts as a valid receipt and what to do when one is lost"
+            ],
+            [
+              "Deadlines",
+              "How many days staff have to submit an expense after spending"
+            ],
+            [
+              "Approval",
+              "Who approves which kind of expense, and who covers when they are away"
+            ],
+            [
+              "Payment",
+              "How and when approved expenses and reimbursements are paid"
+            ],
+            [
+              "Trip advances",
+              "How cash advances for tours and groups are given and settled"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example outline. Write the details to match your agency's size and countries."
+        ],
+        [
+          "p",
+          "Review the policy once a year, before the busy season starts. If the same exception keeps coming up, for example field costs in a country where receipts are rare, change the policy rather than approving exceptions one by one."
+        ],
+        [
+          "h2",
+          "Peak season: keeping control when everyone is busy"
+        ],
+        [
+          "p",
+          "Expense discipline usually breaks during the busiest weeks: school holidays, the Umrah peak or the Hajj season. Staff are serving customers, tour leaders are abroad and receipts pile up. Plan for it in advance."
+        ],
+        [
+          "ul",
+          [
+            "Raise petty cash and trip advance limits before the season, rather than allowing unrecorded top-ups during it.",
+            "Ask tour leaders to submit field costs daily from their phones, not at the end of the trip.",
+            "Hold a short weekly expense check during the season instead of waiting for the monthly review.",
+            "Agree payment terms with ground suppliers before departure, so bills arrive with clear due dates.",
+            "Close each group within a week of its return, while the details are still fresh."
+          ]
+        ],
+        [
+          "p",
+          "The goal is not to add work in the busiest weeks, but to make recording quick enough that it happens anyway."
+        ],
+        [
+          "h2",
+          "Common mistakes, and what to do instead"
+        ],
+        [
+          "table",
+          [
+            "Mistake",
+            "Do this instead"
+          ],
+          [
+            [
+              "Recording expenses at year end",
+              "Record within the week, with the receipt"
+            ],
+            [
+              "Using \"miscellaneous\" for everything",
+              "Keep a fixed category list owned by finance"
+            ],
+            [
+              "Paying a bill as soon as it arrives",
+              "Approve first, then pay on the supplier's terms"
+            ],
+            [
+              "Keeping trip costs outside the trip",
+              "Assign every field cost to the tour or package"
+            ],
+            [
+              "Judging branches only on sales",
+              "Compare branch profit and costs as a share of gross profit"
+            ],
+            [
+              "Letting the spender approve",
+              "Separate submitting, approving and paying"
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Expense management in TravelSuite ERP"
+        ],
+        [
+          "p",
+          "TravelSuite ERP includes expense management inside the same system as bookings and accounts, so costs, sales and payments come from one set of records. It is part of the Growth plan and above."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Categories and budgets:",
+              "record office and trip expenses by category, and set budgets per category or branch to see spending against them."
+            ],
+            [
+              "Receipts:",
+              "staff can take a photo of the receipt and submit the expense for approval."
+            ],
+            [
+              "Approval:",
+              "managers approve or reject expenses, and approved expenses post to accounts automatically."
+            ],
+            [
+              "Trips and bookings:",
+              "expenses can be assigned to a tour, group or Hajj package, and booking-related costs can be linked to the booking."
+            ],
+            [
+              "Supplier bills:",
+              "supplier expenses are recorded with a category and supplier, approved, then paid from Supplier Payments, with due dates from the supplier's payment terms and overdue bills flagged."
+            ],
+            [
+              "Branch reports:",
+              "branch-wise cost reports come from the expense module, and reports can be filtered by date, branch or service."
+            ],
+            [
+              "Profit and loss:",
+              "the Profit & Loss report shows expenses paid, net profit and margin for any date range, with top expense categories, on a cash or accrual basis."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The Growth plan includes two branches and the Business plan five, with Enterprise tailored to larger groups. Most agencies go live in 7 to 14 days, including data import and staff training."
+        ],
+        [
+          "cta",
+          "Want to see your branches' real costs side by side?",
+          "Book a free demo and we will show how expenses, approvals and branch-wise cost reports work in TravelSuite ERP."
+        ],
+        [
+          "sources",
+          [
+            [
+              "IRS: What kind of records should I keep",
+              "https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep"
+            ],
+            [
+              "IRS: How long should I keep records?",
+              "https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records"
+            ],
+            [
+              "GOV.UK: Running a limited company, company and accounting records",
+              "https://www.gov.uk/running-a-limited-company/company-and-accounting-records"
+            ]
+          ]
+        ],
+        [
+          "links",
+          [
+            [
+              "Expense Management",
+              "/features/expenses"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "Vendors",
+              "/features/vendors"
+            ],
+            [
+              "Reports",
+              "/features/reports"
+            ],
+            [
+              "Hajj & Umrah",
+              "/solutions/hajj-umrah"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Every branch can sell. The ones that last are the ones that know what selling costs them. Book a free demo of TravelSuite ERP and see expenses, budgets and branch profit in one place."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Give every expense a category, a branch and, where relevant, a booking or trip",
+          "Set budgets per branch and category, and review only the big gaps",
+          "Separate submitting, approving and paying",
+          "Close every tour and group with its actual costs",
+          "Compare branches on profit, not just sales"
+        ],
+        "faqs": [
+          [
+            "What is travel agency expense management?",
+            "It is the process of recording, approving, paying and reviewing every cost an agency incurs. Each expense gets a category, a branch and, where relevant, a booking or trip, with a receipt attached. Reviewed against a budget each month, it shows the real profit of every branch, trip and service."
+          ],
+          [
+            "How do I track expenses for each branch?",
+            "Assign every expense to a branch when it is recorded, keep one category list for all branches and set a monthly budget per branch and category. Share head office costs on one consistent basis. Then compare branch profit, not just sales, each month or quarter."
+          ],
+          [
+            "How should a travel agency handle petty cash?",
+            "Give each branch a fixed petty cash limit, require a receipt for every payment and record each one with a category. Top up the box only after the recorded spending is reviewed, and count the cash against the records at every monthly review."
+          ],
+          [
+            "How do I record Hajj and Umrah group expenses?",
+            "Give the group leader a cash advance and a category list, record each field payment against the package with a receipt photo, then approve the costs and settle the advance on return. Compare the actual costs with the costs used to price the package before setting next season's price."
+          ],
+          [
+            "Does TravelSuite ERP include expense management?",
+            "Yes. Expense management is included from the Growth plan. It covers categories and budgets, receipt photos, approval, expenses assigned to tours, groups or Hajj packages, supplier bills with due dates, branch-wise cost reports and automatic posting to accounts."
+          ],
+          [
+            "How long should a travel agency keep expense receipts?",
+            "It depends on the country. In the UK, a limited company must keep records for 6 years from the end of the last company financial year they relate to. In the US, the IRS generally says 3 years from filing the return, with longer periods in some situations. Check the rules for each country where you operate."
+          ]
+        ]
+      },
+      "read": 15
+    },
+    {
       "slug": "travel-crm-software",
       "cat": "Guides",
       "icon": "i-users",
@@ -6690,6 +7531,11 @@
           "read",
           "Travel agency automation: 15 workflows to automate from enquiry to invoice",
           "/blog/travel-agency-automation"
+        ],
+        [
+          "read",
+          "Travel agency expense management: control costs by branch",
+          "/blog/travel-agency-expense-management"
         ],
         [
           "h3",
@@ -19975,6 +20821,11 @@
           "read",
           "How to digitize your Hajj & Umrah agency before the next season",
           "/blog/digitize-hajj-umrah-agency"
+        ],
+        [
+          "read",
+          "Travel agency expense management: control costs by branch",
+          "/blog/travel-agency-expense-management"
         ],
         [
           "h3",
