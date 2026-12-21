@@ -9,6 +9,785 @@
   ],
   "items": [
     {
+      "slug": "travel-agency-accounting-software",
+      "cat": "Finance",
+      "icon": "i-wallet",
+      "color": "#1f4e79",
+      "cover": "/assets/img/blog/travel-agency-accounting-software-guide.jpg",
+      "date": "21 December 2026",
+      "title": "Travel agency accounting software: what it should do and how to choose",
+      "seoTitle": "Travel agency accounting software: features and buying guide",
+      "metaDescription": "Generic bookkeeping sees a sale. Travel needs advances, supplier bills, refunds and margin per booking. Features, a demo script and how to switch.",
+      "excerpt": "One booking can create a dozen money movements. Here is what travel agency accounting software should do with them, how to test it in a demo and how to switch safely.",
+      "tags": [
+        "Travel Agency Accounting",
+        "Accounting Software",
+        "Travel Invoicing",
+        "Supplier Payments",
+        "Profit and Loss",
+        "Cash vs Accrual"
+      ],
+      "body": [
+        [
+          "p",
+          "One Umrah booking can create a dozen money movements: an advance from the customer, a second instalment, a hotel bill in Makkah, a transport bill in Madinah, a visa fee, a balance payment, perhaps a partial refund when one traveller cancels. A general bookkeeping tool records each one as a line. It does not know they belong to the same trip, so it cannot tell you whether that trip made money."
+        ],
+        [
+          "p",
+          "That is the job of travel agency accounting software: to connect every invoice, payment, supplier bill and refund to the booking that caused it, and to turn those records into reports an owner can act on. This guide explains what such software should do, how it differs from generic accounting tools, a test script to use in demos and how to switch without losing a month of numbers."
+        ],
+        [
+          "table",
+          [
+            "At a glance",
+            ""
+          ],
+          [
+            [
+              "What it is",
+              "Accounting built around bookings, customers and suppliers"
+            ],
+            [
+              "Who needs it",
+              "Agencies that sell packages, take advances or work with many suppliers"
+            ],
+            [
+              "Core records",
+              "Invoices, payments, supplier bills, expenses and refunds"
+            ],
+            [
+              "Key report",
+              "Profit and loss by period, with margin"
+            ],
+            [
+              "Biggest benefit",
+              "Profit you can trace back to each booking"
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Why travel accounting is different"
+        ],
+        [
+          "p",
+          "Most accounting software is designed for businesses that buy stock and sell it, or sell hours of work. Travel agencies sit in between. They often collect money for services that other companies deliver, pay those suppliers on different terms, and keep only a margin or a commission. Five features of travel work make a generic setup struggle."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Money arrives before the service.",
+              "Customers pay advances and instalments weeks or months before travel, so you hold money that is not yet earned."
+            ],
+            [
+              "Most of the price belongs to suppliers.",
+              "Airlines, hotels and ground handlers are paid from what the customer pays, often after the customer has paid you."
+            ],
+            [
+              "One sale, many costs.",
+              "A package mixes flights, hotels, visas and transport from different suppliers, each with its own bill and due date."
+            ],
+            [
+              "Refunds and changes are normal.",
+              "Cancellations, name changes and partial refunds must be tied to the original payment, or the books stop matching the bank."
+            ],
+            [
+              "Margins are thin.",
+              "When a booking keeps a small share of its price, a few missed costs can turn profit into loss."
+            ]
+          ]
+        ],
+        [
+          "read",
+          "Sales are not profit: how to read your travel agency profit and loss",
+          "/blog/travel-agency-profit-and-loss"
+        ],
+        [
+          "h2",
+          "Follow one booking through the books"
+        ],
+        [
+          "p",
+          "The easiest way to see what good travel accounting software does is to follow one booking from quotation to profit. Here is a family Umrah package for four travellers."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-accounting-software-journey.jpg",
+          "How one travel booking moves through accounting: invoice, payments, supplier bills, refund and profit",
+          "One booking, six accounting steps, one profit figure."
+        ],
+        [
+          "table",
+          [
+            "Step",
+            "What happens",
+            "Amount"
+          ],
+          [
+            [
+              "1. Invoice",
+              "The accepted quotation becomes an invoice for the package",
+              "$8,000"
+            ],
+            [
+              "2. Advance",
+              "The customer pays an advance by bank transfer",
+              "$3,000"
+            ],
+            [
+              "3. Supplier bills",
+              "Hotel, transport and visa costs are recorded against the booking",
+              "$6,900"
+            ],
+            [
+              "4. Balance",
+              "The customer pays the balance before departure",
+              "$5,000"
+            ],
+            [
+              "5. Refund",
+              "One traveller cancels and part of their share is refunded",
+              "$600"
+            ],
+            [
+              "6. Result",
+              "Net income $7,400 less supplier costs $6,900 gives a profit of $500",
+              "6.8% margin"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data for illustration. Amounts are simplified."
+        ],
+        [
+          "p",
+          "At every step, the invoice shows what has been paid and what is still due, the supplier bills show what you owe and when, and the refund is linked to the payment it reverses. When the trip is over, the profit is not a guess: it is the sum of records your team already made."
+        ],
+        [
+          "h2",
+          "The features that matter most"
+        ],
+        [
+          "p",
+          "Feature lists can be long. These are the ones that decide whether the software fits a travel agency, sorted by how much they matter in daily work."
+        ],
+        [
+          "table",
+          [
+            "Feature",
+            "Why it matters",
+            "Priority"
+          ],
+          [
+            [
+              "Invoices created from bookings and quotations",
+              "No retyping, no missing sales",
+              "Must have"
+            ],
+            [
+              "Paid, due and status on every invoice",
+              "Staff see at once what a customer owes",
+              "Must have"
+            ],
+            [
+              "Partial and instalment payments",
+              "Advances and balances are normal in travel",
+              "Must have"
+            ],
+            [
+              "Supplier bills with payment terms and due dates",
+              "Pay on time, never twice",
+              "Must have"
+            ],
+            [
+              "Costs linked to the booking",
+              "Margin per booking is correct",
+              "Must have"
+            ],
+            [
+              "Refunds linked to the original payment",
+              "Books still match the bank after changes",
+              "Must have"
+            ],
+            [
+              "Expense categories and approval",
+              "Office and trip costs are controlled",
+              "Important"
+            ],
+            [
+              "Profit and loss on cash or accrual basis",
+              "Owners and accountants see the same result",
+              "Important"
+            ],
+            [
+              "Dashboard of dues and bills due soon",
+              "Cash problems are spotted early",
+              "Important"
+            ],
+            [
+              "Branch and service filters",
+              "Compare offices and product lines",
+              "Important"
+            ],
+            [
+              "Print and export for your accountant",
+              "Year-end work is faster",
+              "Useful"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-accounting-software-features.jpg",
+          "Travel agency accounting software feature checklist",
+          "Test the must-haves first."
+        ],
+        [
+          "cta",
+          "Want to see a booking turn into an invoice, payments and a profit report?",
+          "Book a free demo and we will walk one of your real bookings through TravelSuite ERP's finance module."
+        ],
+        [
+          "h2",
+          "Cash basis or accrual basis: which view do you need?"
+        ],
+        [
+          "p",
+          "Accounting software should be able to show results in both ways, because owners and accountants often look at different things."
+        ],
+        [
+          "p",
+          "The IRS explains the difference simply: under the cash method, you generally report income when you receive it and deduct expenses when you pay them; under the accrual method, you generally report income when you earn it and expenses when you incur them, regardless of when money moves."
+        ],
+        [
+          "table",
+          [
+            "Question",
+            "Cash basis",
+            "Accrual basis"
+          ],
+          [
+            [
+              "When is a sale counted?",
+              "When the customer pays",
+              "When it is invoiced and earned"
+            ],
+            [
+              "When is a supplier cost counted?",
+              "When you pay the bill",
+              "When the bill is approved"
+            ],
+            [
+              "Best for",
+              "Watching cash in the bank",
+              "Seeing the true profit of a period"
+            ],
+            [
+              "Risk",
+              "A month looks rich when advances arrive",
+              "Needs every bill recorded on time"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "For a travel agency, the accrual view usually gives the fairer picture of a month's profit, because advances for next season's trips do not inflate this month. The cash view is still essential for paying suppliers and salaries. Good software lets you switch between them without keeping two sets of books."
+        ],
+        [
+          "note",
+          "General information, not tax advice. Which method you must use for tax depends on your country and business."
+        ],
+        [
+          "h2",
+          "Agent or principal: why it changes your numbers"
+        ],
+        [
+          "p",
+          "Whether your agency acts as an agent or as a principal affects how sales and tax are treated. As an agent, you arrange travel on behalf of a supplier and earn a commission or service fee. As a principal, you buy travel services in your own name and resell them, often as a package."
+        ],
+        [
+          "p",
+          "Tax rules can follow this difference. In the UK, for example, HMRC's Tour Operators Margin Scheme is a special VAT scheme for businesses that buy in and resell travel, accommodation and certain other services as a principal or undisclosed agent, acting in their own name. Under the scheme, VAT is worked out on the margin rather than on the full price. Other countries have their own rules for travel agents and tour operators."
+        ],
+        [
+          "p",
+          "For your software, the lesson is practical. It must keep the selling price, the supplier cost and the resulting margin for each booking, clearly separated, so your accountant can apply the rules that fit your business."
+        ],
+        [
+          "note",
+          "General information, not tax advice. Ask a local tax adviser how the rules apply to your agency."
+        ],
+        [
+          "h2",
+          "Three ways agencies keep their books"
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-accounting-software-options.jpg",
+          "Spreadsheets, generic accounting software and travel ERP with built-in accounting compared",
+          "Each option fits a different stage of growth."
+        ],
+        [
+          "table",
+          [
+            "",
+            "Spreadsheets",
+            "Generic accounting software",
+            "Travel ERP with accounting"
+          ],
+          [
+            [
+              "Setup cost",
+              "Lowest",
+              "Low",
+              "Higher"
+            ],
+            [
+              "Links money to bookings",
+              "Manually",
+              "Not by default",
+              "Yes"
+            ],
+            [
+              "Supplier dues by booking",
+              "Hard to keep current",
+              "Possible with extra work",
+              "Built in"
+            ],
+            [
+              "Risk of retyping errors",
+              "High",
+              "Medium",
+              "Low"
+            ],
+            [
+              "Profit per booking",
+              "Rarely accurate",
+              "Needs workarounds",
+              "From the records"
+            ],
+            [
+              "Suits",
+              "Very small agencies",
+              "Agencies with an accountant who does the posting",
+              "Growing and multi-branch agencies"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Spreadsheets work until there are more bookings than one person can keep in their head. Generic accounting packages are strong for statutory accounts, but someone still has to type booking data into them. A travel ERP with accounting built in records the money where the booking is made, so sales, operations and finance share one set of numbers."
+        ],
+        [
+          "p",
+          "Many agencies combine options: the travel system for daily invoicing, payments, supplier bills and management reports, and their accountant's tools for year-end statements and tax returns, fed by exported reports."
+        ],
+        [
+          "h2",
+          "A 10-task demo script"
+        ],
+        [
+          "p",
+          "Sales demos show the best path. Ask the vendor to run these tasks live, with one of your own bookings, and watch how many clicks each one takes."
+        ],
+        [
+          "ol",
+          [
+            "Turn an accepted quotation into an invoice without retyping.",
+            "Record an advance by bank transfer and show the balance due.",
+            "Record a second payment by cash and show the invoice change to paid.",
+            "Add a hotel bill and a transport bill to the same booking.",
+            "Show when each supplier bill is due and which are overdue.",
+            "Refund part of a payment and show the link to the original payment.",
+            "Show the profit of that booking.",
+            "Run a profit and loss report for last month on cash basis, then on accrual basis.",
+            "Show customer dues and supplier dues on one screen.",
+            "Export the report your accountant would need at month end."
+          ]
+        ],
+        [
+          "p",
+          "If the vendor needs to switch systems, open a spreadsheet or promise that a task is \"on the roadmap\", note it. Those gaps become your team's daily workarounds."
+        ],
+        [
+          "h2",
+          "Red flags in a demo"
+        ],
+        [
+          "table",
+          [
+            "What you see",
+            "What it means"
+          ],
+          [
+            [
+              "Invoices typed by hand after the booking",
+              "Errors and missing sales"
+            ],
+            [
+              "Refunds recorded as negative sales with no link",
+              "Books that will not match the bank"
+            ],
+            [
+              "Supplier bills without due dates",
+              "Late fees and double payments"
+            ],
+            [
+              "No way to see profit per booking",
+              "Pricing decisions made on guesses"
+            ],
+            [
+              "Reports only as screenshots, no export",
+              "Extra work for your accountant"
+            ],
+            [
+              "Only one user login for the accounts team",
+              "No record of who did what"
+            ]
+          ]
+        ],
+        [
+          "read",
+          "Travel agency expense management: control costs by branch",
+          "/blog/travel-agency-expense-management"
+        ],
+        [
+          "h2",
+          "Switching without losing a month"
+        ],
+        [
+          "p",
+          "Moving to new accounting software is safest at the start of a month or quarter, after the previous period is closed. Plan the cut-over in four steps."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-accounting-software-switch.jpg",
+          "Four steps to switch travel agency accounting software",
+          "Pick a cut-off date and bring across only what is open."
+        ],
+        [
+          "table",
+          [
+            "Step",
+            "What to bring across",
+            "Check"
+          ],
+          [
+            [
+              "1. Choose a cut-off date",
+              "Close the old books to that date",
+              "Bank balances agreed with statements"
+            ],
+            [
+              "2. Open customer invoices",
+              "Every unpaid or part-paid invoice with its balance",
+              "Total equals customer dues in the old system"
+            ],
+            [
+              "3. Open supplier bills",
+              "Every unpaid bill with its due date",
+              "Total equals supplier dues in the old system"
+            ],
+            [
+              "4. Customers and suppliers",
+              "Names, contacts, payment terms and currencies",
+              "Spot-check the largest accounts"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Keep the old system available read-only for history, and run the first month end in the new software with your accountant beside you. Most problems show up in the first close and are easy to fix while they are fresh."
+        ],
+        [
+          "read",
+          "BSP reconciliation for travel agencies: a step-by-step guide",
+          "/blog/bsp-reconciliation-travel-agency"
+        ],
+        [
+          "h2",
+          "A month-end close checklist for travel agencies"
+        ],
+        [
+          "p",
+          "Software makes the month end faster, but only if the team follows the same steps every time. This checklist fits most agencies and takes a few hours once the habit is in place."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Invoice every confirmed booking.",
+              "Check that no booking or accepted quotation from the month is still without an invoice."
+            ],
+            [
+              "Record every payment received.",
+              "Match customer payments in the bank and cash book against invoices."
+            ],
+            [
+              "Record every supplier bill.",
+              "Make sure every service delivered in the month has its bill entered and linked to the booking."
+            ],
+            [
+              "Clear the expense queue.",
+              "Approve or reject pending expenses so nothing sits between months."
+            ],
+            [
+              "Check refunds and cancellations.",
+              "Confirm each refund is linked to its original payment and that cancelled bookings have no open balances."
+            ],
+            [
+              "Agree the bank.",
+              "Compare bank and wallet balances with the records and explain any difference."
+            ],
+            [
+              "Review dues.",
+              "List overdue customer invoices and overdue supplier bills, and agree who follows up."
+            ],
+            [
+              "Run and file the reports.",
+              "Run the profit and loss report, export it and share it with the owner and the accountant."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "If one step keeps taking longer than the others, that is where the process, not the software, needs fixing. Usually it is supplier bills arriving late or payments recorded without an invoice."
+        ],
+        [
+          "h2",
+          "Who should be allowed to do what"
+        ],
+        [
+          "p",
+          "Accounting software holds the agency's money records, so access should follow a simple rule: the person who records a transaction should not be the only person who approves or checks it. Even small agencies can split the main duties between two or three people."
+        ],
+        [
+          "table",
+          [
+            "Task",
+            "Who usually does it",
+            "Who checks it"
+          ],
+          [
+            [
+              "Create invoices",
+              "Sales or reservations staff",
+              "Accounts team"
+            ],
+            [
+              "Receive payments",
+              "Counter or accounts staff",
+              "Accounts manager, against the bank"
+            ],
+            [
+              "Record supplier bills",
+              "Operations or accounts staff",
+              "Accounts manager"
+            ],
+            [
+              "Approve expenses",
+              "Branch or department manager",
+              "Accounts manager or owner"
+            ],
+            [
+              "Issue refunds",
+              "Accounts staff",
+              "Accounts manager or owner"
+            ],
+            [
+              "Change finance settings",
+              "Accounts manager",
+              "Owner"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example split of duties. Adjust it to the size of your team."
+        ],
+        [
+          "p",
+          "Give every staff member their own login. When each payment, refund and approval records who did it, mistakes are easier to trace and honest staff are protected."
+        ],
+        [
+          "h2",
+          "Reports an owner should get every month"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Profit and loss:",
+              "income, refunds, expenses, net profit and margin for the month and the year so far."
+            ],
+            [
+              "Customer dues:",
+              "who owes what, how much is overdue and the largest balances."
+            ],
+            [
+              "Supplier dues:",
+              "bills due in the next week and anything overdue."
+            ],
+            [
+              "Top income sources:",
+              "which services or packages bring in the most."
+            ],
+            [
+              "Top expense categories:",
+              "where the money goes, compared with last month."
+            ],
+            [
+              "Payment methods:",
+              "how customers pay, which affects charges and cash planning."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Read them in the same order each month. Profit tells you how you did, dues tell you whether cash will be tight, and income and expense breakdowns tell you what to change."
+        ],
+        [
+          "read",
+          "B2B travel agent commission: tracking sales from booking to payout",
+          "/blog/b2b-agent-commission-payouts"
+        ],
+        [
+          "h2",
+          "Accounting in TravelSuite ERP"
+        ],
+        [
+          "p",
+          "TravelSuite ERP includes finance and accounting in the same system as bookings, CRM and suppliers, so the money side of each booking is recorded where the booking is made."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Invoices:",
+              "hotel, tour, visa and Hajj & Umrah bookings, accepted quotations and walk-in sales become invoices with items, issue date and due date, and each shows paid, due and a status of draft, unpaid, partial or paid, with overdue invoices flagged."
+            ],
+            [
+              "Payments:",
+              "staff receive customer payments by cash, bank transfer or cheque against an invoice, and its status updates automatically."
+            ],
+            [
+              "Refunds:",
+              "refunds are recorded against the original payment or advance, with method, reason and amount."
+            ],
+            [
+              "Expenses and suppliers:",
+              "supplier costs are recorded as expenses with a category and supplier, linked to the booking where relevant, approved and paid on the supplier's terms, with due dates and overdue bills flagged."
+            ],
+            [
+              "Dashboard:",
+              "cash received, expenses paid, net cash flow, customer and supplier dues, and bills due in the next seven days on both sides."
+            ],
+            [
+              "Profit & Loss:",
+              "an income statement for any date range on a cash or accrual basis, with net profit, margin, top income sources and top expense categories, ready to print and export for your accountant."
+            ],
+            [
+              "Settings:",
+              "set your own document prefix, default due days and standard terms for invoices, proposals and quotations."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Invoices and payments are included from the Starter plan, full finance and accounting with expenses from the Growth plan, and e-invoicing in 8 countries on the Business plan. Most agencies go live in 7 to 14 days, including data import and staff training."
+        ],
+        [
+          "cta",
+          "Ready to see your bookings and your books in one place?",
+          "Book a free demo of TravelSuite ERP and bring a recent booking. We will show its invoice, payments, supplier bills and profit, step by step."
+        ],
+        [
+          "sources",
+          [
+            [
+              "IRS Publication 538: Accounting Periods and Methods",
+              "https://www.irs.gov/publications/p538"
+            ],
+            [
+              "GOV.UK: Tour Operators Margin Scheme for VAT (VAT Notice 709/5)",
+              "https://www.gov.uk/guidance/tour-operators-margin-scheme-for-vat-notice-7095"
+            ]
+          ]
+        ],
+        [
+          "links",
+          [
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "Invoice & Payment",
+              "/features/invoices"
+            ],
+            [
+              "Expense Management",
+              "/features/expenses"
+            ],
+            [
+              "Vendor Management",
+              "/features/vendors"
+            ],
+            [
+              "Reports & Analytics",
+              "/features/reports"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The right accounting software does not just keep the books; it shows which bookings, services and branches actually make money. Book a free demo of TravelSuite ERP and see it with your own numbers."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Travel accounting links every payment, bill and refund to the booking",
+          "Must-haves: invoices from bookings, instalments, supplier due dates and linked refunds",
+          "Use the accrual view for profit and the cash view for paying suppliers",
+          "Test software with your own booking and a 10-task demo script",
+          "Switch at a period end and bring across only open balances"
+        ],
+        "faqs": [
+          [
+            "What is travel agency accounting software?",
+            "It is accounting software built around bookings, customers and suppliers. It creates invoices from bookings, records advances, instalments and refunds against them, tracks supplier bills with due dates and links costs to each booking, so the agency can see paid and due amounts, supplier dues and profit for any period."
+          ],
+          [
+            "Can I use general accounting software for a travel agency?",
+            "Yes, many agencies do, especially for year-end accounts and tax. The limit is daily work: generic tools do not link payments and supplier bills to bookings by default, so someone has to retype data and profit per booking is hard to see. Many agencies use a travel system for daily finance and give exported reports to their accountant."
+          ],
+          [
+            "Should a travel agency use cash or accrual accounting?",
+            "Both views are useful. The cash view shows money actually received and paid, which matters for paying suppliers. The accrual view counts income when earned and costs when incurred, which gives a fairer picture of a month's profit when customers pay advances. Which method you must use for tax depends on your country."
+          ],
+          [
+            "How should a travel agency record customer advances?",
+            "Record each advance as a payment against the customer's invoice, so the invoice shows the paid amount and the balance due. When the trip is cancelled or changed, record any refund against that same payment. This keeps customer balances, bank records and profit reports in agreement."
+          ],
+          [
+            "What reports should travel agency accounting software provide?",
+            "At minimum, a profit and loss report for any period with margin, customer dues with overdue amounts, supplier dues with bills due soon, and breakdowns of income sources, expense categories and payment methods. Reports should be easy to print or export for your accountant."
+          ],
+          [
+            "Which TravelSuite ERP plan includes accounting?",
+            "Invoices and payments are part of every plan from Starter. Full finance and accounting, including expenses, supplier payments and the Profit & Loss report, is included from the Growth plan, and e-invoicing in 8 countries is part of the Business plan."
+          ]
+        ]
+      },
+      "read": 15
+    },
+    {
       "slug": "travel-agency-expense-management",
       "cat": "Finance",
       "icon": "i-receipt",
@@ -420,8 +1199,8 @@
         ],
         [
           "read",
-          "BSP reconciliation for travel agencies: a step-by-step guide",
-          "/blog/bsp-reconciliation-travel-agency"
+          "Travel agency accounting software: what it should do and how to choose",
+          "/blog/travel-agency-accounting-software"
         ],
         [
           "h2",
@@ -21047,6 +21826,11 @@
           "read",
           "Finance & Accounting",
           "/features/finance"
+        ],
+        [
+          "read",
+          "Travel agency accounting software: what it should do and how to choose",
+          "/blog/travel-agency-accounting-software"
         ],
         [
           "links",
