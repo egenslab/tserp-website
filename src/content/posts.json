@@ -9,6 +9,2555 @@
   ],
   "items": [
     {
+      "slug": "travel-agency-software-bangladesh",
+      "cat": "Guides",
+      "icon": "i-building",
+      "color": "#006a4e",
+      "cover": "/assets/img/blog/travel-agency-software-bangladesh-guide.jpg",
+      "date": "25 December 2026",
+      "title": "Travel agency software in Bangladesh: price, features and how to choose",
+      "seoTitle": "Travel Agency Software in Bangladesh: Price and Features",
+      "metaDescription": "Choosing travel agency software in Bangladesh? Compare must-have features, pricing models, 2026 rules and the demo questions to ask before you pay.",
+      "excerpt": "Bookings, accounts and the records the regulator now expects, in one system. What to look for, how pricing works and how to test vendors with a real booking.",
+      "tags": [
+        "Travel Agency Software",
+        "Bangladesh",
+        "Ticketing Software",
+        "Travel Agency Accounting",
+        "Software Pricing",
+        "Hajj and Umrah"
+      ],
+      "body": [
+        [
+          "p",
+          "Travel agency software in Bangladesh should do three jobs in one system: take bookings, keep the accounts and produce the records the regulator now expects. This guide explains what to look for, how pricing works and how to test a system before you pay."
+        ],
+        [
+          "p",
+          "It is written for owners and managers of ticketing counters, visa offices, Hajj and Umrah operators, tour operators and B2B sellers in Dhaka, Chattogram, Sylhet and beyond. Use it to build a shortlist, ask better questions in demos and avoid paying for a system your team will not use."
+        ],
+        [
+          "h2",
+          "What changed for travel agencies in Bangladesh in 2026"
+        ],
+        [
+          "p",
+          "Record keeping is now a compliance issue, not only an accounting one. In January 2026 the government introduced the Travel Agency Registration and Control Ordinance 2026. The Business Standard reported these points from the ministry's briefing."
+        ],
+        [
+          "ul",
+          [
+            "Agencies must show their name, registration number and the actual ticket price on airline tickets.",
+            "Tickets must come through authorised airline systems such as GDS, NDC or designated web portals.",
+            "Agencies must submit regular financial and operational reports.",
+            "Online agencies must provide a bank guarantee of Tk 10 million, and offline agencies Tk 1 million."
+          ]
+        ],
+        [
+          "p",
+          "The industry objected to parts of the ordinance, so rules may have moved since. Confirm the current position with the Ministry of Civil Aviation and Tourism before you act. BSS reported that registration and renewal are handled online through the government portal, regtravelagency.gov.bd."
+        ],
+        [
+          "p",
+          "The lesson for software is simple. If your prices, tickets and payments sit in separate notebooks and spreadsheets, producing a clean report is slow and risky."
+        ],
+        [
+          "note",
+          "General information, not legal advice. Check the current rules with the ministry."
+        ],
+        [
+          "h2",
+          "Which travel agency software features matter most?"
+        ],
+        [
+          "p",
+          "Start with the work your staff repeat every day. A long feature list means little if daily ticketing still needs a spreadsheet."
+        ],
+        [
+          "table",
+          [
+            "Feature",
+            "Why it matters in Bangladesh",
+            "Priority"
+          ],
+          [
+            [
+              "Ticket, visa and package sales in one system",
+              "Most agencies sell all three",
+              "Must have"
+            ],
+            [
+              "Customer, agent and supplier ledgers",
+              "Credit sales and dues are normal",
+              "Must have"
+            ],
+            [
+              "Invoice with price breakdown",
+              "Shows the customer the actual price",
+              "Must have"
+            ],
+            [
+              "Refund, void and reissue records",
+              "These cause most balance disputes",
+              "Must have"
+            ],
+            [
+              "Hajj and Umrah groups and instalments",
+              "Pilgrims often pay over months",
+              "Must have for pilgrim agencies"
+            ],
+            [
+              "BDT with other currencies",
+              "Suppliers may bill in USD or SAR",
+              "Important"
+            ],
+            [
+              "Sub-agent accounts",
+              "Useful if you supply other agencies",
+              "Important"
+            ],
+            [
+              "Shared WhatsApp and Messenger inbox",
+              "Many enquiries start in chat",
+              "Important"
+            ],
+            [
+              "Roles and permissions",
+              "Limits who can change prices or refunds",
+              "Important"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-software-bangladesh-features.jpg",
+          "Travel agency software features that matter most for agencies in Bangladesh",
+          "Test the must-haves first, with your own bookings."
+        ],
+        [
+          "h2",
+          "Which type of agency are you?"
+        ],
+        [
+          "p",
+          "Your main product should decide your shortlist. A system that is excellent for tour packages may be slow for a busy ticketing counter, and the reverse."
+        ],
+        [
+          "table",
+          [
+            "Agency type",
+            "Look first at"
+          ],
+          [
+            [
+              "Ticketing counter",
+              "Fast invoicing, dues, refunds and BSP or supplier matching"
+            ],
+            [
+              "Visa and student services",
+              "Document checklists, application stages and status updates"
+            ],
+            [
+              "Hajj and Umrah operator",
+              "Pilgrim files, rooming, instalments and profit per group"
+            ],
+            [
+              "Tour operator",
+              "Package costing, departures and vouchers"
+            ],
+            [
+              "B2B seller",
+              "Agent portal, credit limits and commission"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "If you serve pilgrims, remember that agency software does not replace the official Hajj Management Portal. It keeps your own records clean, so what you submit there is correct."
+        ],
+        [
+          "read",
+          "Hajj and Umrah software: what to look for before you buy",
+          "/blog/hajj-umrah-software"
+        ],
+        [
+          "h2",
+          "A day at the counter, with and without software"
+        ],
+        [
+          "p",
+          "Picture a mid-sized Dhaka agency on a busy Thursday. A family wants Umrah prices, a corporate client needs two tickets changed, a sub-agent asks for his balance and a student's visa file is missing a bank statement."
+        ],
+        [
+          "table",
+          [
+            "Task",
+            "Without one system",
+            "With one system"
+          ],
+          [
+            [
+              "Umrah quotation",
+              "Prices copied from a spreadsheet into a chat",
+              "Package priced and sent from the customer record"
+            ],
+            [
+              "Ticket change",
+              "Penalty noted on paper, invoice fixed later",
+              "Reissue recorded with the penalty on the invoice"
+            ],
+            [
+              "Sub-agent balance",
+              "Someone adds up a notebook",
+              "Balance shown on the agent's ledger"
+            ],
+            [
+              "Missing visa document",
+              "Found when the file is submitted",
+              "Checklist shows what is missing today"
+            ],
+            [
+              "Evening cash count",
+              "Totals do not match and nobody knows why",
+              "Each payment is linked to an invoice"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example scenario for illustration."
+        ],
+        [
+          "p",
+          "None of these tasks is unusual. The difference is whether each one leaves a record that the next person, and the accounts team, can trust."
+        ],
+        [
+          "h2",
+          "Visa files, sub-agents and branches: three areas to test"
+        ],
+        [
+          "p",
+          "Beyond tickets, three areas often decide whether a system fits a Bangladeshi agency. Test each one with real examples rather than accepting a slide."
+        ],
+        [
+          "h3",
+          "Visa and student files"
+        ],
+        [
+          "p",
+          "Visa work is document work. The software should keep a checklist for each country and visa type, show which documents are missing, record each stage from collection to submission and decision, and remind staff before passports or appointments expire. Ask the vendor to open a file, mark one document as missing and show where that appears on the dashboard."
+        ],
+        [
+          "h3",
+          "Selling to sub-agents"
+        ],
+        [
+          "p",
+          "Many agencies in Bangladesh sell tickets and packages to smaller agencies. If you do, each sub-agent needs a login, a ledger, a credit limit and a clear commission or markup. Without these, balances are agreed by phone and disputes take days to settle."
+        ],
+        [
+          "table",
+          [
+            "Sub-agent need",
+            "What to check"
+          ],
+          [
+            [
+              "Own login",
+              "Agents see only their own bookings and balance"
+            ],
+            [
+              "Credit limit",
+              "Bookings stop or need approval above the limit"
+            ],
+            [
+              "Commission or markup",
+              "Set per agent or per service"
+            ],
+            [
+              "Statement",
+              "An agent can download what they owe"
+            ]
+          ]
+        ],
+        [
+          "read",
+          "B2B travel agent commission: tracking sales from booking to payout",
+          "/blog/b2b-agent-commission-payouts"
+        ],
+        [
+          "h3",
+          "Branches in more than one city"
+        ],
+        [
+          "p",
+          "An agency with offices in Dhaka and Chattogram, or a head office and a counter at a different location, needs each branch to see its own sales and dues while the owner sees everything together. Ask how branches are separated, whether reports can be filtered by branch and whether the number of branches is limited by the plan."
+        ],
+        [
+          "h2",
+          "How much does travel agency software cost in Bangladesh?"
+        ],
+        [
+          "p",
+          "Prices differ mainly because vendors charge in different ways. Ask which model applies before you compare numbers."
+        ],
+        [
+          "table",
+          [
+            "Model",
+            "How you pay",
+            "Watch for"
+          ],
+          [
+            [
+              "Monthly or yearly subscription",
+              "A repeating fee, often per user",
+              "Cost grows as your team grows"
+            ],
+            [
+              "One-time licence",
+              "One payment for the plan",
+              "What updates, hosting and support include"
+            ],
+            [
+              "Custom development",
+              "A project fee",
+              "Long timeline and dependence on one developer"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Then add the costs that are often missed: GDS or airline connection fees, SMS and WhatsApp charges, payment provider fees, extra branches and data import."
+        ],
+        [
+          "lp",
+          "A quick test.",
+          "Ask each vendor for one written figure: the total cost for three years, for your number of users and branches, with every add-on you need."
+        ],
+        [
+          "p",
+          "As a reference point, TravelSuite ERP is sold as a one-time licence, with free installation and lifetime updates. These prices were checked on 25 December 2026."
+        ],
+        [
+          "table",
+          [
+            "Plan",
+            "Price",
+            "Users and branches",
+            "Main contents"
+          ],
+          [
+            [
+              "Starter",
+              "$599",
+              "3 users, 1 branch",
+              "Website, any 2 booking modules, CRM, invoices"
+            ],
+            [
+              "Growth",
+              "$799",
+              "10 users, 2 branches",
+              "All booking modules, accounting, expenses"
+            ],
+            [
+              "Business",
+              "$1,499",
+              "Unlimited users, 5 branches",
+              "B2B agents, HR, help desk, AI agents"
+            ],
+            [
+              "Enterprise",
+              "Custom",
+              "Tailored",
+              "GDS integration, mobile apps, custom work"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Prices exclude supplier fees and VAT. See the pricing page for current details."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-software-bangladesh-pricing.jpg",
+          "Travel agency software pricing models compared: subscription, one-time licence and custom development",
+          "Ask which model applies before you compare prices."
+        ],
+        [
+          "cta",
+          "Comparing quotes from several vendors?",
+          "Book a free demo and ask us for a written three-year figure for your users and branches, with nothing left out."
+        ],
+        [
+          "h2",
+          "Working out the three-year cost"
+        ],
+        [
+          "p",
+          "The first invoice is rarely the real price. A system that looks cheap in month one can cost more by year three once users, branches and extras are added. Write every cost on one sheet and compare vendors on the same basis."
+        ],
+        [
+          "table",
+          [
+            "Cost line",
+            "Questions to ask",
+            "Often missed?"
+          ],
+          [
+            [
+              "Licence or subscription",
+              "Is it per user, per branch or per company?",
+              "No"
+            ],
+            [
+              "Installation and data import",
+              "Is it included, and how much data is moved?",
+              "Yes"
+            ],
+            [
+              "Training",
+              "How many sessions, and in which language?",
+              "Yes"
+            ],
+            [
+              "Updates and support",
+              "Are they included after the first year?",
+              "Yes"
+            ],
+            [
+              "Hosting, backups and SSL",
+              "Who pays for the server and who maintains it?",
+              "Yes"
+            ],
+            [
+              "GDS or supplier connections",
+              "What do the vendor and the GDS each charge?",
+              "Yes"
+            ],
+            [
+              "SMS, WhatsApp and email",
+              "Are messages charged separately?",
+              "Yes"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Fill one column per vendor, then add the totals for three years. If a vendor will not give a number for a line, write it down as a risk rather than a zero. The cheapest system on paper is often the one with the most blank lines."
+        ],
+        [
+          "h3",
+          "Questions for Hajj and Umrah agencies"
+        ],
+        [
+          "p",
+          "Pilgrim agencies carry more risk than most, because money arrives months before travel and costs are paid in more than one currency. Ask the vendor to show a group from booking to return: each pilgrim's file and documents, room sharing, every instalment received, supplier payments for hotels and transport, and the final profit for the group. If any step needs a spreadsheet, the system will not save your team time in season."
+        ],
+        [
+          "ul",
+          [
+            "Can we see each pilgrim's payments and balance at a glance?",
+            "Can one group carry hotel, transport and visa costs from different suppliers?",
+            "What happens to the accounts when a pilgrim cancels after paying?",
+            "Can we see profit per group after all costs?"
+          ]
+        ],
+        [
+          "h2",
+          "Do you need GDS integration from day one?"
+        ],
+        [
+          "p",
+          "Not always. If you issue a small number of tickets, or buy from a consolidator, you can record those tickets in your software and add a direct connection later. GDS integration makes sense when retyping PNR details takes hours each day, or when you want customers and agents to search live fares."
+        ],
+        [
+          "p",
+          "Ask who holds the GDS contract, what the connection costs and what happens if you change software. In TravelSuite ERP, GDS API integration is part of the Enterprise plan and is available as an add-on for Business."
+        ],
+        [
+          "read",
+          "How to connect to a GDS: a step-by-step guide for travel agencies",
+          "/blog/connect-to-gds-travel-agency"
+        ],
+        [
+          "h2",
+          "What about online payments?"
+        ],
+        [
+          "p",
+          "International customers expect to pay online, but each payment service decides which countries it accepts businesses from. At the time of writing, Bangladesh is not on Stripe's list of supported countries, and access to PayPal and Wise is limited for businesses registered here. Check your own eligibility first, because software cannot open an account for you."
+        ],
+        [
+          "p",
+          "In TravelSuite ERP, online card gateways are not built in yet, so ask the team about the options for your country. For customers at your counter, staff record cash, bank transfer and cheque payments against the invoice, and the invoice shows what is paid and what is still due."
+        ],
+        [
+          "h2",
+          "How to choose travel agency software in seven steps"
+        ],
+        [
+          "ol",
+          [
+            [
+              "Write down your five worst daily problems.",
+              "These are your real requirements."
+            ],
+            [
+              "List your services and branches.",
+              "Include those you plan to add next year."
+            ],
+            [
+              "Shortlist three vendors.",
+              "More than three wastes your team's time."
+            ],
+            [
+              "Send each one the same booking.",
+              "Use a real ticket or Umrah package with a part payment and a refund."
+            ],
+            [
+              "Watch the accounts.",
+              "Ask to see the invoice, supplier due and profit after the refund."
+            ],
+            [
+              "Call one customer.",
+              "Choose an agency of your size, and ask what went wrong as well as what works."
+            ],
+            [
+              "Get the terms in writing.",
+              "Include price, updates, support hours, data export and the go-live date."
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-software-bangladesh-steps.jpg",
+          "Seven steps to choose travel agency software in Bangladesh",
+          "Same booking, same questions, for every vendor."
+        ],
+        [
+          "h3",
+          "Prepare these before the demo"
+        ],
+        [
+          "table",
+          [
+            "Bring",
+            "Why"
+          ],
+          [
+            [
+              "One recent ticket with a reissue",
+              "Shows how changes and penalties are recorded"
+            ],
+            [
+              "One visa file",
+              "Shows document checklists and stages"
+            ],
+            [
+              "One Umrah or tour package",
+              "Shows costing, instalments and profit"
+            ],
+            [
+              "Your list of branches and users",
+              "Decides the plan and the real price"
+            ],
+            [
+              "Your current customer list",
+              "Lets the vendor explain data import"
+            ]
+          ]
+        ],
+        [
+          "h3",
+          "Questions to ask in the demo"
+        ],
+        [
+          "ul",
+          [
+            "Can our invoice show our registration number and the price breakdown?",
+            "Can one sale include a ticket, a visa and a hotel?",
+            "What does the ledger show after a refund with an airline penalty?",
+            "Can we export all our customers, invoices and balances ourselves?",
+            "Who answers when the system stops on a Friday evening, and in which language?",
+            "Which features are live today, and which are planned?"
+          ]
+        ],
+        [
+          "h2",
+          "Red flags when you compare vendors"
+        ],
+        [
+          "ul",
+          [
+            "The vendor avoids showing a refund.",
+            "Reports exist only as screenshots.",
+            "Your data cannot be exported.",
+            "The price changes each time you ask about a feature.",
+            "One shared login is suggested for the whole office."
+          ]
+        ],
+        [
+          "p",
+          "Any one of these can be explained. Two or more in the same demo usually mean the system will cost your team time every day."
+        ],
+        [
+          "h2",
+          "Moving from Excel without stopping work"
+        ],
+        [
+          "p",
+          "Pick a quiet week and a clear cut-off date. Bring across active customers, agents and suppliers, then only the open balances. Leave old history in your files."
+        ],
+        [
+          "p",
+          "Run your first full month with your accountant beside you. Agree one rule from the first day: if a sale is not in the system, it is not a sale."
+        ],
+        [
+          "h3",
+          "Train the team in short sessions"
+        ],
+        [
+          "p",
+          "Counter staff learn fastest when training uses their own daily tasks. Plan three short sessions in the first week: creating a sale and invoice, recording payments and refunds, and finding a customer's history. Name one person as the in-house expert who answers questions and collects problems for the vendor."
+        ],
+        [
+          "h3",
+          "Reports to check every week"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Sales by service:",
+              "tickets, visas, packages and hotels."
+            ],
+            [
+              "Customer and agent dues:",
+              "who owes what, and what is overdue."
+            ],
+            [
+              "Supplier dues:",
+              "what you must pay this week."
+            ],
+            [
+              "Refunds and reissues:",
+              "how many, and what they cost."
+            ],
+            [
+              "Profit for the period:",
+              "income, costs and margin."
+            ]
+          ]
+        ],
+        [
+          "read",
+          "Travel agency accounting software: what it should do and how to choose",
+          "/blog/travel-agency-accounting-software"
+        ],
+        [
+          "h2",
+          "Data security and who owns your records"
+        ],
+        [
+          "p",
+          "Your customer list, passport copies and ledgers are among the most valuable things your agency owns. Before you sign, ask where the data is stored, who can access it and how backups are made. Give each staff member their own login, limit who can change prices and issue refunds, and remove access on the day someone leaves."
+        ],
+        [
+          "p",
+          "Ownership matters as much as security. You should be able to export customers, invoices, payments and balances at any time, in a format another system can read. A vendor that cannot show this in a demo is asking you to depend on them for good."
+        ],
+        [
+          "h3",
+          "Words you will hear in demos"
+        ],
+        [
+          "ul",
+          [
+            [
+              "GDS:",
+              "a global distribution system such as Amadeus, Sabre or Travelport, used to search and issue airline tickets."
+            ],
+            [
+              "PNR:",
+              "the booking record created in an airline or GDS system."
+            ],
+            [
+              "BSP:",
+              "the IATA settlement system through which accredited agencies pay airlines."
+            ],
+            [
+              "Reissue:",
+              "a changed ticket, often with a fare difference or penalty."
+            ],
+            [
+              "Ledger:",
+              "the running record of what a customer, agent or supplier owes or is owed."
+            ],
+            [
+              "Go-live:",
+              "the day your team starts working in the new system."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "We make TravelSuite ERP, so judge this section as you would any vendor's claims. It keeps flights, hotels, visas, tours, Hajj and Umrah, CRM and accounts in one database. Our team has an office in Bangladesh and the website and support are available in Bangla and English."
+        ],
+        [
+          "lp",
+          "It suits",
+          "agencies that sell several services, run more than one branch or want a website connected to their back office."
+        ],
+        [
+          "lp",
+          "It may not suit",
+          "a very small agency that needs only a cash book, or one that needs direct GDS integration on a small budget. GDS integration is part of the Enterprise plan and an add-on for Business."
+        ],
+        [
+          "p",
+          "Most agencies go live in 7 to 14 days, including data import and staff training."
+        ],
+        [
+          "cta",
+          "Want to test it with your own booking?",
+          "Book a free demo and bring one ticket, one visa file or one Umrah package. We will run it through TravelSuite ERP with you."
+        ],
+        [
+          "sources",
+          [
+            [
+              "The Business Standard: ministry briefing on the 2026 ordinance",
+              "https://www.tbsnews.net/bangladesh/civil-aviation-ministry-clarifies-new-travel-agency-ordinance-amid-industry-concerns"
+            ],
+            [
+              "BSS: online licence and renewal portal",
+              "https://b.bssnews.net/news/322045"
+            ],
+            [
+              "Bangladesh Hajj Management Portal",
+              "https://www.hajj.gov.bd/prp"
+            ]
+          ]
+        ],
+        [
+          "links",
+          [
+            [
+              "Flight booking",
+              "/features/flights"
+            ],
+            [
+              "Visa processing",
+              "/features/visa"
+            ],
+            [
+              "Hajj & Umrah",
+              "/features/hajj"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "Travel agencies",
+              "/solutions/travel-agencies"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The right software makes daily work faster and your records ready for any report you are asked for. Book a free demo of TravelSuite ERP and test it with a real booking from your office."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Choose software that links every ticket, visa and package to its payment and supplier cost",
+          "Agency name, registration number and actual price on tickets matter more under the 2026 ordinance",
+          "Compare the three-year cost, not the first invoice",
+          "Check which online payment services your business can open before planning online sales",
+          "Test every vendor with one real booking from your office"
+        ],
+        "faqs": [
+          [
+            "What is the best travel agency software in Bangladesh?",
+            "The best system is the one that handles your main service and your accounts together. A ticketing counter, a visa office and a Hajj operator need different strengths. Shortlist three vendors, give each the same real booking with a part payment and a refund, and compare how clearly each one shows the invoice, the dues and the profit."
+          ],
+          [
+            "How much does travel agency software cost in Bangladesh?",
+            "It depends on whether you pay a subscription, a one-time licence or a custom development fee. Compare the total for three years, including users, branches, connections and support. TravelSuite ERP is sold as a one-time licence starting at $599 for the Starter plan, excluding supplier fees and VAT."
+          ],
+          [
+            "Can a small agency use travel software without IATA accreditation?",
+            "Yes. Software for invoicing, customers, visas and accounts does not depend on accreditation. What you can ticket directly, and from whom you may buy tickets, depends on your supplier agreements and current government rules, so check both before you plan direct ticketing."
+          ],
+          [
+            "Can the software manage Hajj and Umrah as well as air tickets?",
+            "Some systems can. Check that pilgrim files, room sharing, instalments and group costs are included, and test them with one past group. In TravelSuite ERP, all booking modules, including Hajj and Umrah, come with accounting from the Growth plan."
+          ],
+          [
+            "Is Bangla support important?",
+            "Yes, for most teams. Counter staff learn faster and report problems more clearly in their own language. Ask to speak with the support team before you buy, and check which language the screens your staff use every day are available in."
+          ],
+          [
+            "Do we need GDS integration from the start?",
+            "Not always. Agencies that issue few tickets or buy from a consolidator can record tickets in the software and add a direct connection later. A GDS link pays off when retyping PNR details takes hours each day. In TravelSuite ERP it is part of the Enterprise plan and an add-on for Business."
+          ]
+        ]
+      },
+      "read": 15
+    },
+    {
+      "slug": "phptravels-vs-travelopro-vs-travelsuite-erp",
+      "cat": "Guides",
+      "icon": "i-layers",
+      "color": "#4b2a7b",
+      "cover": "/assets/img/blog/phptravels-vs-travelopro-vs-travelsuite-erp-guide.jpg",
+      "date": "25 December 2026",
+      "title": "PHPTRAVELS vs Travelopro vs TravelSuite ERP: 7 travel platforms compared",
+      "seoTitle": "PHPTRAVELS vs Travelopro vs TravelSuite ERP Compared",
+      "metaDescription": "Compare PHPTRAVELS, Travelopro, Traveltek, Technoheaven, Lemax, TRAACS and TravelSuite ERP on price, GDS, accounting, B2B and Umrah features.",
+      "excerpt": "Seven travel platforms compared on price, GDS, B2B, accounting and Umrah, from their public pages, with an honest note on where each one fits best.",
+      "tags": [
+        "PHPTRAVELS Alternative",
+        "Travelopro",
+        "Travel Software Comparison",
+        "Travel Agency Software",
+        "Travel ERP",
+        "B2B Travel Portal"
+      ],
+      "body": [
+        [
+          "p",
+          "No single travel platform is best for every agency. PHPTRAVELS suits agencies that want to host and own the source code, Travelopro suits custom booking portals, and TravelSuite ERP suits agencies that want bookings and back office together at a published one-time price. Traveltek, Technoheaven, Lemax and TRAACS each lead in a narrower area."
+        ],
+        [
+          "lp",
+          "Who wrote this.",
+          "We make TravelSuite ERP, so we have an interest in the result. We used each company's public pages, checked on 25 December 2026, and say where our own product is the weaker choice. Features and prices change, so confirm them with each vendor."
+        ],
+        [
+          "h2",
+          "The short answer: which travel platform fits which agency"
+        ],
+        [
+          "table",
+          [
+            "If you need",
+            "Look first at"
+          ],
+          [
+            [
+              "Source code on your own server",
+              "PHPTRAVELS"
+            ],
+            [
+              "A custom B2B or B2C booking portal",
+              "Travelopro"
+            ],
+            [
+              "Cruise sales and dynamic packaging",
+              "Traveltek"
+            ],
+            [
+              "UAE and Gulf distribution with many suppliers",
+              "Technoheaven"
+            ],
+            [
+              "Multi-day tours at a mid to large operator",
+              "Lemax"
+            ],
+            [
+              "Deep ticketing accounts and BSP reconciliation",
+              "TRAACS"
+            ],
+            [
+              "Booking, CRM, accounts and HR at a published one-time price",
+              "TravelSuite ERP"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/phptravels-vs-travelopro-vs-travelsuite-erp-fit.jpg",
+          "Which travel platform fits which agency: PHPTRAVELS, Travelopro, TravelSuite ERP and specialist platforms",
+          "Start from your main problem, not from the longest feature list."
+        ],
+        [
+          "h2",
+          "All seven travel platforms side by side"
+        ],
+        [
+          "table",
+          [
+            "Platform",
+            "Main strength",
+            "Pricing model",
+            "Public price"
+          ],
+          [
+            [
+              "PHPTRAVELS",
+              "Self-hosted booking platform with source code",
+              "One-time licence",
+              "By quote"
+            ],
+            [
+              "Travelopro",
+              "Booking engines and portal development",
+              "Packages by product mix",
+              "Not shown"
+            ],
+            [
+              "Traveltek",
+              "Cruise, packaging and agent booking",
+              "Contact sales",
+              "Not shown"
+            ],
+            [
+              "Technoheaven",
+              "Supplier connections and DMC tools",
+              "Contact sales",
+              "Not shown"
+            ],
+            [
+              "Lemax",
+              "Tour operations for mid to large companies",
+              "Annual subscription",
+              "From $10,000 a year on Software Advice"
+            ],
+            [
+              "TRAACS",
+              "Travel accounting and reconciliation",
+              "Enterprise and cloud editions",
+              "Not shown"
+            ],
+            [
+              "TravelSuite ERP",
+              "Booking and back office in one database",
+              "One-time licence",
+              "$599 to $1,499, Enterprise custom"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Based on public pages checked on 25 December 2026. Prices and plans change; confirm with each vendor."
+        ],
+        [
+          "h2",
+          "How the platforms compare on GDS, B2B, accounting and Umrah"
+        ],
+        [
+          "p",
+          "The table shows what each vendor states publicly. Ask means we did not find a clear statement on the pages we checked. It does not mean the feature is missing."
+        ],
+        [
+          "table",
+          [
+            "Platform",
+            "GDS",
+            "B2B agent portal",
+            "Accounting"
+          ],
+          [
+            [
+              "PHPTRAVELS",
+              "Yes",
+              "Enterprise plan",
+              "Reports and agent ledgers; ask about full ledgers"
+            ],
+            [
+              "Travelopro",
+              "Amadeus, Sabre, Galileo, Worldspan",
+              "Yes, with credit control",
+              "Basic accounting features listed"
+            ],
+            [
+              "Traveltek",
+              "Amadeus, Sabre, Travelport",
+              "Yes, for agents and operators",
+              "Mid-office tools; ask about ledgers"
+            ],
+            [
+              "Technoheaven",
+              "Amadeus, Sabre, Galileo",
+              "Yes",
+              "Yes, with UAE VAT"
+            ],
+            [
+              "Lemax",
+              "Ask about your provider",
+              "Yes, B2B booking engine",
+              "Finance automation; ask about ledgers"
+            ],
+            [
+              "TRAACS",
+              "Amadeus, Sabre, Galileo",
+              "Ask",
+              "Yes, its core product"
+            ],
+            [
+              "TravelSuite ERP",
+              "Enterprise, or add-on on Business",
+              "Business plan",
+              "Growth plan and above"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "For Hajj and Umrah, PHPTRAVELS describes a dedicated Umrah module and Technoheaven mentions pilgrim travel for the Middle East. TravelSuite ERP includes a Hajj and Umrah module with all booking modules from the Growth plan. For the others we found no clear public statement, so ask."
+        ],
+        [
+          "h2",
+          "1. PHPTRAVELS"
+        ],
+        [
+          "p",
+          "PHPTRAVELS is a booking platform you host yourself. Its pricing page says every plan includes the source code, a customer booking site and installation, under a one-time licence."
+        ],
+        [
+          "lp",
+          "Strong points:",
+          "ownership, more than 15 supplier integrations and a detailed Umrah module with rooming, visa stages and sub-agent access."
+        ],
+        [
+          "lp",
+          "Check before buying:",
+          "the B2B portal, unlimited currencies, lifetime updates and the right to change the code are listed only for Enterprise. You also need a server and someone to look after it."
+        ],
+        [
+          "lp",
+          "Best for:",
+          "agencies with technical help that want control of their platform."
+        ],
+        [
+          "h2",
+          "2. Travelopro"
+        ],
+        [
+          "p",
+          "Travelopro builds B2B and B2C travel portals. Its packages grow by product, from hotels only to hotels, flights, holidays and cars, with a custom Enterprise option."
+        ],
+        [
+          "lp",
+          "Strong points:",
+          "GDS and consolidator connections, sub-agent credit control and custom development."
+        ],
+        [
+          "lp",
+          "Check before buying:",
+          "several items are marked optional with extra pricing. Ask for a full written quote and a live customer site."
+        ],
+        [
+          "lp",
+          "Best for:",
+          "companies that want a booking portal built around their own requirements."
+        ],
+        [
+          "h2",
+          "3. Traveltek"
+        ],
+        [
+          "p",
+          "Traveltek, based in Glasgow, has worked in travel technology for more than 20 years. Its iSell product lets agents search and book flights, hotels, cruises and tours in one place."
+        ],
+        [
+          "lp",
+          "Strong points:",
+          "a cruise API covering more than 30 suppliers, over 100 supplier integrations, dynamic packaging and a quote builder."
+        ],
+        [
+          "lp",
+          "Check before buying:",
+          "how it connects to your accounting system, and whether you will use the cruise content you pay for."
+        ],
+        [
+          "lp",
+          "Best for:",
+          "cruise sellers and established agencies or operators."
+        ],
+        [
+          "h2",
+          "4. Technoheaven"
+        ],
+        [
+          "p",
+          "Technoheaven has offices in Dubai and India and focuses on suppliers, distribution and destination management companies."
+        ],
+        [
+          "lp",
+          "Strong points:",
+          "large hotel and activity connections, hotel contracting, Arabic and English, AED invoicing and UAE VAT support."
+        ],
+        [
+          "lp",
+          "Check before buying:",
+          "implementation time, the cost of each supplier connection and which modules your quote includes."
+        ],
+        [
+          "lp",
+          "Best for:",
+          "UAE and Gulf OTAs, wholesalers and DMCs."
+        ],
+        [
+          "h2",
+          "5. Lemax"
+        ],
+        [
+          "p",
+          "Lemax describes itself as software for mid to large tour operators and DMCs. It covers the work from building a tour to selling and operating it."
+        ],
+        [
+          "lp",
+          "Strong points:",
+          "multi-day tours, departures, seat tracking, supplier costs and profit per tour."
+        ],
+        [
+          "lp",
+          "Check before buying:",
+          "the budget. Software Advice lists a starting price of $10,000 a year, so a small retail agency may find it too much."
+        ],
+        [
+          "lp",
+          "Best for:",
+          "established operators with complex group tours."
+        ],
+        [
+          "h2",
+          "6. TRAACS"
+        ],
+        [
+          "p",
+          "TRAACS, from Nucore Software Solutions, is a back-office system first. It handles billing, ledgers, receivables, payables and reconciliation for travel agents."
+        ],
+        [
+          "lp",
+          "Strong points:",
+          "BSP, supplier, card and bank reconciliation, more than 200 reports and Amadeus, Galileo and Sabre support. It also promotes e-invoicing for Saudi Arabia."
+        ],
+        [
+          "lp",
+          "Check before buying:",
+          "whether you also need a booking website, CRM or package builder from another vendor."
+        ],
+        [
+          "lp",
+          "Best for:",
+          "ticketing agencies and travel management companies with an accounts team."
+        ],
+        [
+          "read",
+          "BSP reconciliation for travel agencies: a step-by-step guide",
+          "/blog/bsp-reconciliation-travel-agency"
+        ],
+        [
+          "h2",
+          "7. TravelSuite ERP"
+        ],
+        [
+          "p",
+          "TravelSuite ERP combines flights, hotels, visas, tours, transport and Hajj and Umrah with CRM, accounts, HR and an agency website. Staff record cash, bank transfer and cheque payments against each invoice; online card gateways are not built in yet, so ask about the options for your country."
+        ],
+        [
+          "lp",
+          "Strong points:",
+          "published one-time prices, free installation and lifetime updates on every plan, a shared inbox for WhatsApp, Messenger and Instagram, and go-live in 7 to 14 days for most agencies."
+        ],
+        [
+          "lp",
+          "Where it is weaker:",
+          "these are the points to weigh honestly against the others."
+        ],
+        [
+          "ul",
+          [
+            "It has fewer public reviews than older platforms.",
+            "GDS integration is not included in Starter or Growth.",
+            "E-invoicing for eight countries is being added on the Business plan, so confirm the date for yours.",
+            "Source code comes only with Enterprise, while PHPTRAVELS includes it in every plan.",
+            "It has no specialist cruise product like Traveltek's."
+          ]
+        ],
+        [
+          "lp",
+          "Best for:",
+          "small and mid-sized agencies, pilgrim operators and B2B sellers that want one system."
+        ],
+        [
+          "cta",
+          "Comparing these platforms for your agency?",
+          "Book a free demo and give us the same test booking you give the others. We will show the invoice, the agent commission and the profit after a refund."
+        ],
+        [
+          "h2",
+          "PHPTRAVELS vs TravelSuite ERP"
+        ],
+        [
+          "p",
+          "Both use a one-time licence, so the real difference is what you want to own and run."
+        ],
+        [
+          "table",
+          [
+            "Question",
+            "PHPTRAVELS",
+            "TravelSuite ERP"
+          ],
+          [
+            [
+              "Published price",
+              "By quote",
+              "$599, $799 and $1,499"
+            ],
+            [
+              "Source code",
+              "Every plan",
+              "Enterprise"
+            ],
+            [
+              "Hosting",
+              "Your own server",
+              "Our team installs it and maintains backups and SSL"
+            ],
+            [
+              "Lifetime updates",
+              "Enterprise",
+              "Every plan"
+            ],
+            [
+              "B2B agents",
+              "Enterprise",
+              "Business"
+            ],
+            [
+              "HR and help desk",
+              "Ask",
+              "Business"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Choose PHPTRAVELS if your developers will change the platform. Choose TravelSuite ERP if your main problem is running the office behind the bookings: invoices, dues, supplier payments, staff and customer follow-up."
+        ],
+        [
+          "h2",
+          "Travelopro vs TravelSuite ERP"
+        ],
+        [
+          "p",
+          "Travelopro is closer to a development partner, while TravelSuite ERP is a ready product with fixed plans. Travelopro fits when your portal needs unusual supplier logic. TravelSuite ERP fits when you want accounts, CRM and staff management working in weeks."
+        ],
+        [
+          "table",
+          [
+            "Question",
+            "Travelopro",
+            "TravelSuite ERP"
+          ],
+          [
+            [
+              "Approach",
+              "Portal built to your requirements",
+              "Ready product with fixed plans"
+            ],
+            [
+              "Price",
+              "Quote by package and options",
+              "Published one-time prices"
+            ],
+            [
+              "Back office",
+              "Basic accounting features listed",
+              "Finance and accounting from Growth"
+            ],
+            [
+              "Time to start",
+              "Depends on the project",
+              "7 to 14 days for most agencies"
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "What to compare beyond the feature list"
+        ],
+        [
+          "p",
+          "Two platforms can tick the same boxes and still feel very different after six months. These five areas decide that, and none of them shows up on a features page."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Total cost over three years:",
+              "licence or subscription, hosting, connections, users, branches and support."
+            ],
+            [
+              "Who runs the server:",
+              "you, the vendor or a third party, and who is called when it stops."
+            ],
+            [
+              "How changes are made:",
+              "your own developers, paid custom work or the vendor's product updates."
+            ],
+            [
+              "Data export:",
+              "whether you can take customers, bookings and balances with you."
+            ],
+            [
+              "Support:",
+              "hours, language, response time and whether you talk to the people who build the product."
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/phptravels-vs-travelopro-vs-travelsuite-erp-beyond.jpg",
+          "What to compare beyond features when choosing a travel platform",
+          "The costs and risks that do not appear on a features page."
+        ],
+        [
+          "h3",
+          "Hosting and ownership in practice"
+        ],
+        [
+          "p",
+          "Owning the source code gives control, but it also gives you the work. Someone must apply security updates, keep backups, renew certificates and fix the platform when a supplier changes its connection. If your agency has no developer, a managed product is usually cheaper in practice even when the licence costs more."
+        ],
+        [
+          "h3",
+          "Supplier connections and their running costs"
+        ],
+        [
+          "p",
+          "Most platforms connect to GDSs, consolidators and hotel suppliers, but each connection has its own contract and fees. The software vendor may charge to build or maintain the link, and the supplier charges under its own terms. Ask for both figures in writing before you compare platforms on price."
+        ],
+        [
+          "read",
+          "Flight booking API for travel agencies: GDS vs NDC vs LCC compared",
+          "/blog/flight-booking-api-travel-agency"
+        ],
+        [
+          "h2",
+          "How to make a fair choice"
+        ],
+        [
+          "ol",
+          [
+            [
+              "Pick three platforms",
+              "using the short answer table above."
+            ],
+            [
+              "Send the same booking",
+              "to each: a package with a deposit, an agent commission and a partial refund."
+            ],
+            [
+              "Ask for a three-year price",
+              "with users, hosting, connections and support."
+            ],
+            [
+              "Check the plan name",
+              "beside every feature you are shown."
+            ],
+            [
+              "Speak to a customer",
+              "in your country and of your size."
+            ],
+            [
+              "Confirm your exit.",
+              "Ask how you export customers, bookings and balances."
+            ]
+          ]
+        ],
+        [
+          "flow",
+          [
+            "Shortlist three",
+            "Same test booking",
+            "Three-year price",
+            "Customer call",
+            "Exit check"
+          ],
+          "Run every vendor through the same steps."
+        ],
+        [
+          "h3",
+          "A scoring sheet you can copy"
+        ],
+        [
+          "table",
+          [
+            "Area",
+            "Weight",
+            "What a high score means"
+          ],
+          [
+            [
+              "Daily bookings",
+              "25%",
+              "Staff finish a sale without leaving the system"
+            ],
+            [
+              "Accounts",
+              "25%",
+              "Invoice, dues and profit are right after a refund"
+            ],
+            [
+              "Cost over three years",
+              "20%",
+              "One written figure with nothing missing"
+            ],
+            [
+              "Support and training",
+              "15%",
+              "Clear answers in your language"
+            ],
+            [
+              "Exit and data",
+              "15%",
+              "You can export everything yourself"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example weights. Change them to match your agency's priorities."
+        ],
+        [
+          "read",
+          "Best travel agency software in 2027: how to pick the right one",
+          "/blog/best-travel-agency-software"
+        ],
+        [
+          "h2",
+          "Support, training and the first ninety days"
+        ],
+        [
+          "p",
+          "The first three months decide whether a new platform sticks. Staff are still learning, old habits pull them back to spreadsheets and small problems feel large. Ask every vendor the same questions about this period, because the answers differ more than the features do."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Training:",
+              "how many sessions are included, for which roles and in which language."
+            ],
+            [
+              "Response time:",
+              "how quickly a ticket is answered during your working hours, including weekends in peak season."
+            ],
+            [
+              "Named contact:",
+              "whether you have one person who knows your setup, or a general queue."
+            ],
+            [
+              "Change requests:",
+              "how small changes such as invoice layouts or report columns are handled and charged."
+            ],
+            [
+              "Health check:",
+              "whether the vendor reviews your use of the system after the first month."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Write the answers next to the price on your scoring sheet. A cheaper platform with slow support can cost more in lost staff hours than a dearer one with a team that answers the same day."
+        ],
+        [
+          "h2",
+          "Questions to ask each vendor"
+        ],
+        [
+          "p",
+          "Every platform on this list has a different weak spot, so the best questions differ by vendor. Use these as a starting point and ask for each answer in writing."
+        ],
+        [
+          "table",
+          [
+            "Vendor",
+            "Ask this"
+          ],
+          [
+            [
+              "PHPTRAVELS",
+              "Which features need Enterprise, and who maintains our server after installation?"
+            ],
+            [
+              "Travelopro",
+              "Which items in our quote are optional, and what does each cost?"
+            ],
+            [
+              "Traveltek",
+              "How do bookings reach our accounts, and do we pay for cruise content we will not sell?"
+            ],
+            [
+              "Technoheaven",
+              "How long does implementation take, and what does each supplier connection cost?"
+            ],
+            [
+              "Lemax",
+              "What is the full yearly price for our team size and modules?"
+            ],
+            [
+              "TRAACS",
+              "Which booking website or CRM do other customers use with it?"
+            ],
+            [
+              "TravelSuite ERP",
+              "Which features are on our plan, and when is e-invoicing live for our country?"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/phptravels-vs-travelopro-vs-travelsuite-erp-questions.jpg",
+          "Questions to ask each travel software vendor before you buy",
+          "Ask each vendor about its own weak spot, in writing."
+        ],
+        [
+          "h2",
+          "Regional fit: Bangladesh, the Gulf, Malaysia and the UK"
+        ],
+        [
+          "p",
+          "Where you operate changes the shortlist. Tax rules, languages, currencies and the services your customers buy are different in each market, so check local fit as carefully as features."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Bangladesh:",
+              "ticketing, visas and Hajj and Umrah together, BDT with USD and SAR costs, and support in Bangla."
+            ],
+            [
+              "Saudi Arabia and the Gulf:",
+              "Arabic screens and invoices, VAT, and e-invoicing rules such as ZATCA in Saudi Arabia."
+            ],
+            [
+              "Malaysia and Indonesia:",
+              "Umrah groups, instalment payments, local currency and the move to e-invoicing."
+            ],
+            [
+              "United Kingdom:",
+              "package travel rules, supplier contracts in several currencies and margin reporting."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Ask each vendor which customers it already serves in your country, and whether invoices, taxes and languages are configured for it today or planned. A platform built for one market can usually be adapted, but the work and the cost should be clear before you sign."
+        ],
+        [
+          "read",
+          "MyInvois e-invoicing for travel agencies: Malaysia guide for 2027",
+          "/blog/myinvois-e-invoicing-travel-agency"
+        ],
+        [
+          "h2",
+          "Switching from one platform to another"
+        ],
+        [
+          "p",
+          "Many agencies reading a comparison already use a system and are unhappy with it. Switching is easier than it looks if you plan the move in stages and keep the old system readable until the first month closes."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Export first:",
+              "customers, agents, suppliers and open balances, before you announce the change."
+            ],
+            [
+              "Choose a cut-off date:",
+              "new bookings go into the new system from that day."
+            ],
+            [
+              "Move only open items:",
+              "unpaid invoices, supplier dues and future departures."
+            ],
+            [
+              "Run one month side by side:",
+              "check that the totals match the old system."
+            ],
+            [
+              "Close the old account:",
+              "only after your accountant agrees the balances."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Ask the new vendor who does the import, what format they need and how long it takes. With TravelSuite ERP, our team handles installation and setup, and most agencies go live in 7 to 14 days."
+        ],
+        [
+          "h2",
+          "Which agencies should not choose TravelSuite ERP"
+        ],
+        [
+          "p",
+          "A fair comparison says where a product does not fit. If cruise is your main business, Traveltek's cruise content will serve you better. If you want to change the code yourself on every plan, PHPTRAVELS gives you that from the start. If you run large multi-day tour programmes with a big operations team, Lemax is built for that scale. If you need only a back office for a busy ticketing operation and already have a booking site, TRAACS is a focused choice."
+        ],
+        [
+          "p",
+          "TravelSuite ERP is the stronger fit when one system has to cover several services, branches and teams, and when a published price and a short setup matter more than custom development."
+        ],
+        [
+          "sources",
+          [
+            [
+              "PHPTRAVELS pricing",
+              "https://phptravels.com/pricing"
+            ],
+            [
+              "PHPTRAVELS Umrah module",
+              "https://phptravels.com/features/umrah"
+            ],
+            [
+              "Travelopro pricing",
+              "https://www.travelopro.com/pricing.php"
+            ],
+            [
+              "Traveltek",
+              "https://traveltek.com/"
+            ],
+            [
+              "Technoheaven travel agency software",
+              "https://www.technoheaven.com/en-ae/travel-agency-software.aspx"
+            ],
+            [
+              "Lemax",
+              "https://lemax.net/"
+            ],
+            [
+              "Software Advice: Lemax listing",
+              "https://www.softwareadvice.com/hotel-management/lemax-profile/"
+            ],
+            [
+              "TRAACS editions",
+              "https://www.traacs.in/?p=41"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Product names belong to their owners. We have no partnership with the other companies listed."
+        ],
+        [
+          "links",
+          [
+            [
+              "Flight booking",
+              "/features/flights"
+            ],
+            [
+              "Hajj & Umrah",
+              "/features/hajj"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "CRM",
+              "/features/crm"
+            ],
+            [
+              "B2B consolidators",
+              "/solutions/b2b-consolidators"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The best platform is the one that handles your real bookings and your accounts without extra spreadsheets. Book a free demo of TravelSuite ERP and test it with the same booking you give every other vendor."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Pick a platform by your main problem: code ownership, a custom portal or one back office",
+          "PHPTRAVELS includes source code; TravelSuite ERP includes managed hosting and lifetime updates",
+          "Most vendors hide prices; ask each for one written three-year figure",
+          "GDS and supplier fees are usually extra on every platform",
+          "Send every vendor the same test booking with a deposit, commission and refund"
+        ],
+        "faqs": [
+          [
+            "What is the best alternative to PHPTRAVELS?",
+            "It depends on why you are looking. For a built-in back office with published one-time prices and managed hosting, consider TravelSuite ERP. For a custom booking portal built around your supplier logic, look at Travelopro. For Gulf supplier distribution and DMC tools, look at Technoheaven. Test each with the same booking."
+          ],
+          [
+            "Which travel software has a one-time price?",
+            "PHPTRAVELS and TravelSuite ERP both state that they sell one-time licences. Hosting, supplier fees and some extras can still cost more, so ask each vendor for the full three-year figure with users, branches, connections and support included before you compare."
+          ],
+          [
+            "Which platform is best for travel agency accounting?",
+            "TRAACS is the accounting specialist in this list, with BSP and bank reconciliation at its core. TravelSuite ERP is a better fit if you want accounts connected to bookings, CRM, staff and a website in the same system, with finance and accounting from the Growth plan."
+          ],
+          [
+            "Which platform is best for Umrah operators?",
+            "PHPTRAVELS and TravelSuite ERP both describe dedicated Hajj and Umrah features. Test each with one real group, including rooms, instalments, supplier costs and a cancelled pilgrim, and check that the profit for the group is correct at the end."
+          ],
+          [
+            "Do these prices include GDS fees?",
+            "Usually not. GDS companies and airlines charge under their own contracts. Ask each vendor what it charges to connect and maintain the link, and ask the GDS for its own fees. In TravelSuite ERP, GDS API integration is part of Enterprise and an add-on for Business."
+          ],
+          [
+            "Does TravelSuite ERP include source code?",
+            "Source code and custom development come with the Enterprise plan. Starter, Growth and Business are one-time licences that our team installs, updates and maintains, including backups and SSL, so agencies without developers can run the system without managing a server."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
+      "slug": "umrah-software-malaysia",
+      "cat": "Hajj & Umrah",
+      "icon": "i-kaaba",
+      "color": "#0f5c4a",
+      "cover": "/assets/img/blog/umrah-software-malaysia-guide.jpg",
+      "date": "25 December 2026",
+      "title": "Umrah software in Malaysia: what agencies should check before buying",
+      "seoTitle": "Umrah Software Malaysia: What to Check Before You Buy",
+      "metaDescription": "Buying Umrah software in Malaysia? Check jemaah files, rooming, instalments, MyInvois rules and ringgit profit with this practical demo script.",
+      "excerpt": "Jemaah files, rooming, instalments, MyInvois rules and ringgit profit: what Malaysian Umrah agencies should test before they buy, with a demo script.",
+      "tags": [
+        "Umrah Software Malaysia",
+        "Umrah Agency",
+        "MyInvois",
+        "Jemaah Management",
+        "Hajj and Umrah Software",
+        "Malaysia"
+      ],
+      "body": [
+        [
+          "p",
+          "Umrah software for a Malaysian agency must do more than build packages. It should protect each jemaah's payment record, produce rooming and flight lists without retyping, and fit the MyInvois rules for packages that include flights. This guide shows what to check before you buy."
+        ],
+        [
+          "p",
+          "It is written for owners and managers of Umrah agencies in Malaysia, from small family-run offices to operators with sub-agents across several states. Use it to prepare a shortlist, run a fair demo and plan the switch without disturbing your next departure."
+        ],
+        [
+          "h2",
+          "Why Malaysian Umrah agencies need better records"
+        ],
+        [
+          "p",
+          "Regulators and customers are both asking harder questions. In January 2026, Bernama reported that the Ministry of Tourism, Arts and Culture (MOTAC) had ordered agencies offering Umrah packages to secure a bank guarantee. The order followed the stranding of 36 pilgrims in Madinah."
+        ],
+        [
+          "p",
+          "MOTAC also asks the public to check an agency's licence before paying. Agencies seeking the special Umrah licence must first complete the Umrah management course, known as KPPU."
+        ],
+        [
+          "p",
+          "Software does not give you a licence or a guarantee. It helps you show, quickly and clearly, who paid, what was promised and what has been booked."
+        ],
+        [
+          "note",
+          "General information, not legal advice. Check current requirements with MOTAC."
+        ],
+        [
+          "h3",
+          "What families now ask before they pay"
+        ],
+        [
+          "ul",
+          [
+            "Is the agency licensed, and can I see the licence number?",
+            "What exactly is included in the package, and which hotels are booked?",
+            "How much have I paid so far, and what is the balance?",
+            "What happens to my money if I cancel, or if the trip changes?"
+          ]
+        ],
+        [
+          "p",
+          "An agency that answers these in one minute, from one screen, earns trust. An agency that has to check three spreadsheets and a chat history loses it."
+        ],
+        [
+          "h2",
+          "What should Umrah software manage?"
+        ],
+        [
+          "p",
+          "List the work your team repeats for every group. A good Umrah system covers each area below, and you should test each one with a real example."
+        ],
+        [
+          "table",
+          [
+            "Area",
+            "What to look for",
+            "Test it by asking"
+          ],
+          [
+            [
+              "Jemaah file",
+              "Passport, photo, family link, visa status",
+              "Show me every incomplete file for this group"
+            ],
+            [
+              "Package",
+              "Flights, Makkah and Madinah hotels, transport, ziyarah",
+              "Change one hotel rate and show the new margin"
+            ],
+            [
+              "Rooming",
+              "Double, triple and quad sharing",
+              "Move one family to another room"
+            ],
+            [
+              "Payments",
+              "Deposit, instalments, balance and receipts",
+              "Show who is overdue today"
+            ],
+            [
+              "Group lists",
+              "Flight manifest and rooming list",
+              "Export both lists now"
+            ],
+            [
+              "Sub-agents",
+              "Own login, commission and balance",
+              "Register a jemaah as an agent"
+            ],
+            [
+              "Accounts",
+              "Cost and profit per group",
+              "Show the profit after one cancellation"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/umrah-software-malaysia-checklist.jpg",
+          "What Umrah software should manage for a Malaysian agency: files, packages, rooming, payments and profit",
+          "Test each area with a real past group."
+        ],
+        [
+          "read",
+          "Hajj and Umrah software: what to look for before you buy",
+          "/blog/hajj-umrah-software"
+        ],
+        [
+          "h2",
+          "Four kinds of Umrah software, compared"
+        ],
+        [
+          "p",
+          "Agencies usually choose between four routes. Each can work, but they suit different sizes and stages, and the cost of each shows up in different places."
+        ],
+        [
+          "table",
+          [
+            "Route",
+            "Works well when",
+            "Where it breaks"
+          ],
+          [
+            [
+              "Spreadsheets and chat",
+              "A few small groups a year",
+              "Balances, rooming changes and staff turnover"
+            ],
+            [
+              "General accounting software",
+              "Accounts are the main worry",
+              "No jemaah files, rooms or group lists"
+            ],
+            [
+              "Umrah or travel software",
+              "Several groups and sub-agents",
+              "Check e-invoicing and local language support"
+            ],
+            [
+              "Custom development",
+              "Very specific processes",
+              "Cost, timeline and dependence on one developer"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Most growing agencies move from spreadsheets to a travel system that includes accounts, because the problems they feel first are payments, balances and rooming changes. Custom development makes sense only when you have processes no ready product can cover and a budget to maintain the code."
+        ],
+        [
+          "h2",
+          "MyInvois: the Umrah software check many buyers miss"
+        ],
+        [
+          "p",
+          "Umrah sales have their own e-invoicing traps, because one package can involve a deposit, several instalments, a change and a refund."
+        ],
+        [
+          "p",
+          "LHDN's current guidance exempts most businesses with annual turnover below RM3 million, although some related companies are not exempt. If your agency is above the threshold, these points from LHDN's tourism FAQ matter."
+        ],
+        [
+          "table",
+          [
+            "Situation",
+            "What it means"
+          ],
+          [
+            [
+              "Package includes a flight",
+              "Issue an individual e-invoice to the customer"
+            ],
+            [
+              "Refundable deposit",
+              "No e-invoice when you collect it"
+            ],
+            [
+              "Non-refundable deposit",
+              "E-invoice when you collect it"
+            ],
+            [
+              "Error found within 72 hours of validation",
+              "The e-invoice can be cancelled"
+            ],
+            [
+              "Change after 72 hours",
+              "Use a credit, debit or refund note"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "So ask the vendor to show how the system marks a deposit as refundable or non-refundable. If it cannot, your accounts team will track that by hand."
+        ],
+        [
+          "p",
+          "Our MyInvois guide for travel agencies explains the phases, exemptions and the end of the relaxation period on 31 December 2027. Rules have changed several times, so confirm them with LHDN or your tax adviser."
+        ],
+        [
+          "note",
+          "General information, not tax advice. Confirm how the rules apply to your agency with LHDN or a tax adviser."
+        ],
+        [
+          "read",
+          "MyInvois e-invoicing for travel agencies: Malaysia guide for 2027",
+          "/blog/myinvois-e-invoicing-travel-agency"
+        ],
+        [
+          "h2",
+          "Ringgit prices, riyal costs"
+        ],
+        [
+          "p",
+          "You sell in ringgit, but many costs arrive in Saudi riyal or US dollars. A small currency move or a late hotel change can remove much of the margin on a full group."
+        ],
+        [
+          "p",
+          "Ask the vendor to show these three figures for any group."
+        ],
+        [
+          "ul",
+          [
+            "The exchange rate used when the package was priced.",
+            "The rate when each supplier was paid.",
+            "The difference in the group's final profit."
+          ]
+        ],
+        [
+          "p",
+          "Here is a simple example with made-up figures for a group of 40."
+        ],
+        [
+          "table",
+          [
+            "Item",
+            "Planned",
+            "Actual"
+          ],
+          [
+            [
+              "Income",
+              "RM360,000",
+              "RM360,000"
+            ],
+            [
+              "Flights",
+              "RM140,000",
+              "RM140,000"
+            ],
+            [
+              "Hotels in Makkah and Madinah",
+              "RM130,000",
+              "RM136,500"
+            ],
+            [
+              "Transport, visa and services",
+              "RM54,000",
+              "RM55,500"
+            ],
+            [
+              "Profit",
+              "RM36,000",
+              "RM28,000"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data."
+        ],
+        [
+          "p",
+          "The group still made money, but RM8,000 less than planned. You want to see that before pricing the next departure, not at the end of the year."
+        ],
+        [
+          "image",
+          "/assets/img/blog/umrah-software-malaysia-profit.jpg",
+          "Example Umrah group profit in ringgit: planned versus actual after hotel and transport costs rose",
+          "Example data: planned versus actual profit for one group."
+        ],
+        [
+          "h2",
+          "Instalments and trust"
+        ],
+        [
+          "p",
+          "Families may pay for months before they fly. Each payment should create a receipt and update the balance at once."
+        ],
+        [
+          "p",
+          "Look for reminders before each due date, a clear cancellation record and a statement you can send when a customer asks. The statement should show the package, amount paid, balance and refund terms."
+        ],
+        [
+          "p",
+          "Ask each vendor which payment methods its system records and whether online payment is built in. In TravelSuite ERP, staff record cash, bank transfer and cheque payments against the invoice, and online card gateways are not built in yet, so ask our team about the options for Malaysia."
+        ],
+        [
+          "cta",
+          "Still tracking instalments in a spreadsheet?",
+          "Book a free demo and bring one past group. We will show each jemaah's payments, balance and the group's profit in one place."
+        ],
+        [
+          "h2",
+          "Cancellations, changes and refunds"
+        ],
+        [
+          "p",
+          "Cancellations are where Umrah records most often go wrong. A jemaah cancels after paying three instalments, the hotel keeps part of the deposit, the airline charges a penalty and the family expects a clear answer about what comes back to them."
+        ],
+        [
+          "p",
+          "Good software records each step against the jemaah's file: the cancellation date, the supplier charges, the amount refunded and the payment method. The group's profit then updates by itself, and the accounts show the refund linked to the original payment."
+        ],
+        [
+          "table",
+          [
+            "Step",
+            "What the record should show"
+          ],
+          [
+            [
+              "Cancellation request",
+              "Date, reason and who approved it"
+            ],
+            [
+              "Supplier charges",
+              "What each hotel, airline or provider keeps"
+            ],
+            [
+              "Refund amount",
+              "Paid so far, less charges, as agreed in your terms"
+            ],
+            [
+              "Refund payment",
+              "Method, date and link to the original payment"
+            ],
+            [
+              "E-invoice follow-up",
+              "Credit or refund note where MyInvois applies"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Ask the vendor to cancel one jemaah from a past group during the demo. Watch whether the room is freed, the balance changes and the profit updates without anyone touching a spreadsheet."
+        ],
+        [
+          "h3",
+          "Questions to ask every vendor"
+        ],
+        [
+          "ul",
+          [
+            "Can we see each jemaah's payments, balance and documents on one screen?",
+            "How does the system mark a deposit as refundable or non-refundable?",
+            "Which screens are available in Malay today?",
+            "Can a group leader see the rooming list on a phone?",
+            "Can we export all jemaah, payments and balances ourselves?",
+            "Which features are live today, and which are planned?"
+          ]
+        ],
+        [
+          "h2",
+          "How agency software works with Nusuk"
+        ],
+        [
+          "p",
+          "Agency software does not replace official Saudi platforms. Nusuk is run under the Saudi Ministry of Hajj and Umrah, and visa and permit steps follow official channels."
+        ],
+        [
+          "p",
+          "Your software should keep passport data accurate and export clean lists, so your team is not correcting names at the last minute. Be careful with any vendor that promises to bypass an official step."
+        ],
+        [
+          "h2",
+          "Sub-agents and group leaders"
+        ],
+        [
+          "p",
+          "Many Malaysian agencies grow through sub-agents in other towns and through group leaders who bring families from their community. Both need clear records, or commission disputes start as soon as the group returns."
+        ],
+        [
+          "table",
+          [
+            "Need",
+            "What to check"
+          ],
+          [
+            [
+              "Sub-agent login",
+              "Agents register their own jemaah and see only their bookings"
+            ],
+            [
+              "Commission",
+              "Set per package or per agent, and shown before payout"
+            ],
+            [
+              "Balance",
+              "What each agent has collected and still owes you"
+            ],
+            [
+              "Group leader view",
+              "Rooming and contact lists for the leader's group only"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Ask the vendor to register a jemaah through a sub-agent, take a payment and then show the agent's commission and balance. If the numbers need a calculator, the system will not settle disputes for you."
+        ],
+        [
+          "read",
+          "B2B travel agent commission: tracking sales from booking to payout",
+          "/blog/b2b-agent-commission-payouts"
+        ],
+        [
+          "h2",
+          "Language and daily use"
+        ],
+        [
+          "p",
+          "Your office staff, mutawif and sub-agents may prefer different languages. Ask to see the screens your team will use every day in Malay and English, not only the public website."
+        ],
+        [
+          "p",
+          "Also test on a phone. A group leader in Madinah needs the rooming list and contact numbers without opening a laptop."
+        ],
+        [
+          "h3",
+          "Messages to jemaah"
+        ],
+        [
+          "p",
+          "Most families ask questions on WhatsApp. A shared team inbox keeps those conversations linked to the customer's file, so any staff member can see what was promised. Use short, clear templates for the messages you send most often."
+        ],
+        [
+          "quote",
+          "Assalamualaikum. Your next instalment for the March Umrah package is due on 15 February. Your balance after this payment will be shown on your statement. Reply here if you have any questions."
+        ],
+        [
+          "note",
+          "Example message. Dates and package names are placeholders."
+        ],
+        [
+          "h2",
+          "A 45-minute Umrah software demo script"
+        ],
+        [
+          "p",
+          "Give every vendor the same task, using a past group with private details removed."
+        ],
+        [
+          "ol",
+          [
+            "Build a 12-day package with two hotels and return flights.",
+            "Register a family of four in one quad room.",
+            "Take a non-refundable deposit and set three instalments.",
+            "Add a sub-agent with commission.",
+            "Change the Makkah hotel after two payments.",
+            "Cancel one jemaah and record a partial refund.",
+            "Export the manifest and rooming list.",
+            "Show the group's profit in ringgit."
+          ]
+        ],
+        [
+          "p",
+          "Count how many times the vendor leaves the system or says a feature is coming. Those are the gaps your staff will fill."
+        ],
+        [
+          "image",
+          "/assets/img/blog/umrah-software-malaysia-demo.jpg",
+          "A 45-minute Umrah software demo script for Malaysian agencies",
+          "Same group, same eight steps, for every vendor."
+        ],
+        [
+          "h2",
+          "Scoring the vendors after the demo"
+        ],
+        [
+          "p",
+          "Score each vendor on the same sheet straight after its demo, while the details are fresh. Ask the staff who will use the system every day to score too, not only the owner."
+        ],
+        [
+          "table",
+          [
+            "Area",
+            "Weight",
+            "What a high score means"
+          ],
+          [
+            [
+              "Jemaah files and documents",
+              "20%",
+              "Missing items are visible for the whole group"
+            ],
+            [
+              "Payments and instalments",
+              "25%",
+              "Balances and overdue amounts are right at once"
+            ],
+            [
+              "Rooming and group lists",
+              "20%",
+              "Lists export cleanly with no retyping"
+            ],
+            [
+              "Accounts and profit",
+              "20%",
+              "Profit is correct after a change and a cancellation"
+            ],
+            [
+              "Support and language",
+              "15%",
+              "Clear answers in Malay or English"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example weights. Change them to match your agency."
+        ],
+        [
+          "h2",
+          "Before each departure: a group checklist"
+        ],
+        [
+          "p",
+          "Whatever system you choose, the week before a group flies should run from one list. Ask the vendor to show where each item lives in the software."
+        ],
+        [
+          "ul",
+          [
+            "Every passport checked against the booking name.",
+            "Visa status confirmed for every jemaah.",
+            "Final rooming list sent to each hotel.",
+            "Flight manifest checked with the airline.",
+            "Transport list shared with the provider in Saudi Arabia.",
+            "All balances paid, or approved exceptions noted.",
+            "Group leader has contacts and lists on a phone."
+          ]
+        ],
+        [
+          "h2",
+          "Season planning and package pricing"
+        ],
+        [
+          "p",
+          "Umrah demand rises around school holidays and Ramadan, and hotel rates near the Haram rise with it. Price each departure from current supplier rates, not last season's sheet, and keep a margin for currency and late changes."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Load supplier rates:",
+              "hotels, flights, transport and services, with the currency of each."
+            ],
+            [
+              "Build the package:",
+              "nights in Makkah and Madinah, room types and what is included."
+            ],
+            [
+              "Set the selling price:",
+              "per room type, with the margin you need after all costs."
+            ],
+            [
+              "Set payment terms:",
+              "deposit, instalment dates and cancellation rules."
+            ],
+            [
+              "Review before each departure:",
+              "compare actual costs with the plan and adjust the next price."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Software helps most at the last step. When costs post against the group as they are paid, you see the real margin while there is still time to change the next departure's price."
+        ],
+        [
+          "h3",
+          "Reports the owner should see every week"
+        ],
+        [
+          "ul",
+          [
+            [
+              "Collections:",
+              "instalments received this week and what is overdue."
+            ],
+            [
+              "Seats and rooms:",
+              "how full each departure is, by room type."
+            ],
+            [
+              "Supplier dues:",
+              "hotel and transport payments due in the next seven days."
+            ],
+            [
+              "Group profit:",
+              "planned and actual for groups that have returned."
+            ],
+            [
+              "Sub-agent balances:",
+              "what each agent has collected and owes."
+            ]
+          ]
+        ],
+        [
+          "read",
+          "How to digitize your Hajj & Umrah agency before the next season",
+          "/blog/digitize-hajj-umrah-agency"
+        ],
+        [
+          "h2",
+          "Protecting jemaah data"
+        ],
+        [
+          "p",
+          "An Umrah agency holds passports, photos, family links and payment records for every customer. Treat that data with care. Give each staff member their own login, limit who can export lists or change payments, and remove access on the day someone leaves."
+        ],
+        [
+          "p",
+          "Ask each vendor where data is stored, how backups are made and how you can export everything if you leave. Malaysia's Personal Data Protection Act applies to commercial use of personal data, so check your obligations with an adviser and make sure the software helps rather than hinders."
+        ],
+        [
+          "h2",
+          "When should you switch?"
+        ],
+        [
+          "p",
+          "Switch between busy periods, not a few weeks before a large departure. Move future groups first and finish groups already in progress in your old records if they leave soon."
+        ],
+        [
+          "table",
+          [
+            "Week",
+            "Work"
+          ],
+          [
+            [
+              "Week 1",
+              "Clean customer data, check passport details and list open balances"
+            ],
+            [
+              "Week 2",
+              "Set up packages, hotels, users and sub-agents"
+            ],
+            [
+              "Week 3",
+              "Run one test group and train staff"
+            ],
+            [
+              "Week 4",
+              "Take new bookings only in the new system"
+            ]
+          ]
+        ],
+        [
+          "flow",
+          [
+            "Clean data",
+            "Set up packages",
+            "Test one group",
+            "Train staff",
+            "Go live"
+          ],
+          "A four-week switch between seasons."
+        ],
+        [
+          "h2",
+          "Where TravelSuite ERP fits"
+        ],
+        [
+          "p",
+          "We make TravelSuite ERP, so test our claims the same way. The Hajj and Umrah module covers pilgrim files, packages, group and room allocation, visa and document status, instalments with due reminders, manifests and rooming lists, and profit by group. We have an office in Malaysia."
+        ],
+        [
+          "table",
+          [
+            "Need",
+            "Plan"
+          ],
+          [
+            [
+              "Hajj and Umrah module with accounting",
+              "Growth, $799 one-time"
+            ],
+            [
+              "Sub-agents with commission and payouts",
+              "Business, $1,499 one-time"
+            ],
+            [
+              "Direct GDS integration",
+              "Enterprise, or an add-on for Business"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Plans are priced in USD, exclude supplier fees and tax, and were checked on 25 December 2026. See the pricing page for current details."
+        ],
+        [
+          "lp",
+          "Know this before you buy.",
+          "E-invoicing for Malaysia, including MyInvois, is being added on the Business plan. Ask our team for the go-live date, and do not plan around it until you have that date in writing."
+        ],
+        [
+          "lp",
+          "It may not suit you",
+          "if you run only a few small groups each year and your current records already balance."
+        ],
+        [
+          "cta",
+          "Bring one past group to a demo",
+          "Book a free session and we will run its rooms, instalments and profit with you in TravelSuite ERP."
+        ],
+        [
+          "sources",
+          [
+            [
+              "Bernama: MOTAC orders bank guarantees for Umrah agencies",
+              "https://bernama.com/en/news.php?id=2510089"
+            ],
+            [
+              "MOTAC: KPPU and licensing courses",
+              "https://www.motac.gov.my/en/operating-course/"
+            ],
+            [
+              "LHDN: e-Invoice FAQs for the tourism sector",
+              "https://www.hasil.gov.my/media/w2cbhy3e/lhdnm_tourism_faqs.pdf"
+            ],
+            [
+              "Nusuk: official platform",
+              "https://www.nusuk.sa/en/about/"
+            ]
+          ]
+        ],
+        [
+          "links",
+          [
+            [
+              "Hajj & Umrah",
+              "/features/hajj"
+            ],
+            [
+              "Finance & Accounting",
+              "/features/finance"
+            ],
+            [
+              "Omnichannel inbox",
+              "/features/omnichannel"
+            ],
+            [
+              "Hajj & Umrah agencies",
+              "/solutions/hajj-umrah"
+            ],
+            [
+              "E-invoicing in Malaysia",
+              "/e-invoicing/malaysia"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Good Umrah software lets you answer every family's question from one screen and see each group's profit before it flies. Book a free demo of TravelSuite ERP and test it with one of your own past groups."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Keep one file per jemaah for passport, visa, room and payments",
+          "Packages that include a flight need an individual e-invoice, not a consolidated one",
+          "Record refundable and non-refundable deposits separately",
+          "MOTAC has ordered bank guarantees for agencies that offer Umrah packages",
+          "Test the software with one past group, including a cancellation"
+        ],
+        "faqs": [
+          [
+            "What is Umrah software?",
+            "It is a system that manages an Umrah agency's packages, jemaah files, rooms, payments, group lists and accounts in one place. It replaces separate spreadsheets and chat messages, so staff can answer a family's questions from one screen and the owner can see the profit of each group before it departs."
+          ],
+          [
+            "Does Umrah software replace a MOTAC licence?",
+            "No. Licensing, the KPPU course and any bank guarantee are separate requirements set by MOTAC. Software only helps you keep organised records of who paid, what was promised and what has been booked, which makes it easier to answer customers and regulators."
+          ],
+          [
+            "Can I put Umrah packages in a consolidated e-invoice?",
+            "Not when the package includes a flight ticket, according to LHDN's tourism FAQ. Those sales need individual e-invoices. Agencies below the RM3 million turnover threshold are generally exempt. Confirm how the rules apply to your agency with LHDN or a tax adviser."
+          ],
+          [
+            "Does Umrah software apply for visas?",
+            "Usually it stores documents and tracks status, while the application goes through official channels such as Nusuk and your Saudi service provider. Ask each vendor exactly where its work stops, and be careful with any promise to bypass an official step."
+          ],
+          [
+            "How much does Umrah software cost in Malaysia?",
+            "Vendors charge by subscription, licence, user or booking. Compare the three-year total including users, branches and support. In TravelSuite ERP, the Growth plan with the Hajj and Umrah module and accounting is a one-time licence of $799, excluding supplier fees and tax."
+          ],
+          [
+            "How long does setup take?",
+            "Most TravelSuite ERP agencies go live in 7 to 14 days, including data import and training. Allow about a month if you want to clean old data and run a full test group first, and plan the switch between seasons rather than just before a large departure."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
       "slug": "travel-agency-accounting-software",
       "cat": "Finance",
       "icon": "i-wallet",
