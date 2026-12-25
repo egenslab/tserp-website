@@ -1,0 +1,70 @@
+{
+ "slug": "umrah-software-malaysia",
+ "cover": {
+  "pill": "Malaysia guide",
+  "title": [
+   "Umrah software",
+   "in Malaysia"
+  ],
+  "sub": "Check before you buy",
+  "icon": "kaaba",
+  "items": [
+   "Jemaah files",
+   "Instalments",
+   "MyInvois rules",
+   "Ringgit profit"
+  ]
+ },
+ "images": {
+  "checklist": {
+   "kind": "checklist",
+   "eyebrow": "Umrah software",
+   "title": "What it should manage",
+   "items": [
+    "Jemaah files",
+    "Package costing",
+    "Rooming",
+    "Instalments",
+    "Group lists",
+    "Sub-agents",
+    "Profit per group"
+   ]
+  },
+  "profit": {
+   "kind": "compare",
+   "eyebrow": "Example data: one group",
+   "title": "Planned vs actual profit",
+   "columns": [
+    {
+     "name": "Planned",
+     "points": [
+      "Income RM360,000",
+      "Costs RM324,000",
+      "Profit RM36,000"
+     ]
+    },
+    {
+     "name": "Actual",
+     "points": [
+      "Income RM360,000",
+      "Costs RM332,000",
+      "Profit RM28,000"
+     ]
+    }
+   ]
+  },
+  "demo": {
+   "kind": "steps",
+   "eyebrow": "45-minute demo",
+   "title": "One group, every vendor",
+   "steps": [
+    "Build package",
+    "Register family",
+    "Deposit and instalments",
+    "Change hotel",
+    "Cancel and refund",
+    "Profit in ringgit"
+   ]
+  }
+ }
+}
