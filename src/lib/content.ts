@@ -102,6 +102,7 @@ export const ISO_DATES: Record<string, string> = {
   "connect-to-gds-travel-agency": "2026-12-17",
   "travel-crm-software": "2026-12-18",
   "white-label-booking-engine": "2026-12-18",
+  "umrah-package-pricing": "2026-12-26",
   "travel-agency-software-bangladesh": "2026-12-25",
   "phptravels-vs-travelopro-vs-travelsuite-erp": "2026-12-25",
   "umrah-software-malaysia": "2026-12-25",
