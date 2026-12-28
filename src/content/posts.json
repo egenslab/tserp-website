@@ -9,6 +9,821 @@
   ],
   "items": [
     {
+      "slug": "travel-quotation-software",
+      "cat": "Guides",
+      "icon": "i-tasks",
+      "color": "#1d5c7a",
+      "cover": "/assets/img/blog/travel-quotation-software-guide.jpg",
+      "date": "28 December 2026",
+      "title": "Travel quotation software: send faster quotes and win more bookings",
+      "seoTitle": "Travel Quotation Software: Faster Quotes, More Bookings",
+      "metaDescription": "Travel quotation software explained: what a good quote contains, how to quote faster, handle revisions, and turn accepted quotes into invoices.",
+      "excerpt": "What a good travel quote contains, how to send it faster, manage revisions and validity, follow up on time and turn accepted quotes into invoices.",
+      "tags": [
+        "Travel Quotation Software",
+        "Travel Quotes",
+        "Sales Desk",
+        "Travel CRM",
+        "Proposals",
+        "Travel Agency Sales"
+      ],
+      "body": [
+        [
+          "p",
+          "Travel quotation software helps an agency send accurate, professional quotes quickly, follow each one until the customer decides, and turn an accepted quote into a booking and invoice without retyping. This guide explains what a good travel quote contains, how to speed up the process and what to look for when you choose a system."
+        ],
+        [
+          "p",
+          "It is written for travel agencies, tour operators, Umrah operators and corporate travel desks whose staff build quotes in Word, Excel or long WhatsApp messages and lose track of which ones are still open."
+        ],
+        [
+          "h2",
+          "Why quotes decide how many bookings you win"
+        ],
+        [
+          "p",
+          "Most travel enquiries are shopped. A family planning a holiday or a company planning a trip often asks two or three agencies at once. The agency that answers first, with a clear and correct quote, starts with an advantage that a slightly lower price later may not overcome."
+        ],
+        [
+          "p",
+          "Slow or messy quoting costs bookings in quiet ways. A quote sent after the customer has already paid someone else. A price that was valid last week but not today. A revision that went to the customer but never reached the colleague who handles the booking. Each one is small; together they decide your conversion rate."
+        ],
+        [
+          "ul",
+          [
+            "Quotes take too long because staff rebuild them from scratch every time.",
+            "Prices and terms differ between staff members for the same service.",
+            "Nobody follows up, so quotes expire without a decision.",
+            "Revisions get mixed up and the customer receives the wrong version.",
+            "An accepted quote is retyped into a booking and invoice, with errors."
+          ]
+        ],
+        [
+          "h2",
+          "What a good travel quotation contains"
+        ],
+        [
+          "p",
+          "A quote is a small sales document. It should answer the customer's questions before they ask, show your agency as organised and leave no doubt about what is included and for how long the price holds."
+        ],
+        [
+          "table",
+          [
+            "Part",
+            "What it should show",
+            "Why it matters"
+          ],
+          [
+            [
+              "Customer and reference",
+              "Name, quote number and date",
+              "Makes follow-up and revisions easy to track"
+            ],
+            [
+              "Trip summary",
+              "Destination, dates and number of travellers",
+              "Confirms you understood the request"
+            ],
+            [
+              "Services",
+              "Flights, hotels, transfers, tours, visas, each with dates",
+              "Shows exactly what is being sold"
+            ],
+            [
+              "Price",
+              "Total, and per person or per room where useful",
+              "Lets the customer compare fairly"
+            ],
+            [
+              "Inclusions and exclusions",
+              "What is and is not in the price",
+              "Prevents disputes after travel"
+            ],
+            [
+              "Validity",
+              "A valid-until date",
+              "Protects you when supplier rates change"
+            ],
+            [
+              "Terms",
+              "Deposit, payment dates and cancellation rules",
+              "Sets expectations before money is paid"
+            ],
+            [
+              "Contact",
+              "The staff member handling the quote",
+              "Gives the customer one person to reply to"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-quotation-software-anatomy.jpg",
+          "What a good travel quotation contains: services, price, inclusions, validity, terms and contact",
+          "Every quote should answer the customer's questions before they ask."
+        ],
+        [
+          "read",
+          "Travel CRM: how travel agencies turn enquiries into bookings",
+          "/blog/travel-crm-software"
+        ],
+        [
+          "h2",
+          "An example travel quotation"
+        ],
+        [
+          "p",
+          "Here is how the body of a simple holiday quote might look. The customer, services and prices are made up to show the layout."
+        ],
+        [
+          "table",
+          [
+            "Service",
+            "Details",
+            "Price"
+          ],
+          [
+            [
+              "Return flights",
+              "2 adults, economy, 12 to 19 March",
+              "$980"
+            ],
+            [
+              "Hotel",
+              "6 nights, double room, breakfast included",
+              "$720"
+            ],
+            [
+              "Airport transfers",
+              "Private car, both ways",
+              "$80"
+            ],
+            [
+              "City tour",
+              "Half day with guide",
+              "$90"
+            ],
+            [
+              "Total",
+              "Valid until 20 February",
+              "$1,870"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data. Customer 01, quote number shown on the document."
+        ],
+        [
+          "p",
+          "Notice that each line has dates, the total has a validity date and nothing is hidden in small print. A customer can compare this with another agency's quote line by line, and that is exactly what you want them to do when your offer is clear."
+        ],
+        [
+          "h2",
+          "How to quote faster without losing accuracy"
+        ],
+        [
+          "p",
+          "Speed comes from not starting from zero. Agencies that quote quickly reuse what they already know: customer details, standard packages, common terms and supplier rates."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Capture the enquiry once:",
+              "name, contact, dates, travellers and budget go into the customer record, not a notebook."
+            ],
+            [
+              "Start from a template or package:",
+              "a standard Umrah, honeymoon or corporate trip, then adjust."
+            ],
+            [
+              "Price from current rates:",
+              "check supplier prices for the actual dates before sending."
+            ],
+            [
+              "Add terms automatically:",
+              "standard inclusions, exclusions and cancellation rules for that service."
+            ],
+            [
+              "Send and set a follow-up:",
+              "with a valid-until date and a reminder before it expires."
+            ]
+          ]
+        ],
+        [
+          "flow",
+          [
+            "Enquiry",
+            "Template",
+            "Price",
+            "Send",
+            "Follow up",
+            "Invoice"
+          ],
+          "From enquiry to invoice without retyping."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-quotation-software-flow.jpg",
+          "Travel quotation workflow from enquiry to invoice",
+          "Reuse what you know at every step."
+        ],
+        [
+          "cta",
+          "Building quotes in Word and WhatsApp?",
+          "Book a free demo and bring one real enquiry. We will build the quotation in TravelSuite ERP and convert it to an invoice in front of you."
+        ],
+        [
+          "h2",
+          "Offer options, not a single price"
+        ],
+        [
+          "p",
+          "Customers like to choose. A quote with two or three clearly labelled options, such as a standard, a better and a premium hotel, often converts better than one fixed offer, because the customer compares your options with each other rather than with another agency."
+        ],
+        [
+          "table",
+          [
+            "Option",
+            "What changes",
+            "Who it suits"
+          ],
+          [
+            [
+              "Standard",
+              "Good-value hotel, basic transfers",
+              "Price-conscious travellers"
+            ],
+            [
+              "Better",
+              "Upgraded hotel or better location",
+              "Most customers; usually the best seller"
+            ],
+            [
+              "Premium",
+              "Top hotel, private transfers, extras",
+              "Customers who value comfort over price"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Keep options to three at most. More than that slows the decision, and every extra option is more work to price and keep current."
+        ],
+        [
+          "h2",
+          "Quoting from WhatsApp and social enquiries"
+        ],
+        [
+          "p",
+          "Many enquiries now start as a short chat: a photo of a destination, a date and a budget. The risk is that the quote also stays inside the chat, on one staff member's phone, with no record anyone else can see."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Link the chat to a customer or lead:",
+              "so the enquiry is recorded once."
+            ],
+            [
+              "Ask the few questions you need:",
+              "dates, travellers, budget and preferences."
+            ],
+            [
+              "Build the quote in your system:",
+              "not as a long typed message."
+            ],
+            [
+              "Send the quote and a short summary in the chat:",
+              "so the customer can reply easily."
+            ],
+            [
+              "Set the status and follow-up date:",
+              "so the quote does not disappear in the conversation."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Revisions without confusion"
+        ],
+        [
+          "p",
+          "Customers change their minds: different dates, another hotel, one more traveller. Each change should create a new version that keeps the link to the original, so everyone can see what changed and which version the customer accepted."
+        ],
+        [
+          "ul",
+          [
+            "Keep the original quote number and add a revision suffix, such as R1 and R2.",
+            "Never overwrite the version the customer has already seen.",
+            "Mark clearly which version was accepted.",
+            "Make sure the booking and invoice use the accepted version only."
+          ]
+        ],
+        [
+          "p",
+          "This sounds obvious, but in Word and Excel it is the most common source of errors. Two files called final, a customer who accepted version two while the booking team worked from version three, and a dispute at the airport."
+        ],
+        [
+          "h2",
+          "Validity dates and follow-up"
+        ],
+        [
+          "p",
+          "Every quote should carry a valid-until date. It protects your margin when airline fares or hotel rates change, and it gives your staff a natural reason to call the customer before the offer expires."
+        ],
+        [
+          "table",
+          [
+            "Service",
+            "Typical validity approach",
+            "Why"
+          ],
+          [
+            [
+              "Flights",
+              "Short, often hours or a few days",
+              "Fares change quickly and seats sell out"
+            ],
+            [
+              "Hotels",
+              "A few days to a couple of weeks",
+              "Rates depend on availability and season"
+            ],
+            [
+              "Tour packages",
+              "Until a set date before departure",
+              "Group costs depend on numbers"
+            ],
+            [
+              "Umrah packages",
+              "Linked to supplier deadlines",
+              "Hotel blocks and seats have release dates"
+            ],
+            [
+              "Corporate trips",
+              "Agreed with the client",
+              "Approval processes take time"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "General guidance. Set validity from your own supplier terms."
+        ],
+        [
+          "p",
+          "Follow up a day or two before the validity date with a short, helpful message. Ask whether the customer has questions, not whether they have decided."
+        ],
+        [
+          "quote",
+          "Hello. Your quote for the March holiday is valid until Friday. If you would like to change dates or hotels, reply here and we will send an updated version today."
+        ],
+        [
+          "note",
+          "Example message. Dates are placeholders."
+        ],
+        [
+          "read",
+          "WhatsApp for travel agencies: how to turn chats into bookings",
+          "/blog/whatsapp-for-travel-agencies"
+        ],
+        [
+          "h2",
+          "Statuses: knowing where every quote stands"
+        ],
+        [
+          "p",
+          "A quote list is only useful if each quote has a clear status. Without statuses, open offers hide among old ones and nobody knows what to chase."
+        ],
+        [
+          "table",
+          [
+            "Status",
+            "Meaning",
+            "Action"
+          ],
+          [
+            [
+              "Draft",
+              "Being prepared",
+              "Finish and send"
+            ],
+            [
+              "Sent",
+              "With the customer",
+              "Follow up before validity ends"
+            ],
+            [
+              "Awaiting decision",
+              "Customer is considering",
+              "Answer questions, offer options"
+            ],
+            [
+              "Won or converted",
+              "Customer accepted",
+              "Create the booking and invoice"
+            ],
+            [
+              "Lost or expired",
+              "No booking",
+              "Record the reason"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Recording why a quote was lost is one of the most valuable habits an agency can build. Price, timing, a missing option or a slow reply each point to a different fix."
+        ],
+        [
+          "h2",
+          "Measuring quote performance"
+        ],
+        [
+          "p",
+          "Once quotes live in one system, a few numbers tell you how well your sales desk works. Review them monthly, by staff member and by service."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Quotes sent:",
+              "how many offers went out."
+            ],
+            [
+              "Conversion rate:",
+              "the share of quotes that became bookings."
+            ],
+            [
+              "Time to quote:",
+              "how long from enquiry to sent quote."
+            ],
+            [
+              "Average deal size:",
+              "the typical value of a won quote."
+            ],
+            [
+              "Lost reasons:",
+              "why customers said no."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "A low conversion rate with fast quotes usually points to price or fit. A low rate with slow quotes points to speed. The numbers tell you where to act, but only if every quote is in the system."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-quotation-software-metrics.jpg",
+          "Travel quote performance metrics: quotes sent, conversion rate, time to quote, deal size and lost reasons",
+          "Five numbers that show how your sales desk performs."
+        ],
+        [
+          "h2",
+          "Quotes for different travel services"
+        ],
+        [
+          "h3",
+          "Flights"
+        ],
+        [
+          "p",
+          "Fares change fast, so keep validity short and show the fare rules that matter to the customer: baggage, changes and refunds. If you quote several options, label them clearly."
+        ],
+        [
+          "h3",
+          "Hotels and holidays"
+        ],
+        [
+          "p",
+          "Show room type, meal plan and cancellation terms for each hotel. Offering two or three options at different prices often converts better than a single take-it-or-leave-it quote."
+        ],
+        [
+          "h3",
+          "Tour and Umrah packages"
+        ],
+        [
+          "p",
+          "Packages need a day-by-day outline, room-type prices and clear payment terms. Price each room type from its own cost, and tie validity to the supplier deadlines for the group."
+        ],
+        [
+          "read",
+          "Umrah package pricing: how to build a profitable package",
+          "/blog/umrah-package-pricing"
+        ],
+        [
+          "h2",
+          "From accepted quote to booking and invoice"
+        ],
+        [
+          "p",
+          "The moment a customer says yes is where many agencies lose time and make mistakes. Someone retypes the quote into a booking form, someone else creates an invoice, and a small difference in price or dates slips through."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Mark the quote as accepted:",
+              "so the status and reports stay correct."
+            ],
+            [
+              "Create the invoice from the quote:",
+              "same customer, same amount, same services."
+            ],
+            [
+              "Record the deposit:",
+              "against the invoice, with a receipt."
+            ],
+            [
+              "Confirm with suppliers:",
+              "using the dates and services in the accepted version."
+            ],
+            [
+              "Send the customer a confirmation:",
+              "with the invoice, paid amount and balance due."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "When the invoice comes straight from the accepted quote, the price the customer agreed is the price you bill, and your sales report shows the conversion without anyone updating a spreadsheet."
+        ],
+        [
+          "h2",
+          "Quotes for corporate clients"
+        ],
+        [
+          "p",
+          "Corporate clients add approval steps. A travel manager may need a proposal with a total budget before individual trips are booked, and each traveller's quote may need sign-off. Keep the proposal, its value and its validity in one record, link individual quotes to the client account and assign an account manager who owns the relationship."
+        ],
+        [
+          "p",
+          "Ask corporate clients how they approve travel and how quickly. Setting validity to match their approval process avoids sending a quote that expires while it waits for a signature."
+        ],
+        [
+          "h2",
+          "Protecting your margin in every quote"
+        ],
+        [
+          "p",
+          "A fast quote that loses money is worse than a slow one. Before sending, check that the price covers current supplier costs, payment charges and any commission, and that the margin matches your agency's target."
+        ],
+        [
+          "ul",
+          [
+            "Price from today's supplier rates, not last month's.",
+            "Include every service line, even small ones such as transfers.",
+            "Check the margin after any discount the customer asks for.",
+            "Keep validity short when costs are volatile."
+          ]
+        ],
+        [
+          "h2",
+          "Common quotation mistakes"
+        ],
+        [
+          "ul",
+          [
+            "No validity date, so old prices are claimed months later.",
+            "Inclusions written vaguely, leading to disputes after travel.",
+            "Revisions overwriting each other.",
+            "Quotes kept on personal phones and laptops.",
+            "No follow-up before the quote expires.",
+            "Accepted quotes retyped into bookings and invoices by hand."
+          ]
+        ],
+        [
+          "h2",
+          "Building a library of quote templates"
+        ],
+        [
+          "p",
+          "Templates are the single biggest time saver in quoting. Start with the trips your agency sells most often and build one template for each, with the usual services, standard inclusions and exclusions, payment terms and a sensible validity."
+        ],
+        [
+          "table",
+          [
+            "Template",
+            "Usually includes"
+          ],
+          [
+            [
+              "Family holiday",
+              "Flights, hotel, transfers and one or two tours"
+            ],
+            [
+              "Honeymoon",
+              "Flights, premium hotel, private transfers and extras"
+            ],
+            [
+              "Umrah package",
+              "Flights, Makkah and Madinah hotels, transport and visa"
+            ],
+            [
+              "Business trip",
+              "Flights, hotel near the meeting venue and transfers"
+            ],
+            [
+              "Visa service",
+              "Application support, documents checklist and fees"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Review templates each season. Remove services you no longer sell, update terms when suppliers change theirs and add new templates when a trip type starts selling regularly. A small library that staff trust is worth more than a large one nobody uses."
+        ],
+        [
+          "h2",
+          "Team rules for consistent quotes"
+        ],
+        [
+          "p",
+          "When several staff members quote, customers notice differences in price, wording and terms. A few simple rules keep every quote consistent, whoever prepares it."
+        ],
+        [
+          "ul",
+          [
+            "Use the agency's templates and standard terms for each service.",
+            "Never send a quote without a validity date.",
+            "Get approval before discounts beyond an agreed limit.",
+            "Assign every quote to one staff member who owns the follow-up.",
+            "Record a reason for every lost or expired quote."
+          ]
+        ],
+        [
+          "p",
+          "Review a few quotes from each staff member every month. Look for missing lines, unclear inclusions and slow replies, and share good examples with the team."
+        ],
+        [
+          "h2",
+          "Moving quotes off Word and Excel"
+        ],
+        [
+          "p",
+          "Switching does not need a big project. Start with new enquiries only, and let quotes already sent finish in the old way. Set up your standard templates, terms and numbering first, then train staff with real enquiries from the past week."
+        ],
+        [
+          "p",
+          "After a month, check three things: every new quote is in the system, follow-ups happen before validity ends, and accepted quotes become invoices without retyping. If all three are true, the switch has worked."
+        ],
+        [
+          "h2",
+          "How to choose travel quotation software"
+        ],
+        [
+          "p",
+          "Quotation tools range from simple templates to features inside a full travel ERP. The right choice depends on whether you only need nicer documents or want quotes connected to bookings, payments and reports."
+        ],
+        [
+          "table",
+          [
+            "Question",
+            "Why it matters"
+          ],
+          [
+            [
+              "Can we quote existing and walk-in customers?",
+              "Many enquiries come from new contacts"
+            ],
+            [
+              "Does each quote have a validity date and status?",
+              "Drives follow-up and reporting"
+            ],
+            [
+              "Do revisions keep the original number?",
+              "Prevents version confusion"
+            ],
+            [
+              "Is every quote assigned to a staff member?",
+              "Makes ownership and follow-up clear"
+            ],
+            [
+              "Does an accepted quote become an invoice?",
+              "Removes retyping and errors"
+            ],
+            [
+              "Can we see conversion by staff and service?",
+              "Shows where to improve"
+            ],
+            [
+              "Can we set our own numbering?",
+              "Keeps documents consistent"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-quotation-software-checklist.jpg",
+          "Checklist for choosing travel quotation software",
+          "Ask each vendor to show these with a real enquiry."
+        ],
+        [
+          "read",
+          "Travel agency automation: 15 workflows to automate from enquiry to invoice",
+          "/blog/travel-agency-automation"
+        ],
+        [
+          "h2",
+          "How TravelSuite ERP handles quotations"
+        ],
+        [
+          "p",
+          "We make TravelSuite ERP, so judge this section as you would any vendor's claims. Proposals and quotations live in one list with dates, validity, value and status, for existing or walk-in customers."
+        ],
+        [
+          "ul",
+          [
+            "Quotations with valid-until and service dates; proposals with recipient, proposed value and validity.",
+            "An assigned staff member on every offer, and unassigned offers easy to find.",
+            "Revisions that keep the original number with a suffix such as R1.",
+            "Statuses from draft to sent, awaiting decision and won or converted.",
+            "Accepted quotations become a quotation invoice for the same customer and amount, without retyping.",
+            "Your own numbering for invoices, proposals and quotations in finance settings."
+          ]
+        ],
+        [
+          "p",
+          "Enquiries from WhatsApp, Messenger and Instagram arrive in the shared inbox linked to CRM leads and customers, and the sales report shows conversion, channel mix and top packages. Most agencies go live in 7 to 14 days."
+        ],
+        [
+          "cta",
+          "Turn your next enquiry into a booking faster",
+          "Book a free demo and we will take one of your real enquiries from quote to invoice in TravelSuite ERP."
+        ],
+        [
+          "links",
+          [
+            [
+              "Proposals & quotations",
+              "/features/proposals"
+            ],
+            [
+              "Sales management",
+              "/features/sales"
+            ],
+            [
+              "CRM",
+              "/features/crm"
+            ],
+            [
+              "Omnichannel inbox",
+              "/features/omnichannel"
+            ],
+            [
+              "Travel agencies",
+              "/solutions/travel-agencies"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Clear, fast and tracked quotes win more bookings and protect your margin. Book a free demo of TravelSuite ERP and see your own quotes go from enquiry to invoice in one system."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "The first clear, correct quote often wins the booking",
+          "Every quote needs services with dates, inclusions, a validity date and terms",
+          "Revisions should keep the original number so versions never get mixed up",
+          "Track statuses and lost reasons to improve conversion",
+          "Accepted quotes should become invoices without retyping"
+        ],
+        "faqs": [
+          [
+            "What is travel quotation software?",
+            "Travel quotation software helps agencies create priced offers for customers, with services, dates, totals, validity and terms, then track each quote's status until the customer decides. Better systems connect quotes to customer records, revisions, staff assignment and invoicing, so an accepted quote becomes a booking without retyping."
+          ],
+          [
+            "What should a travel quotation include?",
+            "A good travel quotation includes the customer and quote number, a trip summary, each service with its dates, the total price, inclusions and exclusions, a valid-until date, payment and cancellation terms, and the contact details of the staff member handling it."
+          ],
+          [
+            "How long should a travel quote be valid?",
+            "It depends on the service and your supplier terms. Flight fares change quickly, so validity is often short, while packages may be tied to supplier deadlines. Always show a valid-until date so customers know when the price may change and your staff know when to follow up."
+          ],
+          [
+            "What is the difference between a proposal and a quotation?",
+            "A proposal presents an offer and its proposed value to a recipient, often a company or group, with a validity period. A quotation is a priced offer for a customer with a total, a valid-until date and service dates. Both can be tracked from draft to converted."
+          ],
+          [
+            "How do I handle quote revisions?",
+            "Create a new version for each change that keeps the original quote number with a suffix such as R1 or R2. Never overwrite a version the customer has seen, mark which version was accepted and make sure the booking and invoice use only that version."
+          ],
+          [
+            "Can an accepted quote become an invoice automatically?",
+            "In TravelSuite ERP, yes. When a quotation is accepted it is marked converted and a quotation invoice is created for the same customer and amount, so staff do not retype anything and the invoice matches the price the customer agreed."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
       "slug": "umrah-software-indonesia",
       "cat": "Hajj & Umrah",
       "icon": "i-kaaba",
@@ -6261,6 +7076,11 @@
           "read",
           "Best travel agency software in 2027: how to pick the right one",
           "/blog/best-travel-agency-software"
+        ],
+        [
+          "read",
+          "Travel quotation software: send faster quotes and win more bookings",
+          "/blog/travel-quotation-software"
         ],
         [
           "h2",
@@ -16769,6 +17589,11 @@
           "read",
           "AI agents for travel agencies: what they can actually do in 2027",
           "/blog/ai-agents-travel-agency"
+        ],
+        [
+          "read",
+          "Travel quotation software: send faster quotes and win more bookings",
+          "/blog/travel-quotation-software"
         ],
         [
           "links",
