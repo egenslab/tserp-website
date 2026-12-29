@@ -9,6 +9,788 @@
   ],
   "items": [
     {
+      "slug": "group-booking-management-travel-agency",
+      "cat": "Guides",
+      "icon": "i-users",
+      "color": "#3b5b2a",
+      "cover": "/assets/img/blog/group-booking-management-travel-agency-guide.jpg",
+      "date": "29 December 2026",
+      "title": "Group booking management: a guide for travel agencies",
+      "seoTitle": "Group Booking Management for Travel Agencies: A Guide",
+      "metaDescription": "Group booking management for travel agencies: quoting, holding space, names, rooming lists, payments, changes and group profit, step by step.",
+      "excerpt": "How to run group bookings from quote to settlement: holding space, names and documents, rooming lists, payments, changes and measuring group profit.",
+      "tags": [
+        "Group Booking Management",
+        "Group Travel",
+        "Rooming List",
+        "Fixed Departures",
+        "Tour Operators",
+        "Travel Agency Operations"
+      ],
+      "body": [
+        [
+          "p",
+          "Group booking management is the work of selling, organising and settling trips for many travellers at once: school tours, corporate offsites, wedding parties, sports teams, fixed departures and pilgrim groups. This guide explains how travel agencies can manage group bookings from the first enquiry to the final settlement without losing track of names, rooms, payments or margin."
+        ],
+        [
+          "p",
+          "It is written for travel agencies and tour operators who run groups on spreadsheets, shared folders and long WhatsApp threads, and who feel the strain every time a group grows past twenty people."
+        ],
+        [
+          "h2",
+          "Why group bookings are different"
+        ],
+        [
+          "p",
+          "A single booking has one customer, one payment and one set of documents. A group booking has a leader, many travellers, shared services, individual needs and payments that arrive from different people at different times. The work does not grow in a straight line: every extra traveller adds names to check, rooms to allocate and money to chase."
+        ],
+        [
+          "ul",
+          [
+            "Names arrive late and change often, while airlines and hotels have deadlines.",
+            "Rooms must be shared correctly between travellers, families and couples.",
+            "Payments come from the organiser, from individuals or both.",
+            "Suppliers hold seats and rooms only until a release date.",
+            "One mistake, such as a misspelled name, can affect the whole group."
+          ]
+        ],
+        [
+          "p",
+          "Groups are also among the most profitable work an agency does. One sale brings many travellers, and a well-run group often returns the following year. That is why group operations deserve their own process instead of being handled as many single bookings."
+        ],
+        [
+          "h2",
+          "Types of group travel"
+        ],
+        [
+          "table",
+          [
+            "Group type",
+            "Typical size",
+            "What matters most"
+          ],
+          [
+            [
+              "School and university tours",
+              "20 to 60",
+              "Parent payments, consent, supervision ratios"
+            ],
+            [
+              "Corporate trips and incentives",
+              "10 to 200",
+              "Approvals, invoicing to the company, agenda"
+            ],
+            [
+              "Weddings and family events",
+              "15 to 100",
+              "Room blocks, individual payments, flexibility"
+            ],
+            [
+              "Sports teams and clubs",
+              "15 to 50",
+              "Equipment, fixed dates, transport"
+            ],
+            [
+              "Fixed departure tours",
+              "10 to 45 per departure",
+              "Seat inventory, minimum numbers"
+            ],
+            [
+              "Hajj and Umrah groups",
+              "20 to several hundred",
+              "Documents, visas, room sharing, instalments"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Typical sizes are general guidance, not fixed rules."
+        ],
+        [
+          "p",
+          "Each type follows the same basic stages, but the emphasis differs. A corporate group cares about approvals and a single invoice; a wedding group cares about individual payments and room choice; a pilgrim group cares about documents and visas above everything else."
+        ],
+        [
+          "read",
+          "Tour management software for travel agencies: features and pricing",
+          "/blog/tour-management-software-travel-agency"
+        ],
+        [
+          "h2",
+          "The group booking lifecycle"
+        ],
+        [
+          "p",
+          "Most groups move through the same stages. Writing them down, with an owner and a deadline for each, is the first step to running groups calmly."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Enquiry and quote:",
+              "understand the group, its dates, budget and services, and send a clear quotation."
+            ],
+            [
+              "Hold space:",
+              "request seats and rooms from suppliers and note every release date."
+            ],
+            [
+              "Confirm and collect deposits:",
+              "agree the contract with the organiser and take the first payment."
+            ],
+            [
+              "Collect names and documents:",
+              "gather traveller details, passports and special needs."
+            ],
+            [
+              "Allocate rooms and seats:",
+              "build the rooming list and assign transport."
+            ],
+            [
+              "Collect balances:",
+              "follow up individual or organiser payments before supplier deadlines."
+            ],
+            [
+              "Final documents:",
+              "issue tickets, vouchers, manifests and itineraries."
+            ],
+            [
+              "Travel and support:",
+              "stay reachable during the trip and handle changes."
+            ],
+            [
+              "Settle and review:",
+              "pay suppliers, close the group file and measure profit."
+            ]
+          ]
+        ],
+        [
+          "flow",
+          [
+            "Quote",
+            "Hold",
+            "Deposit",
+            "Names",
+            "Rooms",
+            "Balance",
+            "Documents",
+            "Settle"
+          ],
+          "Every group follows the same stages."
+        ],
+        [
+          "image",
+          "/assets/img/blog/group-booking-management-travel-agency-lifecycle.jpg",
+          "Group booking lifecycle from quote to settlement",
+          "Give each stage an owner and a deadline."
+        ],
+        [
+          "h2",
+          "Quoting a group"
+        ],
+        [
+          "p",
+          "A group quote must be clear about what is priced per person, what is shared and what depends on final numbers. Organisers compare quotes carefully, and they need to explain the price to the people who will pay it."
+        ],
+        [
+          "ul",
+          [
+            "Show the price per person by room type, such as twin, triple and single supplement.",
+            "State the minimum number of paying travellers the price depends on.",
+            "List free places for leaders or teachers, if any, and how they are calculated.",
+            "Include a validity date and the deposit and balance due dates.",
+            "Explain what happens if numbers go down or up."
+          ]
+        ],
+        [
+          "p",
+          "Price the group from current supplier rates for the actual dates, and keep a buffer for currency changes if suppliers charge in another currency. Recheck the margin after any discount the organiser negotiates."
+        ],
+        [
+          "read",
+          "Travel quotation software: send faster quotes and win more bookings",
+          "/blog/travel-quotation-software"
+        ],
+        [
+          "h2",
+          "Holding seats and rooms"
+        ],
+        [
+          "p",
+          "Once a group shows real interest, request space from suppliers. Airlines may offer group fares with their own name and deposit deadlines, and hotels may offer a room block with a release date after which unsold rooms return to general sale."
+        ],
+        [
+          "table",
+          [
+            "Supplier",
+            "What you usually agree",
+            "Deadline to watch"
+          ],
+          [
+            [
+              "Airline",
+              "Number of seats, fare and conditions",
+              "Deposit, name submission and ticketing dates"
+            ],
+            [
+              "Hotel",
+              "Room block by type and nights",
+              "Release date and rooming list date"
+            ],
+            [
+              "Coach or transport",
+              "Vehicles, routes and timings",
+              "Confirmation and final numbers date"
+            ],
+            [
+              "Guides and activities",
+              "Dates, group size and language",
+              "Cancellation and final numbers date"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Deadlines vary by supplier and contract. Always follow the written terms."
+        ],
+        [
+          "p",
+          "Put every deadline in a shared calendar, not in someone's head. A missed release date can cost the rooms; a missed name deadline can cost the fare. Set reminders a few days before each one so there is time to act."
+        ],
+        [
+          "h2",
+          "Collecting names and documents"
+        ],
+        [
+          "p",
+          "Collecting traveller details is where many group files fall apart. Details arrive by email, chat, photos of passports and handwritten lists, and someone has to retype them. Every retype is a chance for a spelling mistake that an airline may charge to fix."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Ask for details in one format:",
+              "a simple form or template with every field you need."
+            ],
+            [
+              "Collect names exactly as in the passport:",
+              "and check them against the document."
+            ],
+            [
+              "Record special needs:",
+              "meals, mobility, medical notes and room preferences."
+            ],
+            [
+              "Track what is missing:",
+              "a clear list of who has not sent details or documents."
+            ],
+            [
+              "Lock names before supplier deadlines:",
+              "and record any change after that date with its cost."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Store passport copies and personal data securely, limit who can see them and delete what you no longer need after the trip. Group organisers trust you with many people's documents at once."
+        ],
+        [
+          "image",
+          "/assets/img/blog/group-booking-management-travel-agency-names.jpg",
+          "Checklist for collecting group traveller names and documents",
+          "One format, checked against the passport, with a missing list."
+        ],
+        [
+          "h2",
+          "Rooming lists and seat allocation"
+        ],
+        [
+          "p",
+          "The rooming list tells the hotel who sleeps where. It must match the room block you booked: if you held ten twins and four triples, the list must fill them, with the right names in each room."
+        ],
+        [
+          "table",
+          [
+            "Room",
+            "Type",
+            "Travellers"
+          ],
+          [
+            [
+              "101",
+              "Twin",
+              "Traveller 01, Traveller 02"
+            ],
+            [
+              "102",
+              "Twin",
+              "Traveller 03, Traveller 04"
+            ],
+            [
+              "103",
+              "Triple",
+              "Traveller 05, Traveller 06, Traveller 07"
+            ],
+            [
+              "104",
+              "Single",
+              "Group leader"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data. Room numbers are placeholders; hotels assign real numbers on arrival."
+        ],
+        [
+          "ul",
+          [
+            "Ask travellers who they want to share with early, and confirm in writing.",
+            "Keep families and couples together and respect gender rules where they apply.",
+            "Check that the number of rooms by type matches the block.",
+            "Send the rooming list by the hotel's deadline and keep the version you sent."
+          ]
+        ],
+        [
+          "p",
+          "Use the same discipline for coach seats, flight seat requests and activity groups. A clear allocation avoids arguments at the airport and on the first morning of the trip."
+        ],
+        [
+          "h2",
+          "Payments: organiser, individuals or both"
+        ],
+        [
+          "p",
+          "Group payments are often the hardest part to manage. Some groups pay as one, through a company or school. Others ask each traveller to pay their own share, sometimes in instalments. Many mix both."
+        ],
+        [
+          "table",
+          [
+            "Model",
+            "How it works",
+            "What to track"
+          ],
+          [
+            [
+              "Organiser pays",
+              "One invoice to the company or organiser",
+              "Deposit and balance against the group invoice"
+            ],
+            [
+              "Individuals pay",
+              "Each traveller pays their own share",
+              "Paid, due and overdue per traveller"
+            ],
+            [
+              "Mixed",
+              "Organiser pays deposit, travellers pay the rest",
+              "Both views, reconciled to the total"
+            ],
+            [
+              "Instalments",
+              "Payments spread over months",
+              "Schedule, reminders and outstanding balance"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Whatever the model, set payment dates before your supplier deadlines, not on them. Send reminders before each due date, issue a receipt for every payment and know at any moment how much the group has paid and how much it still owes."
+        ],
+        [
+          "p",
+          "For example, a wedding group of 40 travellers pays individually in two instalments. The agency sets the balance date two weeks before the hotel's final payment date, sends a reminder a week before, and on the deadline can see that 36 have paid in full and four still owe a balance."
+        ],
+        [
+          "note",
+          "Example scenario. Numbers are illustrative."
+        ],
+        [
+          "cta",
+          "Running groups on spreadsheets?",
+          "Book a free demo and bring one real group. We will show its departures, travellers, payments and costs in TravelSuite ERP."
+        ],
+        [
+          "h2",
+          "Changes, cancellations and name changes"
+        ],
+        [
+          "p",
+          "Groups change. A traveller drops out, another joins late, a couple asks for a single room. Each change can affect the price, the rooming list and the supplier contract, so handle them through one process."
+        ],
+        [
+          "ul",
+          [
+            "Record every change with its date, who requested it and its cost.",
+            "Check the supplier's terms for name changes, reductions and cancellations.",
+            "Update the rooming list and payment schedule straight away.",
+            "Tell the organiser what the change means for the group price, if anything.",
+            "Refund or credit according to the terms the group accepted."
+          ]
+        ],
+        [
+          "p",
+          "Write your own group terms clearly in the contract: deposits, balance dates, what happens when numbers fall below the minimum, and the charges for name changes and cancellations. Clear terms make difficult conversations easier."
+        ],
+        [
+          "h2",
+          "Fixed departures and seat inventory"
+        ],
+        [
+          "p",
+          "Fixed departures are tours on set dates that individual travellers join until the group is full. Instead of one organiser, you sell seats one by one, so seat inventory becomes the centre of the operation."
+        ],
+        [
+          "ul",
+          [
+            "Set the number of seats per departure from your supplier allocation.",
+            "Reduce available seats as bookings come in, so staff never oversell.",
+            "Watch the minimum number needed for the departure to run.",
+            "Close the departure when it is full, and decide early whether to cancel or combine departures that do not reach the minimum."
+          ]
+        ],
+        [
+          "p",
+          "Publish fixed departures on your website with live availability where possible. Travellers like to see that seats are limited, and staff avoid selling the last seat twice."
+        ],
+        [
+          "h2",
+          "Pilgrim groups: Hajj and Umrah"
+        ],
+        [
+          "p",
+          "Pilgrim groups are group travel with extra steps: passports, visas, vaccinations, room sharing by family or gender, transport between cities and instalment payments over many months. The same lifecycle applies, but documents and deadlines carry even more weight."
+        ],
+        [
+          "p",
+          "Agencies that run pilgrim groups need registration with passport and photo, room allocation by double, triple or quad, visa and document status per pilgrim, manifests and rooming lists, and profit per group and package."
+        ],
+        [
+          "read",
+          "Hajj and Umrah software: what to look for before you buy",
+          "/blog/hajj-umrah-software"
+        ],
+        [
+          "h2",
+          "Selling groups through partner agents"
+        ],
+        [
+          "p",
+          "Many tour operators and Umrah operators fill groups through partner agents in other cities. Each partner brings a few travellers, and together they fill a departure that no single office could fill alone. The risk is losing control of seats, names and money across many partners."
+        ],
+        [
+          "ul",
+          [
+            "Record which partner agent each traveller came through.",
+            "Agree commission per booking, as a percentage or fixed amount, before selling starts.",
+            "Give partners the same deadlines for names and payments as your own staff.",
+            "Show partners what they have earned, what has been paid and what is still due."
+          ]
+        ],
+        [
+          "p",
+          "When seats, names and commission sit in the same system as your own bookings, a departure filled by ten partners is as easy to run as one filled by your own office."
+        ],
+        [
+          "read",
+          "B2B travel agent commission: tracking sales from booking to payout",
+          "/blog/b2b-agent-commission-payouts"
+        ],
+        [
+          "h2",
+          "The week before departure"
+        ],
+        [
+          "p",
+          "The last week is when small gaps become real problems. A short, fixed checklist makes sure nothing is left to memory."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Confirm every service:",
+              "flights, hotels, transport, guides and activities, with final numbers."
+            ],
+            [
+              "Check all balances are paid:",
+              "and follow up the last few by phone, not only by message."
+            ],
+            [
+              "Send final documents:",
+              "tickets, vouchers, itinerary and emergency contacts to the leader and travellers."
+            ],
+            [
+              "Share the final manifest and rooming list:",
+              "with the hotel, transport company and guide."
+            ],
+            [
+              "Brief the leader:",
+              "who to call, what to do if someone misses the flight, and how changes are handled."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Measuring group profit"
+        ],
+        [
+          "p",
+          "Group revenue is easy to see; group profit is not. Costs arrive from many suppliers over weeks, free places and leader costs reduce margin, and late changes add charges. Without a group-level view, you only learn whether a group made money long after it returns."
+        ],
+        [
+          "table",
+          [
+            "Item",
+            "Example"
+          ],
+          [
+            [
+              "Revenue from 40 travellers",
+              "$48,000"
+            ],
+            [
+              "Flights",
+              "$18,400"
+            ],
+            [
+              "Hotels",
+              "$14,200"
+            ],
+            [
+              "Transport and guides",
+              "$4,600"
+            ],
+            [
+              "Free places and leader costs",
+              "$1,800"
+            ],
+            [
+              "Payment charges and extras",
+              "$900"
+            ],
+            [
+              "Gross profit",
+              "$8,100 (about 17%)"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data. Your costs and margins will differ."
+        ],
+        [
+          "p",
+          "Post every cost against the group as it happens, not at the end. Compare actual costs with the costs you used in the quote, and look at the difference: it tells you whether to price the next group differently."
+        ],
+        [
+          "image",
+          "/assets/img/blog/group-booking-management-travel-agency-profit.jpg",
+          "Group profit view: revenue, supplier costs, free places and gross profit",
+          "Post every cost against the group as it happens."
+        ],
+        [
+          "read",
+          "Sales are not profit: how to read your travel agency profit and loss",
+          "/blog/travel-agency-profit-and-loss"
+        ],
+        [
+          "h2",
+          "Communicating with the group"
+        ],
+        [
+          "p",
+          "Groups generate many questions, and most of them repeat. What should I pack? When is the next payment? Which hotel are we in? A clear communication plan saves staff hours and keeps travellers calm."
+        ],
+        [
+          "ul",
+          [
+            "Agree one main contact on the group side, usually the organiser or leader.",
+            "Send a short information pack with the itinerary, hotels, payment dates and terms.",
+            "Use templates for common messages: payment reminders, document requests and final details.",
+            "Keep group conversations linked to the group file, not only on a staff member's phone.",
+            "Share an emergency contact for the travel dates."
+          ]
+        ],
+        [
+          "quote",
+          "Hello. A reminder that the balance for the spring group is due on Friday. Reply here if you need the payment details again, and we will send them right away."
+        ],
+        [
+          "note",
+          "Example message. Dates are placeholders."
+        ],
+        [
+          "read",
+          "WhatsApp for travel agencies: how to turn chats into bookings",
+          "/blog/whatsapp-for-travel-agencies"
+        ],
+        [
+          "h2",
+          "Common group booking mistakes"
+        ],
+        [
+          "ul",
+          [
+            "Missing a hotel release date or airline name deadline.",
+            "Retyping names and introducing spelling errors.",
+            "Setting traveller payment dates after supplier payment dates.",
+            "No written terms for reductions, name changes and cancellations.",
+            "Costs tracked in a separate sheet, so group profit is a guess.",
+            "Group conversations scattered across personal phones."
+          ]
+        ],
+        [
+          "h2",
+          "What to look for in group booking software"
+        ],
+        [
+          "p",
+          "Group tools range from spreadsheets with formulas to modules inside a travel ERP. The right choice depends on how many groups you run, how complex they are and whether you want groups connected to payments, suppliers and accounts."
+        ],
+        [
+          "table",
+          [
+            "Question",
+            "Why it matters"
+          ],
+          [
+            [
+              "Can we set departures with seat inventory?",
+              "Prevents overselling"
+            ],
+            [
+              "Can we record travellers and documents per group?",
+              "Keeps names and passports in one place"
+            ],
+            [
+              "Can we allocate rooms by type?",
+              "Builds the rooming list correctly"
+            ],
+            [
+              "Can we track payments per traveller and per group?",
+              "Shows who has paid and who owes"
+            ],
+            [
+              "Do deadlines and departures show on a calendar?",
+              "Stops missed release and payment dates"
+            ],
+            [
+              "Can we post costs and expenses to the group?",
+              "Shows real group profit"
+            ],
+            [
+              "Can partner agents sell into our groups?",
+              "Extends reach without losing control"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/group-booking-management-travel-agency-checklist.jpg",
+          "Checklist for choosing group booking management software",
+          "Ask each vendor to show these with one of your real groups."
+        ],
+        [
+          "h2",
+          "How TravelSuite ERP helps with groups"
+        ],
+        [
+          "p",
+          "We make TravelSuite ERP, so judge this section as you would any vendor's claims. Group work runs across several modules that share the same customers, bookings and accounts."
+        ],
+        [
+          "ul",
+          [
+            "Tours with fixed departure dates and seat inventory; seats reduce as bookings come in and the departure closes when full.",
+            "Adult, child and group pricing, with supplier costing and package profit.",
+            "Hajj and Umrah groups with pilgrim registration, room allocation, visa and document status, and instalments with reminders.",
+            "Visa applications grouped under one booking, with each person's status tracked separately.",
+            "Group bookings and name changes in the flights module.",
+            "Expenses assigned to a tour, group or Hajj package, and a booking calendar showing departures and pilgrimage groups.",
+            "Partner agents selected on bookings with commission tracked per agent."
+          ]
+        ],
+        [
+          "p",
+          "Most agencies go live in 7 to 14 days, with installation included."
+        ],
+        [
+          "cta",
+          "See your next group in one system",
+          "Book a free demo and we will set up one of your real groups in TravelSuite ERP, from departure to profit."
+        ],
+        [
+          "links",
+          [
+            [
+              "Tour management",
+              "/features/tours"
+            ],
+            [
+              "Hajj & Umrah",
+              "/features/hajj"
+            ],
+            [
+              "Visa processing",
+              "/features/visa"
+            ],
+            [
+              "Expenses",
+              "/features/expenses"
+            ],
+            [
+              "Tour operators",
+              "/solutions/tour-operators"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Groups reward agencies that are organised: clear quotes, firm deadlines, one list of names, tracked payments and costs posted as they happen. Book a free demo of TravelSuite ERP and see how your next group could run from one system."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Groups need their own process, not many single bookings",
+          "Track every supplier release and name deadline on a shared calendar",
+          "Collect names in one format, checked against the passport",
+          "Set traveller payment dates before supplier deadlines",
+          "Post costs to the group as they happen to see real profit"
+        ],
+        "faqs": [
+          [
+            "What is group booking management?",
+            "Group booking management is the process of selling, organising and settling trips for many travellers at once. It covers quoting, holding seats and rooms, collecting names and documents, allocating rooms, collecting payments, issuing documents, handling changes and settling with suppliers."
+          ],
+          [
+            "How do travel agencies manage group bookings?",
+            "Agencies manage groups through clear stages: quote, hold space, confirm with a deposit, collect names, allocate rooms, collect balances, issue documents and settle. Good group operations keep every traveller, payment, deadline and cost in one place instead of separate spreadsheets and chats."
+          ],
+          [
+            "What is a rooming list?",
+            "A rooming list tells the hotel which travellers share each room. It must match the room block booked by type, such as twins and triples, and is usually due by a date set in the hotel contract."
+          ],
+          [
+            "How should group payments be collected?",
+            "Groups pay through the organiser, individually or a mix of both, sometimes in instalments. Set payment dates before supplier deadlines, send reminders before each due date, issue receipts and track paid and outstanding amounts per traveller and for the group."
+          ],
+          [
+            "What is a release date in group travel?",
+            "A release date is the date after which a supplier, usually a hotel or airline, returns unsold rooms or seats from your block to general sale. Track every release date and confirm or release space before it passes."
+          ],
+          [
+            "Does TravelSuite ERP support group departures?",
+            "Yes. Tours support fixed departure dates with seat inventory; seats reduce as bookings come in and the departure closes when it is full. Hajj and Umrah groups, grouped visa applications and group expenses are also supported."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
       "slug": "travel-quotation-software",
       "cat": "Guides",
       "icon": "i-tasks",
@@ -723,6 +1505,11 @@
           "read",
           "Travel agency automation: 15 workflows to automate from enquiry to invoice",
           "/blog/travel-agency-automation"
+        ],
+        [
+          "read",
+          "Group booking management: a guide for travel agencies",
+          "/blog/group-booking-management-travel-agency"
         ],
         [
           "h2",
@@ -20755,6 +21542,11 @@
           "read",
           "WhatsApp for travel agencies: how to turn chats into bookings",
           "/blog/whatsapp-for-travel-agencies"
+        ],
+        [
+          "read",
+          "Group booking management: a guide for travel agencies",
+          "/blog/group-booking-management-travel-agency"
         ],
         [
           "h2",
