@@ -9,6 +9,823 @@
   ],
   "items": [
     {
+      "slug": "travel-agency-kpis",
+      "cat": "Finance",
+      "icon": "i-chart",
+      "color": "#5a3d8a",
+      "cover": "/assets/img/blog/travel-agency-kpis-guide.jpg",
+      "date": "30 December 2026",
+      "title": "Travel agency KPIs: the numbers that show if your business is healthy",
+      "seoTitle": "Travel Agency KPIs: 12 Numbers to Track Every Month",
+      "metaDescription": "Travel agency KPIs explained: conversion rate, gross margin, receivables, days to collect, staff productivity and more, with formulas, examples and targets.",
+      "excerpt": "The KPIs every travel agency should track, how to calculate them, what good looks like and how to set targets and build a simple dashboard.",
+      "tags": [
+        "Travel Agency KPIs",
+        "Travel Agency Metrics",
+        "Gross Margin",
+        "Conversion Rate",
+        "Travel Agency Finance",
+        "Reports"
+      ],
+      "body": [
+        [
+          "p",
+          "Travel agency KPIs are the handful of numbers that tell an owner whether the business is healthy: how many enquiries turn into bookings, how much margin each booking earns, how quickly customers pay and how productive each staff member is. This guide explains the KPIs that matter most for travel agencies, how to calculate each one and what to do when a number moves the wrong way."
+        ],
+        [
+          "p",
+          "It is written for agency owners, branch managers and finance staff who already look at sales every month but want a short, reliable set of numbers to run the business by."
+        ],
+        [
+          "h2",
+          "Why KPIs matter more than sales"
+        ],
+        [
+          "p",
+          "Sales are the number everyone watches, and the one that misleads most. A month with record sales can lose money if margins were thin, refunds were high or customers have not paid. A quieter month can be more profitable if the mix was better and cash came in on time."
+        ],
+        [
+          "p",
+          "KPIs break the business into parts you can act on. Instead of asking whether the month was good, you ask where it was good or bad: enquiries, conversion, margin, collection or cost. Each answer points to a different fix and a different person."
+        ],
+        [
+          "ul",
+          [
+            "Sales show activity; KPIs show health.",
+            "A few well-chosen numbers beat a dashboard nobody reads.",
+            "Every KPI should have an owner and a target.",
+            "Trends over months matter more than any single month."
+          ]
+        ],
+        [
+          "read",
+          "Sales are not profit: how to read your travel agency profit and loss",
+          "/blog/travel-agency-profit-and-loss"
+        ],
+        [
+          "h2",
+          "The core KPIs for a travel agency"
+        ],
+        [
+          "p",
+          "Most agencies can run well on about a dozen numbers in four groups: sales, profitability, cash and operations. Start with these, and add more only when a real question needs one."
+        ],
+        [
+          "table",
+          [
+            "KPI",
+            "Group",
+            "What it tells you"
+          ],
+          [
+            [
+              "Enquiries",
+              "Sales",
+              "Whether marketing and referrals bring enough demand"
+            ],
+            [
+              "Conversion rate",
+              "Sales",
+              "How well staff turn enquiries into bookings"
+            ],
+            [
+              "Average booking value",
+              "Sales",
+              "Whether you sell bigger or smaller trips"
+            ],
+            [
+              "Gross margin",
+              "Profitability",
+              "How much each booking earns after supplier costs"
+            ],
+            [
+              "Net profit margin",
+              "Profitability",
+              "What is left after all expenses"
+            ],
+            [
+              "Margin by service",
+              "Profitability",
+              "Which services really make money"
+            ],
+            [
+              "Receivables and overdue",
+              "Cash",
+              "How much customers owe and how late"
+            ],
+            [
+              "Days to collect",
+              "Cash",
+              "How quickly invoices turn into cash"
+            ],
+            [
+              "Supplier payables",
+              "Cash",
+              "What you owe and when it is due"
+            ],
+            [
+              "Revenue per staff member",
+              "Operations",
+              "Productivity of the team"
+            ],
+            [
+              "Refund and cancellation rate",
+              "Operations",
+              "Quality of sales and supplier choices"
+            ],
+            [
+              "Repeat customer rate",
+              "Operations",
+              "Loyalty and service quality"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-kpis-core.jpg",
+          "Core travel agency KPIs in four groups: sales, profitability, cash and operations",
+          "About a dozen numbers in four groups are enough for most agencies."
+        ],
+        [
+          "h2",
+          "Sales KPIs"
+        ],
+        [
+          "h3",
+          "Enquiries"
+        ],
+        [
+          "p",
+          "Count every real enquiry from every channel: walk-in, phone, website, WhatsApp, Facebook and referrals. Track the source of each one. A drop in enquiries is an early warning that bookings will fall in the coming weeks, long before sales show it."
+        ],
+        [
+          "h3",
+          "Conversion rate"
+        ],
+        [
+          "p",
+          "Conversion rate is the share of enquiries that become paid bookings. Calculate it as paid bookings divided by enquiries for the same period. Track it by staff member, by channel and by service, because the overall number hides large differences."
+        ],
+        [
+          "table",
+          [
+            "Stage",
+            "Count",
+            "Share of enquiries"
+          ],
+          [
+            [
+              "Enquiries",
+              "400",
+              "100%"
+            ],
+            [
+              "Quotations sent",
+              "260",
+              "65%"
+            ],
+            [
+              "Accepted",
+              "120",
+              "30%"
+            ],
+            [
+              "Paid bookings",
+              "100",
+              "25%"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data. Your funnel will differ by service and season."
+        ],
+        [
+          "p",
+          "The funnel shows where enquiries are lost. If many enquiries never receive a quote, the problem is speed or capacity. If many quotes are not accepted, look at price, options and follow-up. If accepted quotes do not become paid bookings, look at payment terms and deposits."
+        ],
+        [
+          "read",
+          "Travel quotation software: send faster quotes and win more bookings",
+          "/blog/travel-quotation-software"
+        ],
+        [
+          "h3",
+          "Average booking value"
+        ],
+        [
+          "p",
+          "Average booking value is total sales divided by the number of bookings. A rising value can mean you are selling longer trips, better hotels or more add-ons. A falling value can mean more small bookings that take the same staff time for less money."
+        ],
+        [
+          "h2",
+          "Profitability KPIs"
+        ],
+        [
+          "h3",
+          "Gross margin"
+        ],
+        [
+          "p",
+          "Gross margin is sales minus the direct cost of what you sold, divided by sales. For a booking sold at $1,000 that cost $880 from suppliers, the gross margin is $120, or 12%. It is the single most important number for a travel agency, because sales include large amounts that pass straight to airlines and hotels."
+        ],
+        [
+          "h3",
+          "Net profit margin"
+        ],
+        [
+          "p",
+          "Net profit margin is what is left after all expenses, including salaries, rent, software, marketing and payment charges, divided by sales or by gross margin. Many agencies track net profit as a share of gross margin, because that shows how much of the money they actually earn is eaten by overheads."
+        ],
+        [
+          "table",
+          [
+            "Item",
+            "Amount"
+          ],
+          [
+            [
+              "Sales",
+              "$250,000"
+            ],
+            [
+              "Supplier costs",
+              "$217,500"
+            ],
+            [
+              "Gross margin",
+              "$32,500 (13%)"
+            ],
+            [
+              "Operating expenses",
+              "$24,000"
+            ],
+            [
+              "Net profit",
+              "$8,500 (26% of gross margin)"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data for one month."
+        ],
+        [
+          "h3",
+          "Margin by service"
+        ],
+        [
+          "p",
+          "Calculate gross margin separately for flights, hotels, tours, visas and Hajj and Umrah packages. Flights often bring volume with thin margins, while packages and visa services may earn more per booking. Knowing the mix helps you decide where to spend marketing money and staff time."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-kpis-margin.jpg",
+          "Gross margin and net profit margin explained for travel agencies",
+          "Watch margin, not just sales."
+        ],
+        [
+          "h2",
+          "Cash KPIs"
+        ],
+        [
+          "p",
+          "A profitable agency can still run out of cash. Customers pay late, suppliers want money before travel and deposits for groups tie up funds for months. Cash KPIs show the pressure before it becomes a crisis."
+        ],
+        [
+          "h3",
+          "Receivables and overdue"
+        ],
+        [
+          "p",
+          "Receivables are what customers and partner agents owe you. Split them by age: not yet due, up to 30 days overdue, 31 to 60 days and more than 60 days. The older the debt, the less likely you are to collect it in full."
+        ],
+        [
+          "table",
+          [
+            "Age",
+            "Amount",
+            "Action"
+          ],
+          [
+            [
+              "Not yet due",
+              "$18,000",
+              "Normal reminders before due date"
+            ],
+            [
+              "1 to 30 days overdue",
+              "$6,500",
+              "Call and send a statement"
+            ],
+            [
+              "31 to 60 days overdue",
+              "$2,200",
+              "Manager follow-up, pause new credit"
+            ],
+            [
+              "Over 60 days",
+              "$900",
+              "Escalate and agree a payment plan"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data."
+        ],
+        [
+          "h3",
+          "Days to collect"
+        ],
+        [
+          "p",
+          "Days to collect measures how long, on average, it takes from invoice to payment. Calculate it as receivables divided by credit sales, multiplied by the number of days in the period. If the number grows, cash is being tied up with customers instead of in your bank."
+        ],
+        [
+          "h3",
+          "Supplier payables"
+        ],
+        [
+          "p",
+          "Track what you owe suppliers and when it is due. Paying too early strains cash; paying late damages relationships and can cost you rates or allotments. A weekly look at upcoming payables against expected collections prevents surprises."
+        ],
+        [
+          "read",
+          "Travel agency accounting software: what it should do and how to choose",
+          "/blog/travel-agency-accounting-software"
+        ],
+        [
+          "h2",
+          "Operations and team KPIs"
+        ],
+        [
+          "h3",
+          "Revenue and margin per staff member"
+        ],
+        [
+          "p",
+          "Divide gross margin by the number of sales staff to see how much each person earns for the business. Compare staff fairly: someone handling complex groups will have fewer bookings but higher value than someone selling single tickets."
+        ],
+        [
+          "h3",
+          "Refund and cancellation rate"
+        ],
+        [
+          "p",
+          "Track the share of bookings that are cancelled or refunded, and the reasons. A rising rate can point to unclear terms, poor supplier choices or pressure selling. Each refund also costs staff time and sometimes supplier penalties."
+        ],
+        [
+          "h3",
+          "Repeat customer rate"
+        ],
+        [
+          "p",
+          "The share of bookings from customers who booked before is one of the clearest signs of service quality. Repeat customers cost little to win and often book bigger trips. If the rate falls, look at service, follow-up after travel and how you stay in touch."
+        ],
+        [
+          "h3",
+          "Response time"
+        ],
+        [
+          "p",
+          "How long does it take to reply to a new enquiry? In travel, the first clear answer often wins. Measure the time from enquiry to first reply and to first quote, by channel and staff member."
+        ],
+        [
+          "h2",
+          "KPIs for Hajj, Umrah and group operators"
+        ],
+        [
+          "p",
+          "Agencies that run groups or pilgrim packages need a few extra numbers alongside the core set."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Seats or places filled per departure:",
+              "against the allocation you committed to."
+            ],
+            [
+              "Collection progress per group:",
+              "paid and outstanding against the payment schedule."
+            ],
+            [
+              "Profit per package and group:",
+              "actual costs against the costs used in the price."
+            ],
+            [
+              "Documents complete:",
+              "the share of travellers with passports, visas and forms ready."
+            ]
+          ]
+        ],
+        [
+          "read",
+          "Group booking management: a guide for travel agencies",
+          "/blog/group-booking-management-travel-agency"
+        ],
+        [
+          "h2",
+          "Leading and lagging indicators"
+        ],
+        [
+          "p",
+          "Some KPIs tell you what already happened; others warn you about what is coming. Net profit and receivables are lagging indicators: by the time they move, the cause is weeks old. Enquiries, response time and quotes sent are leading indicators: they move first and give you time to act."
+        ],
+        [
+          "table",
+          [
+            "Leading indicator",
+            "Lagging result it predicts"
+          ],
+          [
+            [
+              "Enquiries this week",
+              "Bookings next month"
+            ],
+            [
+              "Response time to new enquiries",
+              "Conversion rate"
+            ],
+            [
+              "Quotes sent and followed up",
+              "Accepted bookings"
+            ],
+            [
+              "Payments due this week",
+              "Overdue receivables next month"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "A balanced dashboard has both. Lagging numbers tell you whether the business is healthy; leading numbers tell you what to do this week to keep it that way."
+        ],
+        [
+          "h2",
+          "Marketing KPIs"
+        ],
+        [
+          "p",
+          "If you spend money on advertising, social media or listings, measure what each channel brings back. Two numbers are enough to start."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Cost per enquiry:",
+              "marketing spend for a channel divided by the enquiries it brought."
+            ],
+            [
+              "Cost per booking:",
+              "marketing spend divided by the paid bookings from that channel."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Compare cost per booking with the gross margin of those bookings. A channel that costs 0 per booking for trips earning 5 margin loses money, however busy it looks. A channel with fewer enquiries but better conversion may be the better investment."
+        ],
+        [
+          "h2",
+          "KPIs by branch"
+        ],
+        [
+          "p",
+          "Agencies with several branches should look at the same KPIs for each branch, side by side. One branch may sell more while another earns better margin or collects faster. Comparing them shows which practices to share and where a manager needs support."
+        ],
+        [
+          "ul",
+          [
+            "Compare sales, gross margin and net contribution by branch.",
+            "Look at conversion and response time by branch and channel.",
+            "Track overdue receivables and refunds by branch.",
+            "Allocate shared costs fairly before comparing profit."
+          ]
+        ],
+        [
+          "read",
+          "Travel agency expense management: control costs by branch",
+          "/blog/travel-agency-expense-management"
+        ],
+        [
+          "h2",
+          "Setting targets"
+        ],
+        [
+          "p",
+          "A KPI without a target is just a number. Set targets from your own history first, not from industry averages that may not match your market or mix."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Look at the last 12 months:",
+              "for each KPI, note the average, the best month and the worst month."
+            ],
+            [
+              "Set a realistic improvement:",
+              "a few percentage points of conversion or margin, not a doubling."
+            ],
+            [
+              "Allow for seasons:",
+              "peak months and quiet months need different targets."
+            ],
+            [
+              "Give each KPI an owner:",
+              "sales targets to sales leads, collection targets to finance."
+            ],
+            [
+              "Review monthly:",
+              "compare actual against target and agree one or two actions."
+            ]
+          ]
+        ],
+        [
+          "cta",
+          "Still building KPIs in spreadsheets?",
+          "Book a free demo and see sales, margin, receivables and staff performance on live dashboards in TravelSuite ERP."
+        ],
+        [
+          "h2",
+          "Building a simple KPI dashboard"
+        ],
+        [
+          "p",
+          "A good dashboard fits on one screen. It shows this month against target and against the same month last year, with a simple trend for each number. Anything that needs a long explanation belongs in a report, not on the dashboard."
+        ],
+        [
+          "table",
+          [
+            "KPI",
+            "This month",
+            "Target",
+            "Last year"
+          ],
+          [
+            [
+              "Enquiries",
+              "420",
+              "400",
+              "380"
+            ],
+            [
+              "Conversion rate",
+              "24%",
+              "25%",
+              "22%"
+            ],
+            [
+              "Gross margin",
+              "12.8%",
+              "13%",
+              "12.1%"
+            ],
+            [
+              "Overdue receivables",
+              "$9,600",
+              "Under $8,000",
+              "$11,200"
+            ],
+            [
+              "Repeat customer rate",
+              "31%",
+              "30%",
+              "28%"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data."
+        ],
+        [
+          "p",
+          "Read the dashboard as a story. In the example, enquiries and repeat customers are ahead of target, conversion is slightly behind and overdue receivables are too high. The action for the month is clear: follow up quotes faster and chase the overdue invoices."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-kpis-dashboard.jpg",
+          "Example travel agency KPI dashboard with targets",
+          "One screen, against target and last year."
+        ],
+        [
+          "h2",
+          "Running a monthly KPI review"
+        ],
+        [
+          "p",
+          "A KPI review works best as a short, regular meeting with the same structure every month. Thirty to forty-five minutes is enough when the numbers are ready before the meeting starts."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Look at the dashboard together:",
+              "actual against target and last year for each KPI."
+            ],
+            [
+              "Pick the two biggest gaps:",
+              "good or bad, and ask why they happened."
+            ],
+            [
+              "Agree one action per gap:",
+              "with an owner and a date."
+            ],
+            [
+              "Check last month's actions:",
+              "did they happen and did the numbers move?"
+            ],
+            [
+              "Note anything unusual:",
+              "a big group, a supplier problem or a holiday that explains a number."
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-kpis-checklist.jpg",
+          "Steps to set KPI targets and run a monthly review",
+          "Targets, owners and one or two actions each month."
+        ],
+        [
+          "p",
+          "Keep the meeting about decisions, not about explaining spreadsheets. If people spend the meeting arguing about whether a number is right, fix the data first."
+        ],
+        [
+          "h2",
+          "KPIs for B2B agencies and consolidators"
+        ],
+        [
+          "p",
+          "Agencies that sell through partner agents or sub-agents have a second customer base to measure. The core KPIs still apply, but a few numbers show whether the partner network is healthy."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Active agents:",
+              "the number of partner agents who booked at least once in the month."
+            ],
+            [
+              "Sales and margin per agent:",
+              "which partners bring real profit, not just volume."
+            ],
+            [
+              "Commission as a share of margin:",
+              "how much of what you earn is paid out to partners."
+            ],
+            [
+              "Agent balances and overdue:",
+              "credit given to partners and how much is late."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "A handful of agents usually bring most of the business. Knowing who they are helps you look after them, and knowing which agents have gone quiet tells you who to call this week."
+        ],
+        [
+          "read",
+          "B2B travel agent commission: tracking sales from booking to payout",
+          "/blog/b2b-agent-commission-payouts"
+        ],
+        [
+          "h2",
+          "Starting with fewer KPIs"
+        ],
+        [
+          "p",
+          "If tracking a dozen numbers feels like too much, start with four: enquiries, conversion rate, gross margin and overdue receivables. Together they show demand, sales effectiveness, profitability and cash. Track them every month for a quarter, act on what they show, and add more only when a real question needs one."
+        ],
+        [
+          "h2",
+          "Common KPI mistakes"
+        ],
+        [
+          "ul",
+          [
+            "Tracking only sales and ignoring margin and cash.",
+            "Too many KPIs, so nobody knows which ones matter.",
+            "Numbers built by hand from several spreadsheets, so they arrive late and disagree.",
+            "Comparing staff on bookings alone, without margin or complexity.",
+            "Setting targets from industry averages instead of your own history.",
+            "Reviewing numbers without agreeing actions."
+          ]
+        ],
+        [
+          "h2",
+          "Where the data comes from"
+        ],
+        [
+          "p",
+          "KPIs are only as good as the data behind them. If enquiries live in WhatsApp, quotes in Word, bookings in one system and payments in another, someone has to combine them every month, and the numbers will always be late and slightly wrong."
+        ],
+        [
+          "p",
+          "The simplest fix is to record each step once, in one system: enquiry, quote, booking, invoice, payment, supplier cost and refund. Then the KPIs come from the same records your staff already use, and they are ready whenever you look."
+        ],
+        [
+          "h2",
+          "How TravelSuite ERP reports KPIs"
+        ],
+        [
+          "p",
+          "We make TravelSuite ERP, so judge this section as you would any vendor's claims. Reports come from the same bookings, invoices, payments and expenses your team records every day."
+        ],
+        [
+          "ul",
+          [
+            "Dashboard analytics with revenue, bookings and margin.",
+            "A sales report with a funnel from enquiry to quotation, follow-up, accepted proposal, confirmed booking and paid booking.",
+            "A revenue report with target against actual by month, achievement percentage and a profit bridge to net profit, plus a three-month forecast.",
+            "A customer report with segments, lifetime value, acquisition sources and top customers.",
+            "Staff performance comparing bookings, booking value, quotations, conversions, tasks and tickets for any date range.",
+            "A profit and loss report on cash or accrual basis, and an accounts dashboard with dues and cash flow."
+          ]
+        ],
+        [
+          "p",
+          "Analytics reports can be exported, and modules such as CRM, visa, Hajj and Umrah and HR have their own report pages. Most agencies go live in 7 to 14 days."
+        ],
+        [
+          "cta",
+          "See your agency's KPIs in one place",
+          "Book a free demo and we will show how your sales, margin, cash and team numbers look in TravelSuite ERP."
+        ],
+        [
+          "links",
+          [
+            [
+              "Reports & analytics",
+              "/features/reports"
+            ],
+            [
+              "Finance & accounts",
+              "/features/finance"
+            ],
+            [
+              "Sales management",
+              "/features/sales"
+            ],
+            [
+              "CRM",
+              "/features/crm"
+            ],
+            [
+              "Travel agencies",
+              "/solutions/travel-agencies"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Choose a dozen KPIs, give each an owner and a target, and review them every month with one or two actions. Book a free demo of TravelSuite ERP and see your numbers come straight from the work your team already does."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Sales show activity; KPIs show the health of the business",
+          "Gross margin matters more than sales for a travel agency",
+          "Track receivables by age and days to collect to protect cash",
+          "Set targets from your own history and give each KPI an owner",
+          "KPIs are only reliable when every step is recorded in one system"
+        ],
+        "faqs": [
+          [
+            "What are the most important KPIs for a travel agency?",
+            "The most important KPIs are enquiries, conversion rate, average booking value, gross margin, net profit margin, margin by service, receivables and overdue amounts, days to collect, revenue per staff member, refund rate and repeat customer rate."
+          ],
+          [
+            "How do you calculate conversion rate for a travel agency?",
+            "Divide the number of paid bookings by the number of enquiries in the same period. Track it by staff member, channel and service, and look at each funnel stage, from enquiry to quote, accepted and paid, to see where enquiries are lost."
+          ],
+          [
+            "What is a good gross margin for a travel agency?",
+            "It depends on your mix. Flights often earn thin margins, while packages, visa services and Hajj and Umrah packages may earn more per booking. Set targets from your own history by service rather than relying on an industry average."
+          ],
+          [
+            "Why is gross margin more important than sales?",
+            "Travel sales include large amounts that pass straight to airlines and hotels. Gross margin shows what the agency actually earns after supplier costs, which is the money that pays salaries, rent and other expenses."
+          ],
+          [
+            "How often should a travel agency review KPIs?",
+            "Review the core KPIs monthly against targets and the same month last year, and agree one or two actions. Check cash numbers such as receivables and upcoming supplier payments weekly."
+          ],
+          [
+            "Can TravelSuite ERP track KPIs automatically?",
+            "Yes. Dashboards and reports come from the bookings, invoices, payments and expenses recorded in TravelSuite ERP, including a sales funnel, revenue against target, customer segments, staff performance and a profit and loss report."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
       "slug": "group-booking-management-travel-agency",
       "cat": "Guides",
       "icon": "i-users",
@@ -6378,6 +7195,11 @@
           "read",
           "B2B travel agent commission: tracking sales from booking to payout",
           "/blog/b2b-agent-commission-payouts"
+        ],
+        [
+          "read",
+          "Travel agency KPIs: the numbers that show if your business is healthy",
+          "/blog/travel-agency-kpis"
         ],
         [
           "h2",
@@ -27602,6 +28424,11 @@
           "read",
           "Travel agency accounting software: what it should do and how to choose",
           "/blog/travel-agency-accounting-software"
+        ],
+        [
+          "read",
+          "Travel agency KPIs: the numbers that show if your business is healthy",
+          "/blog/travel-agency-kpis"
         ],
         [
           "links",
