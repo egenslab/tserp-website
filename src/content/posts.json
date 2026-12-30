@@ -485,7 +485,7 @@
         ],
         [
           "p",
-          "Compare cost per booking with the gross margin of those bookings. A channel that costs 0 per booking for trips earning 5 margin loses money, however busy it looks. A channel with fewer enquiries but better conversion may be the better investment."
+          "Compare cost per booking with the gross margin of those bookings. A channel that costs $40 per booking for trips earning $35 margin loses money, however busy it looks. A channel with fewer enquiries but better conversion may be the better investment."
         ],
         [
           "h2",
