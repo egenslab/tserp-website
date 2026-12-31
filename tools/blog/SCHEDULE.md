@@ -9,8 +9,8 @@ One post per day, published in all 8 languages. Date in posts.json and ISO_DATES
 | 3 | 28 December 2026 | travel-quotation-software | Guides | travel quotation software |
 | 4 | 29 December 2026 | group-booking-management-travel-agency | Guides | group booking management |
 | 5 | 30 December 2026 | travel-agency-kpis | Finance | travel agency KPIs |
-| 6 | 31 December 2026 | ndc-explained-travel-agency | Guides | NDC for travel agencies |
-| 7 | 1 January 2027 | hotel-contracting-tour-operators | B2B | hotel contracting software |
+| 6 | 31 December 2026 | hotel-contracting-tour-operators | B2B | hotel contracting software |
+| 7 | 1 January 2027 | ndc-explained-travel-agency | Guides | NDC for travel agencies (needs www.iata.org; if blocked, publish row 8 instead) |
 | 8 | 2 January 2027 | travel-agency-software-saudi-arabia | Guides | travel agency software Saudi Arabia |
 
 ## Pipeline for each post

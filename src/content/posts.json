@@ -9,6 +9,799 @@
   ],
   "items": [
     {
+      "slug": "hotel-contracting-tour-operators",
+      "cat": "B2B",
+      "icon": "i-hotel",
+      "color": "#7a4a1d",
+      "cover": "/assets/img/blog/hotel-contracting-tour-operators-guide.jpg",
+      "date": "31 December 2026",
+      "title": "Hotel contracting for tour operators: rates, allotments and software",
+      "seoTitle": "Hotel Contracting Software for Tour Operators: A Guide",
+      "metaDescription": "Hotel contracting for tour operators: contract types, what to negotiate, seasons and supplements, allotments and release dates, markups and software.",
+      "excerpt": "How tour operators contract hotels directly: contract types, clauses, negotiation, allotments and release dates, selling with markups and measuring results.",
+      "tags": [
+        "Hotel Contracting Software",
+        "Hotel Contracts",
+        "Allotments",
+        "Tour Operators",
+        "Hotel Rates",
+        "B2B Travel"
+      ],
+      "body": [
+        [
+          "p",
+          "Hotel contracting is how tour operators and travel agencies agree rooms and rates directly with hotels, instead of buying every night from a bedbank at the price of the day. A good contract gives you better rates, guaranteed rooms in busy seasons and something competitors cannot easily copy. This guide explains how hotel contracts work, what to negotiate, how to manage allotments and release dates, and what hotel contracting software should do."
+        ],
+        [
+          "p",
+          "It is written for tour operators, destination management companies, Umrah operators and B2B agencies that already sell hotels and want to move part of their volume to direct contracts without losing control."
+        ],
+        [
+          "h2",
+          "Why contract hotels directly"
+        ],
+        [
+          "p",
+          "Buying rooms through bedbanks and wholesalers is quick and flexible, and every agency should keep that option. But when you send a hotel steady volume, a direct contract usually beats the daily rate and gives you terms that help you sell."
+        ],
+        [
+          "ul",
+          [
+            "Better net rates, because the hotel pays no intermediary.",
+            "Guaranteed rooms through allotments in peak dates and events.",
+            "Rates that competitors buying from the same bedbank do not have.",
+            "Room types, meal plans and extras packaged the way your customers want.",
+            "A direct relationship that helps when something goes wrong."
+          ]
+        ],
+        [
+          "p",
+          "Direct contracts also carry work and risk: rates to load, allotments to watch, release dates to respect and hotels to pay on time. The benefits are only real if you manage contracts carefully."
+        ],
+        [
+          "read",
+          "Hotel API for travel agencies: how to choose a supplier in 2027",
+          "/blog/hotel-api-travel-agency"
+        ],
+        [
+          "h2",
+          "Types of hotel contracts"
+        ],
+        [
+          "table",
+          [
+            "Contract type",
+            "How it works",
+            "Your risk"
+          ],
+          [
+            [
+              "Static net rate",
+              "Fixed net prices per room and season; you add your margin",
+              "Low, rooms on request or allotment"
+            ],
+            [
+              "Allotment",
+              "A set number of rooms held for you per night until a release date",
+              "Low to medium, release unsold rooms on time"
+            ],
+            [
+              "Commitment or guarantee",
+              "You pay for an agreed number of rooms whether sold or not",
+              "High, unsold rooms are your cost"
+            ],
+            [
+              "Free sale",
+              "You sell freely until the hotel closes sales",
+              "Low, but rooms can close at short notice"
+            ],
+            [
+              "Dynamic discount",
+              "A discount off the hotel's live rate",
+              "Low, but price moves with the market"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Contract names and terms vary between hotels and markets. Follow the written agreement."
+        ],
+        [
+          "p",
+          "Most operators combine several types: commitments for a few key hotels in peak periods, allotments for regular hotels and free sale or dynamic rates for the long tail."
+        ],
+        [
+          "h2",
+          "What a hotel contract contains"
+        ],
+        [
+          "p",
+          "A clear contract avoids disputes months later, when nobody remembers what was agreed by email. Make sure each of these is written down before you load rates."
+        ],
+        [
+          "table",
+          [
+            "Clause",
+            "What to agree"
+          ],
+          [
+            [
+              "Validity",
+              "Start and end dates of the contract"
+            ],
+            [
+              "Seasons",
+              "Date ranges for low, shoulder, high and peak periods"
+            ],
+            [
+              "Room types and occupancy",
+              "Each room type with base and maximum occupancy"
+            ],
+            [
+              "Rates",
+              "Net rate per room or per person, per season and meal plan"
+            ],
+            [
+              "Meal plans",
+              "Room only, breakfast, half board, full board and their supplements"
+            ],
+            [
+              "Child policy",
+              "Ages, free child places and child discounts"
+            ],
+            [
+              "Allotment and release",
+              "Rooms per night and how many days before arrival they return"
+            ],
+            [
+              "Stop-sell and blackout",
+              "How the hotel can close dates and with how much notice"
+            ],
+            [
+              "Cancellation and no-show",
+              "Free cancellation period and penalties"
+            ],
+            [
+              "Payment terms",
+              "Deposit, credit period and payment method"
+            ],
+            [
+              "Special offers",
+              "Early booking, long stay and free night offers and how they combine"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/hotel-contracting-tour-operators-clauses.jpg",
+          "What a hotel contract contains: seasons, room types, rates, meal plans, child policy, allotment, cancellation and payment terms",
+          "Write every term down before you load rates."
+        ],
+        [
+          "h2",
+          "Negotiating with hotels"
+        ],
+        [
+          "p",
+          "Hotels negotiate on volume, reliability and timing. The more clearly you can show what you will bring and when, the better your terms."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Bring your numbers:",
+              "room nights sold in the destination last year, by month, and your forecast."
+            ],
+            [
+              "Ask for the terms that matter to you:",
+              "allotment in peak dates may be worth more than a lower rate in low season."
+            ],
+            [
+              "Agree release periods that fit your sales:",
+              "groups and packages often need longer release periods than individual bookings."
+            ],
+            [
+              "Negotiate payment terms:",
+              "a credit period helps your cash flow; a deposit may win you a better rate."
+            ],
+            [
+              "Review results each season:",
+              "show the hotel what you sold and renegotiate from facts."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Be careful with commitments. A guaranteed block at a low rate looks attractive until a quiet month leaves you paying for empty rooms. Start with allotments, and move to commitments only where your sales history is strong."
+        ],
+        [
+          "h2",
+          "Seasons, rates and supplements"
+        ],
+        [
+          "p",
+          "Most hotel contracts price rooms by season, room type and meal plan, with supplements and reductions on top. Loading them correctly is what turns a contract into a sellable price."
+        ],
+        [
+          "table",
+          [
+            "Item",
+            "Example"
+          ],
+          [
+            [
+              "Double room, breakfast, low season",
+              "$62 net per night"
+            ],
+            [
+              "Double room, breakfast, high season",
+              "$88 net per night"
+            ],
+            [
+              "Half board supplement",
+              "$14 per person per night"
+            ],
+            [
+              "Single supplement",
+              "$30 per night"
+            ],
+            [
+              "Third adult in room",
+              "25% reduction on the per person rate"
+            ],
+            [
+              "Child 2 to 11 sharing with two adults",
+              "Free on room only, 50% on meals"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data. Real rates and rules come from each hotel contract."
+        ],
+        [
+          "p",
+          "Small errors here become large losses. A supplement missed or a child policy loaded wrongly can turn a profitable room into a loss on every booking. Have a second person check each new contract before it goes on sale."
+        ],
+        [
+          "h2",
+          "Special offers and how they combine"
+        ],
+        [
+          "p",
+          "Hotels add offers to contracts to fill rooms: early booking discounts, long stay discounts, free nights and honeymoon extras. Each one changes the price, and the hardest part is knowing how they combine."
+        ],
+        [
+          "table",
+          [
+            "Offer",
+            "Typical rule",
+            "Question to ask the hotel"
+          ],
+          [
+            [
+              "Early booking",
+              "A discount when booked a set number of days ahead",
+              "Does it apply to all room types and seasons?"
+            ],
+            [
+              "Long stay",
+              "A discount for stays above a number of nights",
+              "Is it calculated on all nights or only extra ones?"
+            ],
+            [
+              "Free night",
+              "Stay a number of nights, pay for fewer",
+              "Which night is free, and are meals included?"
+            ],
+            [
+              "Honeymoon or special occasion",
+              "Extras such as a room upgrade or dinner",
+              "What proof is needed and when must it be requested?"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Always write down whether offers combine with each other and with your contract rate. A rule such as \"early booking and long stay combine, free night does not\" saves arguments at check-out and protects your margin."
+        ],
+        [
+          "h2",
+          "Loading a contract step by step"
+        ],
+        [
+          "p",
+          "A repeatable loading process cuts errors. Use the same order for every hotel, and have a second person check the result before the contract goes on sale."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Create or update the hotel:",
+              "address, star rating, photos and description."
+            ],
+            [
+              "Add room types:",
+              "with base and maximum occupancy."
+            ],
+            [
+              "Set seasons:",
+              "date ranges exactly as in the contract."
+            ],
+            [
+              "Load rates:",
+              "per room type, season and meal plan."
+            ],
+            [
+              "Add rules:",
+              "child policy, supplements, reductions, offers and cancellation terms."
+            ],
+            [
+              "Load allotments and release periods:",
+              "per date or date range."
+            ],
+            [
+              "Check with test bookings:",
+              "price a few real stays and compare with the contract by hand."
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Allotments and release dates"
+        ],
+        [
+          "p",
+          "An allotment is a number of rooms the hotel holds for you each night. You can sell them until the release date, usually a set number of days before arrival. After that, unsold rooms return to the hotel and any new booking goes on request."
+        ],
+        [
+          "table",
+          [
+            "Date",
+            "Allotment",
+            "Sold",
+            "Available",
+            "Release"
+          ],
+          [
+            [
+              "12 March",
+              "10",
+              "7",
+              "3",
+              "7 days before"
+            ],
+            [
+              "13 March",
+              "10",
+              "10",
+              "0",
+              "7 days before"
+            ],
+            [
+              "14 March",
+              "10",
+              "4",
+              "6",
+              "7 days before"
+            ],
+            [
+              "15 March",
+              "6",
+              "2",
+              "4",
+              "14 days before"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data."
+        ],
+        [
+          "ul",
+          [
+            "Deduct rooms from the allotment the moment you confirm a booking.",
+            "Show staff and partner agents only what is still available.",
+            "Track release dates per night so you know which rooms return soon.",
+            "Ask the hotel for extra rooms early when a date is selling fast.",
+            "Return rooms you cannot sell before the release date, as agreed."
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/hotel-contracting-tour-operators-allotment.jpg",
+          "Hotel allotment management: allotment, sold, available and release date per night",
+          "Deduct as you sell and watch every release date."
+        ],
+        [
+          "h2",
+          "Rooms on request"
+        ],
+        [
+          "p",
+          "When an allotment is sold out or past its release date, many hotels still accept bookings on request: you send the booking, and the hotel confirms or declines. Handle these carefully, because the customer may think the room is confirmed."
+        ],
+        [
+          "ul",
+          [
+            "Tell the customer clearly that the room is requested, not confirmed.",
+            "Set a time limit for the hotel to reply, and chase it.",
+            "Do not take full payment until the hotel confirms, or explain the refund if it declines.",
+            "Offer an alternative hotel quickly if the request is declined."
+          ]
+        ],
+        [
+          "h2",
+          "Stop-sell and blackout dates"
+        ],
+        [
+          "p",
+          "Hotels can close sales on certain dates, for example during a major event or when they are full. A stop-sell must reach every channel you sell through at once, or you will confirm rooms that the hotel will not honour."
+        ],
+        [
+          "p",
+          "Blackout dates are dates the contract rate does not apply at all, often around holidays or events. Load them with the contract so the system never offers a rate that is not valid."
+        ],
+        [
+          "h2",
+          "Selling your contracts: markups and channels"
+        ],
+        [
+          "p",
+          "Once rates are loaded, you decide how to sell them. Different channels usually need different prices: a walk-in customer, a website visitor and a partner agent should not all see the same rate."
+        ],
+        [
+          "table",
+          [
+            "Channel",
+            "Typical pricing approach"
+          ],
+          [
+            [
+              "Direct customers",
+              "Net rate plus your full margin"
+            ],
+            [
+              "Website",
+              "Net rate plus margin, sometimes with online offers"
+            ],
+            [
+              "Partner agents",
+              "Net rate plus a smaller markup, or commission on a selling price"
+            ],
+            [
+              "Packages",
+              "Hotel cost built into the package price"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Set markups by hotel, market, channel or agent, as a percentage or fixed amount, so you never adjust prices one booking at a time. Review them each season against what competitors charge and what you actually sold."
+        ],
+        [
+          "read",
+          "B2B travel agent commission: tracking sales from booking to payout",
+          "/blog/b2b-agent-commission-payouts"
+        ],
+        [
+          "cta",
+          "Managing hotel contracts in spreadsheets?",
+          "Book a free demo and bring one real contract. We will load its rooms, seasons and allotment in TravelSuite ERP and show how it sells."
+        ],
+        [
+          "h2",
+          "Direct contracts next to bedbank rates"
+        ],
+        [
+          "p",
+          "Few operators contract every hotel. The usual approach is to contract the hotels you sell most and use bedbanks or wholesalers for everything else. The challenge is showing both side by side, so staff and agents pick the best option without searching two systems."
+        ],
+        [
+          "ul",
+          [
+            "Show your contracted rooms first when they are available.",
+            "Fall back to bedbank rates when the allotment is sold out or a hotel is not contracted.",
+            "Compare margins: a contracted room may earn more even at a similar selling price.",
+            "Keep vouchers and confirmations in your own branding whatever the source."
+          ]
+        ],
+        [
+          "h2",
+          "Contracting for Umrah and group operators"
+        ],
+        [
+          "p",
+          "Umrah and Hajj operators depend heavily on hotel contracts in Makkah and Madinah, where location near the Haram drives price and availability. Many contract room blocks for the season and allocate rooms to pilgrim groups as they fill."
+        ],
+        [
+          "ul",
+          [
+            "Contract by room type, especially double, triple and quad rooms.",
+            "Match allotment release dates to group payment and visa deadlines.",
+            "Allocate rooms to groups and build rooming lists from the same allotment.",
+            "Track the cost of each block against what the groups paid."
+          ]
+        ],
+        [
+          "read",
+          "Umrah package pricing: how to build a profitable package",
+          "/blog/umrah-package-pricing"
+        ],
+        [
+          "h2",
+          "Hotel contracts for B2B agencies"
+        ],
+        [
+          "p",
+          "B2B agencies and consolidators often contract hotels to resell through partner agents. The contract is the same, but control matters more: many agents sell from the same allotment, at different prices, and some book on credit."
+        ],
+        [
+          "ul",
+          [
+            "Give each agent or agent group its own markup or commission.",
+            "Let agents see live availability from the allotment, so nobody sells a room twice.",
+            "Check agent credit limits or wallet balances before confirming.",
+            "Send vouchers in your branding, so the hotel always knows who the booking belongs to."
+          ]
+        ],
+        [
+          "h2",
+          "Paying hotels and measuring profit"
+        ],
+        [
+          "p",
+          "Every confirmed booking creates money you owe the hotel. If payables live in a separate spreadsheet, you will either pay late and damage the relationship or pay twice by mistake. Link each payable to its booking, with the due date from the contract's payment terms."
+        ],
+        [
+          "p",
+          "Then measure each contract: rooms sold against allotment, average selling price, margin and how many rooms were released unsold. These numbers decide what to renegotiate next season."
+        ],
+        [
+          "table",
+          [
+            "Contract measure",
+            "Why it matters"
+          ],
+          [
+            [
+              "Allotment usage",
+              "Shows whether you asked for too many or too few rooms"
+            ],
+            [
+              "Margin per room night",
+              "Shows whether the rate and markup work"
+            ],
+            [
+              "Rooms released unsold",
+              "Shows wasted allotment and release timing"
+            ],
+            [
+              "Paid on time",
+              "Keeps the hotel willing to offer good terms"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/hotel-contracting-tour-operators-measures.jpg",
+          "Measuring hotel contract performance: allotment usage, margin, unsold rooms and payments",
+          "Review each contract before you renegotiate."
+        ],
+        [
+          "read",
+          "Travel agency KPIs: the numbers that show if your business is healthy",
+          "/blog/travel-agency-kpis"
+        ],
+        [
+          "h2",
+          "The contracting year"
+        ],
+        [
+          "p",
+          "Contracting follows a yearly rhythm. Planning it avoids rushed negotiations and rates loaded too late to sell."
+        ],
+        [
+          "table",
+          [
+            "When",
+            "What to do"
+          ],
+          [
+            [
+              "Before the season",
+              "Review last season's results and plan volume by hotel"
+            ],
+            [
+              "Negotiation period",
+              "Meet hotels, agree rates, allotments and terms"
+            ],
+            [
+              "Loading",
+              "Load and check contracts before they go on sale"
+            ],
+            [
+              "During the season",
+              "Watch allotments, request extra rooms and handle stop-sells"
+            ],
+            [
+              "After the season",
+              "Measure each contract and pay any remaining balances"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Timing varies by destination and market."
+        ],
+        [
+          "p",
+          "During the season, stay in regular contact with your key hotels. Share what is selling, warn them early about large groups and agree quickly when dates need more rooms. Hotels give their best terms to partners who communicate well and pay on time."
+        ],
+        [
+          "h2",
+          "Common hotel contracting mistakes"
+        ],
+        [
+          "ul",
+          [
+            "Loading rates without a second check, so supplements or child rules are wrong.",
+            "Missing release dates and losing rooms you could have sold.",
+            "Accepting commitments without sales history to support them.",
+            "Stop-sells that reach some channels but not others.",
+            "Hotel payables tracked separately from bookings.",
+            "No review of contract results before renegotiating."
+          ]
+        ],
+        [
+          "h2",
+          "What hotel contracting software should do"
+        ],
+        [
+          "table",
+          [
+            "Capability",
+            "Why it matters"
+          ],
+          [
+            [
+              "Hotels, room types and rate plans by season",
+              "Turns contracts into sellable prices"
+            ],
+            [
+              "Meal plans, child policy and cancellation rules",
+              "Prevents pricing errors"
+            ],
+            [
+              "Allotments per date with release tracking",
+              "Stops overselling and wasted rooms"
+            ],
+            [
+              "Stop-sell and blackout dates",
+              "Closes sales on every channel at once"
+            ],
+            [
+              "Contracts next to supplier API rates",
+              "One search for staff and agents"
+            ],
+            [
+              "Markups by market, channel or agent",
+              "Different prices without manual work"
+            ],
+            [
+              "Branded vouchers and automatic payables",
+              "Clean operations and on-time hotel payments"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/hotel-contracting-tour-operators-checklist.jpg",
+          "Checklist for choosing hotel contracting software",
+          "Ask each vendor to load one of your real contracts."
+        ],
+        [
+          "h2",
+          "How TravelSuite ERP handles hotel contracts"
+        ],
+        [
+          "p",
+          "We make TravelSuite ERP, so judge this section as you would any vendor's claims. The hotel module lets you sell your own contracts next to live supplier rates."
+        ],
+        [
+          "ul",
+          [
+            "Hotels, room types and rate plans, with seasonal rates, meal plans, child policy and cancellation rules.",
+            "Allotments per date that reduce as you sell, with release dates tracked and stop-sell or blocked dates in one click.",
+            "Your own contracts and supplier APIs such as bedbanks side by side, using your own contracts and credentials.",
+            "Markups and discounts per hotel, supplier, market, channel or agent, as a percentage or fixed amount.",
+            "Partner agents book the same inventory with their own markup or commission.",
+            "Branded vouchers by email or WhatsApp, and a payable to the hotel created with every booking.",
+            "Makkah and Madinah hotel rooms allocated to pilgrim groups through the Hajj & Umrah module."
+          ]
+        ],
+        [
+          "p",
+          "Vendor management adds supplier profiles, KYC checks, vendor payments with due dates and ratings. Most agencies go live in 7 to 14 days."
+        ],
+        [
+          "cta",
+          "See your hotel contracts in one system",
+          "Book a free demo and we will load one of your contracts and show allotments, markups and payables in TravelSuite ERP."
+        ],
+        [
+          "links",
+          [
+            [
+              "Hotel booking",
+              "/features/hotels"
+            ],
+            [
+              "Vendor management",
+              "/features/vendors"
+            ],
+            [
+              "Tour packages",
+              "/features/tours"
+            ],
+            [
+              "B2B & B2C booking",
+              "/features/b2b"
+            ],
+            [
+              "Tour operators",
+              "/solutions/tour-operators"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Direct hotel contracts reward operators who manage them carefully: clear terms, correct rates, watched allotments and hotels paid on time. Book a free demo of TravelSuite ERP and see how your contracts could sell next to supplier rates from one system."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Direct contracts bring better rates and guaranteed rooms for hotels you sell often",
+          "Write every clause down: seasons, rates, child policy, allotment, cancellation and payment",
+          "Start with allotments; move to commitments only with strong sales history",
+          "Deduct rooms as you sell and watch every release date",
+          "Show contracted rooms next to bedbank rates and measure each contract"
+        ],
+        "faqs": [
+          [
+            "What is hotel contracting?",
+            "Hotel contracting is when a tour operator or travel agency agrees rooms and rates directly with a hotel for a period, usually with seasonal net rates, room types, meal plans, an allotment of rooms and terms for release, cancellation and payment."
+          ],
+          [
+            "What is a hotel allotment?",
+            "An allotment is a number of rooms a hotel holds for you each night at contracted rates. You can sell them until the release date, after which unsold rooms return to the hotel. Unlike a commitment, you usually do not pay for allotment rooms you release on time."
+          ],
+          [
+            "What is a release date in a hotel contract?",
+            "The release date, or release period, is how many days before arrival unsold allotment rooms return to the hotel. After it passes, new bookings for that date are usually on request."
+          ],
+          [
+            "What is the difference between an allotment and a commitment?",
+            "With an allotment you release unsold rooms by the release date without paying for them. With a commitment or guarantee you pay for the agreed rooms whether you sell them or not, usually in return for a better rate."
+          ],
+          [
+            "Should tour operators contract hotels or use bedbanks?",
+            "Most use both. Contract the hotels you sell most for better rates and guaranteed rooms, and use bedbanks or wholesalers for everything else. Software that shows contracted rooms next to bedbank rates lets staff pick the best option in one search."
+          ],
+          [
+            "Can TravelSuite ERP manage hotel contracts?",
+            "Yes. Add hotels, room types, seasonal rates, allotments, meal plans, child policy and cancellation rules, and sell them next to live supplier inventory, with markups by market, channel or agent and a payable created for every booking."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
       "slug": "travel-agency-kpis",
       "cat": "Finance",
       "icon": "i-chart",
@@ -16921,6 +17714,11 @@
           "/blog/digitize-hajj-umrah-agency"
         ],
         [
+          "read",
+          "Hotel contracting for tour operators: rates, allotments and software",
+          "/blog/hotel-contracting-tour-operators"
+        ],
+        [
           "h2",
           "Questions to ask a hotel API supplier before you sign"
         ],
@@ -22369,6 +23167,11 @@
           "read",
           "Group booking management: a guide for travel agencies",
           "/blog/group-booking-management-travel-agency"
+        ],
+        [
+          "read",
+          "Hotel contracting for tour operators: rates, allotments and software",
+          "/blog/hotel-contracting-tour-operators"
         ],
         [
           "h2",
