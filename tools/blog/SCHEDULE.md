@@ -12,6 +12,7 @@ One post per day, published in all 8 languages. Date in posts.json and ISO_DATES
 | 6 | 31 December 2026 | hotel-contracting-tour-operators | B2B | hotel contracting software |
 | 7 | 1 January 2027 | ndc-explained-travel-agency | Guides | NDC for travel agencies (needs www.iata.org; if blocked, publish row 8 instead) |
 | 8 | 2 January 2027 | travel-agency-software-saudi-arabia | Guides | travel agency software Saudi Arabia |
+| Reserve | (use if a row is blocked) | travel-supplier-management | Guides | travel supplier management (base claims on the vendors feature) |
 
 ## Pipeline for each post
 1. Write `<scratch>/<slug>/build.py` following tools/blog/BRIEF.md (model: tools/blog/examples/*.build.py, run with
