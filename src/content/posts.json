@@ -9,6 +9,730 @@
   ],
   "items": [
     {
+      "slug": "travel-agency-software-saudi-arabia",
+      "cat": "Guides",
+      "icon": "i-globe",
+      "color": "#1d6b4f",
+      "cover": "/assets/img/blog/travel-agency-software-saudi-arabia-guide.jpg",
+      "date": "1 January 2027",
+      "title": "Travel agency software in Saudi Arabia: what to look for",
+      "seoTitle": "Travel Agency Software in Saudi Arabia: A Buyer's Guide",
+      "metaDescription": "Travel agency software in Saudi Arabia: Arabic and SAR, ZATCA e-invoicing, Umrah operations, corporate travel, branches and how to compare vendors.",
+      "excerpt": "What Saudi travel agencies need from software: Arabic and SAR, ZATCA e-invoicing, Umrah and corporate work, partner agents and questions for vendors.",
+      "tags": [
+        "Travel Agency Software Saudi Arabia",
+        "ZATCA E-Invoicing",
+        "Umrah Software",
+        "Arabic Travel Software",
+        "Corporate Travel",
+        "Travel ERP"
+      ],
+      "body": [
+        [
+          "p",
+          "Travel agency software in Saudi Arabia has to handle more than bookings. Agencies sell outbound holidays to residents, serve Umrah pilgrims, manage corporate travel for companies and government suppliers, and now issue e-invoices that meet ZATCA's requirements. This guide explains what Saudi travel agencies should look for in software, how the needs differ by type of agency and which questions to ask before you choose."
+        ],
+        [
+          "p",
+          "It is written for owners and managers of travel agencies, Umrah operators and corporate travel companies in the Kingdom who are comparing systems or planning to replace spreadsheets and separate tools."
+        ],
+        [
+          "note",
+          "This article is general information, not legal or tax advice. Licensing, tax and e-invoicing rules can change, so check the relevant Saudi authorities or a qualified adviser before you act."
+        ],
+        [
+          "h2",
+          "What makes the Saudi market different"
+        ],
+        [
+          "p",
+          "Many software products are built for agencies in one market and then translated. In Saudi Arabia that rarely works well, because several things come together at once."
+        ],
+        [
+          "ul",
+          [
+            "Arabic is needed for staff and customers, often alongside English.",
+            "Prices and invoices are in SAR, with other Gulf currencies for some customers.",
+            "E-invoicing through ZATCA's FATOORA platform affects every invoice you issue.",
+            "Umrah and religious tourism bring large group operations with their own workflow.",
+            "Corporate clients expect credit terms, monthly statements and approvals.",
+            "Many agencies run several branches and partner agents across cities."
+          ]
+        ],
+        [
+          "p",
+          "Software that handles only one of these leaves staff working around the rest in spreadsheets. The aim is one system where bookings, invoices, payments and reports follow the same records."
+        ],
+        [
+          "h2",
+          "Types of travel businesses in Saudi Arabia"
+        ],
+        [
+          "table",
+          [
+            "Business type",
+            "Main work",
+            "What the software must do well"
+          ],
+          [
+            [
+              "Outbound leisure agency",
+              "Holidays, flights, hotels and visas for residents",
+              "Quotes, packages, visa files and instalments"
+            ],
+            [
+              "Umrah operator",
+              "Packages and services for pilgrims",
+              "Groups, rooms, transport, documents and profit per group"
+            ],
+            [
+              "Corporate travel company",
+              "Business travel for companies",
+              "Credit accounts, statements, approvals and reports"
+            ],
+            [
+              "B2B agency or consolidator",
+              "Selling to partner agents",
+              "Agent pricing, commission and balances"
+            ],
+            [
+              "Inbound and domestic tour operator",
+              "Tours within the Kingdom",
+              "Itineraries, departures, guides and transport"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Many agencies combine several of these. A single office may sell holidays to families, run Umrah groups in season and handle travel for a few companies. Choose software that covers the mix you have today and the one you plan for."
+        ],
+        [
+          "h2",
+          "Arabic, English and SAR"
+        ],
+        [
+          "p",
+          "Language is the first thing staff notice. Counter staff may prefer Arabic, finance may work in English, and customers expect documents in the language they read. Check both the staff screens and the customer documents."
+        ],
+        [
+          "ul",
+          [
+            "Staff screens in Arabic with a right-to-left layout, and English for those who prefer it.",
+            "Invoices, vouchers and itineraries in Arabic, English or both.",
+            "Prices, invoices and reports in SAR, with other currencies where you sell to them.",
+            "Customer names and passport details stored exactly as in the passport."
+          ]
+        ],
+        [
+          "p",
+          "Ask the vendor to show a full booking in Arabic, from customer record to invoice, not just a translated menu."
+        ],
+        [
+          "h2",
+          "ZATCA e-invoicing"
+        ],
+        [
+          "p",
+          "E-invoicing is the biggest change for Saudi agencies in recent years. ZATCA introduced it in two phases: Phase 1 requires invoices to be generated electronically, and Phase 2 requires invoicing systems to integrate with ZATCA's FATOORA platform. ZATCA brings taxpayers into Phase 2 in waves."
+        ],
+        [
+          "p",
+          "Under Phase 2, standard tax invoices to businesses are cleared by ZATCA before they reach the buyer, and simplified invoices to individual customers are reported within 24 hours. For a travel agency, that means every ticket, hotel, package, visa and service invoice has to flow through the e-invoicing process correctly, including refunds and changes as credit or debit notes."
+        ],
+        [
+          "ul",
+          [
+            "Does the software issue e-invoices from the bookings you already create?",
+            "Are credit and debit notes linked to the original invoice?",
+            "Can each branch or counter be onboarded as its own invoicing unit?",
+            "Can staff see cleared, reported and rejected invoices with ZATCA's messages?"
+          ]
+        ],
+        [
+          "p",
+          "Check ZATCA's official announcements for your wave and deadline, and ask each vendor exactly what is live today and what is still being added."
+        ],
+        [
+          "read",
+          "ZATCA e-invoicing for travel agencies: Wave 25 and the 2027 deadline",
+          "/blog/zatca-e-invoicing-travel-agency"
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-software-saudi-arabia-zatca.jpg",
+          "ZATCA e-invoicing steps for travel agencies: issue, build, clear or report, response",
+          "Every booking invoice has to flow through e-invoicing correctly."
+        ],
+        [
+          "h2",
+          "Umrah and religious tourism"
+        ],
+        [
+          "p",
+          "Umrah work brings its own operations: packages with Makkah and Madinah hotels, transport between Jeddah, Makkah and Madinah, ziyarat, service providers and pilgrims whose documents and payments must be tracked one by one."
+        ],
+        [
+          "ul",
+          [
+            "Package builder with flights, Makkah and Madinah hotels and transport.",
+            "Pilgrim registration with passport and photo.",
+            "Room allocation by double, triple and quad rooms.",
+            "Visa and document status per pilgrim.",
+            "Transport plans for transfers and ziyarat buses allocated to groups.",
+            "Manifests and rooming lists for hotels, transport companies and service providers.",
+            "Profit per package and group."
+          ]
+        ],
+        [
+          "p",
+          "Operators who contract Haram-area hotels for the season also need allotments and release dates, so rooms are allocated to groups as they fill and returned on time when they do not."
+        ],
+        [
+          "read",
+          "Hajj and Umrah software: what to look for before you buy",
+          "/blog/hajj-umrah-software"
+        ],
+        [
+          "h2",
+          "Visa services"
+        ],
+        [
+          "p",
+          "Visa work is a steady source of income for many Saudi agencies: Umrah and visit visas for people coming to the Kingdom, business visas, and visas for residents travelling to Europe, the UK and Asia. Each application has its own documents, stages and deadlines."
+        ],
+        [
+          "ul",
+          [
+            "Requirement lists by country and visa type.",
+            "Document upload and a checklist per applicant.",
+            "Application stages with the responsible staff member.",
+            "Appointment and submission dates.",
+            "Status updates to the customer by SMS, email or WhatsApp.",
+            "Visa fee, service charge and profit per application."
+          ]
+        ],
+        [
+          "p",
+          "Family and group applications should sit under one booking, with each person's status tracked separately, so staff can see at a glance who is waiting for documents."
+        ],
+        [
+          "read",
+          "Visa processing software for travel agencies: a practical guide",
+          "/blog/visa-processing-software-travel-agency"
+        ],
+        [
+          "h2",
+          "Domestic and inbound tourism"
+        ],
+        [
+          "p",
+          "Tourism within the Kingdom is growing, and more agencies now sell domestic trips and inbound tours alongside outbound travel. These trips need itineraries, fixed departures, guides and transport, priced in SAR."
+        ],
+        [
+          "ul",
+          [
+            "Day-by-day itineraries with photos and inclusions.",
+            "Fixed departures with seat inventory.",
+            "Adult, child and group pricing from supplier costs.",
+            "Transport and guide assignment, with supplier payables.",
+            "Branded brochures to share with customers and partner agents."
+          ]
+        ],
+        [
+          "read",
+          "Tour management software for travel agencies: features and pricing",
+          "/blog/tour-management-software-travel-agency"
+        ],
+        [
+          "h2",
+          "Corporate travel"
+        ],
+        [
+          "p",
+          "Corporate clients are an important part of many Saudi agencies' business. They book often, expect fast service and usually pay on credit, which makes receivables and statements as important as bookings."
+        ],
+        [
+          "ul",
+          [
+            "Customer accounts with credit terms and due dates.",
+            "Invoices from bookings and monthly statements of what is due.",
+            "Reports of spend by company, traveller or department.",
+            "Quotations and proposals for group and event travel, with validity dates.",
+            "Standard tax invoices cleared through ZATCA for business customers."
+          ]
+        ],
+        [
+          "read",
+          "Travel quotation software: send faster quotes and win more bookings",
+          "/blog/travel-quotation-software"
+        ],
+        [
+          "h2",
+          "Flights and GDS"
+        ],
+        [
+          "p",
+          "Most Saudi agencies sell flights, and many issue tickets through a GDS such as Amadeus, Sabre or Travelport, or buy from a consolidator. Decide what you need before comparing systems."
+        ],
+        [
+          "table",
+          [
+            "Setup",
+            "Typical need"
+          ],
+          [
+            [
+              "Agency without its own GDS",
+              "Record tickets bought from a consolidator, with cost, selling price and invoice"
+            ],
+            [
+              "Agency with GDS credentials",
+              "Search and issue through its own GDS connection, with tickets flowing into accounts"
+            ],
+            [
+              "B2B agency",
+              "Sell flights to partner agents with agent markup and balances"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "GDS connections use your own supplier credentials and contracts, and supplier fees are separate from software fees. Ask each vendor how long a connection takes and what it costs."
+        ],
+        [
+          "read",
+          "GDS integration for travel agencies: Amadeus, Sabre, Travelport explained",
+          "/blog/gds-integration-travel-agency"
+        ],
+        [
+          "h2",
+          "Suppliers and service providers"
+        ],
+        [
+          "p",
+          "Saudi agencies work with many suppliers: airlines and consolidators, hotels in Makkah, Madinah and other cities, transport companies, guides and Umrah service providers. Each one has contracts, documents, payment terms and a track record worth remembering."
+        ],
+        [
+          "ul",
+          [
+            "Supplier profiles with type, contacts and onboarding status.",
+            "Document and contract checks with expiry dates.",
+            "Suppliers selected on hotel, tour, visa and Umrah bookings.",
+            "Payables created from bookings, with due dates and balances.",
+            "Ratings and reviews that show which partners to keep."
+          ]
+        ],
+        [
+          "p",
+          "When every booking creates its supplier payable automatically, you always know what is due to whom, and the profit on each booking reflects its real cost."
+        ],
+        [
+          "read",
+          "Hotel contracting for tour operators: rates, allotments and software",
+          "/blog/hotel-contracting-tour-operators"
+        ],
+        [
+          "h2",
+          "Branches and partner agents"
+        ],
+        [
+          "p",
+          "Agencies with branches in several cities need each branch to work independently while owners see the whole business. Agencies that sell through partner agents need agent pricing, commission and balances."
+        ],
+        [
+          "ul",
+          [
+            "Branch-level bookings, expenses and reports, with a combined view for owners.",
+            "Staff roles so each person sees only what they need.",
+            "Partner agents with their own markup or commission.",
+            "Commission earned, paid and available per agent."
+          ]
+        ],
+        [
+          "read",
+          "B2B travel agent commission: tracking sales from booking to payout",
+          "/blog/b2b-agent-commission-payouts"
+        ],
+        [
+          "h2",
+          "Payments, receivables and accounts"
+        ],
+        [
+          "p",
+          "Travel money moves in many directions: deposits from customers, instalments for Umrah packages, credit for companies, payments to airlines, hotels and service providers, and refunds. Software should keep all of it linked to bookings."
+        ],
+        [
+          "ul",
+          [
+            "Invoices created from bookings and accepted quotations.",
+            "Payments recorded by method, such as cash, bank transfer or cheque, with partial and instalment payments.",
+            "Supplier bills and payables with due dates.",
+            "Refunds linked to the original payment.",
+            "A profit and loss report and an accounts dashboard with dues and cash flow."
+          ]
+        ],
+        [
+          "p",
+          "Ask vendors which payment methods they support today and which online payment options are built in, rather than assuming."
+        ],
+        [
+          "read",
+          "Travel agency accounting software: what it should do and how to choose",
+          "/blog/travel-agency-accounting-software"
+        ],
+        [
+          "h2",
+          "Customer communication"
+        ],
+        [
+          "p",
+          "Saudi customers often contact agencies on WhatsApp first. Enquiries, document requests and payment reminders arrive in chat, and they need to reach the right staff member and stay linked to the customer record."
+        ],
+        [
+          "ul",
+          [
+            "A shared inbox for WhatsApp, Facebook Messenger and Instagram.",
+            "Conversations assigned to staff and linked to CRM leads and customers.",
+            "Templates for common replies, in Arabic and English.",
+            "Reminders for payments, documents and travel dates."
+          ]
+        ],
+        [
+          "read",
+          "WhatsApp for travel agencies: how to turn chats into bookings",
+          "/blog/whatsapp-for-travel-agencies"
+        ],
+        [
+          "h2",
+          "Cloud, data and support"
+        ],
+        [
+          "p",
+          "Most agencies now prefer cloud software so staff can work from any branch and owners can check numbers from anywhere. Ask where data is stored, who maintains backups and security, and what support hours and languages the vendor offers."
+        ],
+        [
+          "ul",
+          [
+            "Who installs the system and moves your existing data?",
+            "Who maintains backups, SSL and updates?",
+            "Is support available during your working hours and in Arabic or English?",
+            "Can you export your data if you leave?"
+          ]
+        ],
+        [
+          "h2",
+          "Reports owners need"
+        ],
+        [
+          "p",
+          "Owners of Saudi agencies often run several lines of business at once, so reports must separate them clearly. A good system shows the whole agency and each part without building spreadsheets every month."
+        ],
+        [
+          "table",
+          [
+            "Report",
+            "What it answers"
+          ],
+          [
+            [
+              "Sales by service",
+              "How much flights, hotels, Umrah, visas and tours each sell"
+            ],
+            [
+              "Profit by service and group",
+              "Which work actually earns money"
+            ],
+            [
+              "Receivables by customer",
+              "Which companies and agents owe money, and how late"
+            ],
+            [
+              "Branch comparison",
+              "How each branch performs on sales, margin and collection"
+            ],
+            [
+              "Staff performance",
+              "Bookings, quotations and conversions per staff member"
+            ],
+            [
+              "Profit and loss",
+              "Income, expenses and net profit for any period"
+            ]
+          ]
+        ],
+        [
+          "read",
+          "Travel agency KPIs: the numbers that show if your business is healthy",
+          "/blog/travel-agency-kpis"
+        ],
+        [
+          "h2",
+          "An example week in a mid-size agency"
+        ],
+        [
+          "p",
+          "Picture an agency with two branches, a small corporate desk and an Umrah department. In one week, staff quote a family holiday and convert it to an invoice, register thirty pilgrims for a group and allocate their rooms, issue tickets for a company's staff on credit, process visit visas for a customer's relatives and follow up on overdue corporate invoices."
+        ],
+        [
+          "p",
+          "In separate tools, that week means retyping names between systems, building rooming lists by hand, chasing invoices from a spreadsheet and preparing e-invoices in yet another tool. In one system, each step creates the next: the quote becomes an invoice, the pilgrims fill the rooms, the tickets post to the company's account and every invoice follows the e-invoicing process."
+        ],
+        [
+          "note",
+          "Example scenario."
+        ],
+        [
+          "h2",
+          "Understanding the total cost"
+        ],
+        [
+          "p",
+          "Software prices are hard to compare because vendors charge in different ways: monthly subscriptions, one-time licences, per-user fees, setup fees and separate charges for modules or connections. Build a simple comparison over three years rather than looking at the first invoice."
+        ],
+        [
+          "table",
+          [
+            "Cost item",
+            "Question to ask"
+          ],
+          [
+            [
+              "Licence or subscription",
+              "Is it monthly, yearly or one-time, and per user or per agency?"
+            ],
+            [
+              "Setup and data migration",
+              "Is installation included, and who moves your existing data?"
+            ],
+            [
+              "Modules",
+              "Are Umrah, finance, B2B and e-invoicing included or extra?"
+            ],
+            [
+              "GDS and supplier connections",
+              "What does the connection cost, and are supplier fees separate?"
+            ],
+            [
+              "Hosting, backups and updates",
+              "Who pays for hosting and who maintains backups and security?"
+            ],
+            [
+              "Support and training",
+              "What is included, and what costs extra?"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "A cheaper licence can cost more once modules, connections and support are added. Ask every vendor for the same list, in writing."
+        ],
+        [
+          "h2",
+          "How to compare vendors"
+        ],
+        [
+          "table",
+          [
+            "Question",
+            "Why it matters"
+          ],
+          [
+            [
+              "Show a full booking in Arabic, from customer to invoice",
+              "Tests real language support"
+            ],
+            [
+              "Show an invoice going through ZATCA e-invoicing, or the go-live date",
+              "E-invoicing affects every invoice"
+            ],
+            [
+              "Show an Umrah group from registration to rooming list",
+              "Tests pilgrim operations"
+            ],
+            [
+              "Show a corporate account with credit and a statement",
+              "Tests receivables"
+            ],
+            [
+              "Show partner agent pricing and commission",
+              "Tests B2B sales"
+            ],
+            [
+              "Explain total cost: licence, setup, GDS and support",
+              "Avoids surprises later"
+            ],
+            [
+              "Explain how long go-live takes and who does it",
+              "Sets realistic plans"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-software-saudi-arabia-checklist.jpg",
+          "Checklist for comparing travel agency software in Saudi Arabia",
+          "Ask each vendor to show these with your own data."
+        ],
+        [
+          "cta",
+          "Comparing systems for your Saudi agency?",
+          "Book a free demo and bring one real booking, one Umrah group and one corporate client. We will run them through TravelSuite ERP."
+        ],
+        [
+          "h2",
+          "Planning the move"
+        ],
+        [
+          "p",
+          "Switching software is easier in a quiet period. For Umrah operators that usually means between peak seasons; for corporate agencies, a month without large events."
+        ],
+        [
+          "ol",
+          [
+            [
+              "List what you need:",
+              "services, branches, partner agents, languages and reports."
+            ],
+            [
+              "Check your e-invoicing timeline:",
+              "your ZATCA wave and what the new system must support by then."
+            ],
+            [
+              "Clean your data:",
+              "customers, suppliers, agents and open bookings."
+            ],
+            [
+              "Set up and train:",
+              "with real bookings from the past month."
+            ],
+            [
+              "Run in parallel briefly:",
+              "then switch fully and close the old system."
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-agency-software-saudi-arabia-plan.jpg",
+          "Plan for moving a Saudi travel agency to new software",
+          "Move in a quiet period, with real bookings for training."
+        ],
+        [
+          "h2",
+          "Common mistakes"
+        ],
+        [
+          "ul",
+          [
+            "Choosing software that is translated into Arabic but not built for right-to-left use.",
+            "Leaving e-invoicing to a separate tool that does not know your bookings.",
+            "Running Umrah groups in spreadsheets beside the main system.",
+            "Ignoring receivables for corporate clients until cash runs short.",
+            "Comparing licence prices without setup, GDS and support costs."
+          ]
+        ],
+        [
+          "h2",
+          "How TravelSuite ERP fits Saudi agencies"
+        ],
+        [
+          "p",
+          "We make TravelSuite ERP, so judge this section as you would any vendor's claims."
+        ],
+        [
+          "ul",
+          [
+            "One system for flights, hotels, tours, visas, Hajj and Umrah, transport, CRM, finance and reports.",
+            "Prices in SAR, AED, QAR and other currencies, and website translation and currencies set from the admin.",
+            "Arabic and bilingual invoice fields come with the ZATCA e-invoicing integration; ask us which staff screen languages are available for your setup.",
+            "Umrah packages with Makkah and Madinah hotels, pilgrim registration, room allocation, visa and document status, transport for ziyarat and transfers, and profit per group.",
+            "Haram-area hotel contracts with allotments, allocated to pilgrim groups.",
+            "Partner agents with commission, quotations that become invoices, and a shared WhatsApp inbox.",
+            "ZATCA FATOORA e-invoicing is being added to TravelSuite ERP; Business plan customers in Saudi Arabia get it as part of setup. Ask our team for the go-live date.",
+            "GDS API integration is on the Enterprise plan, and available as an add-on on Business."
+          ]
+        ],
+        [
+          "p",
+          "Installation is included, backups and SSL are maintained by our team, updates are included for life, and most agencies go live in 7 to 14 days."
+        ],
+        [
+          "cta",
+          "See TravelSuite ERP for a Saudi agency",
+          "Book a free demo and we will show bookings, Umrah groups, invoices and reports set up for a Saudi agency."
+        ],
+        [
+          "links",
+          [
+            [
+              "ZATCA e-invoicing",
+              "/e-invoicing/saudi-arabia"
+            ],
+            [
+              "Hajj & Umrah",
+              "/features/hajj"
+            ],
+            [
+              "Hotel booking",
+              "/features/hotels"
+            ],
+            [
+              "Finance & accounts",
+              "/features/finance"
+            ],
+            [
+              "Hajj & Umrah operators",
+              "/solutions/hajj-umrah"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The right software for a Saudi agency speaks Arabic, prices in SAR, handles e-invoicing and fits the mix of leisure, Umrah and corporate work you actually do. Book a free demo of TravelSuite ERP and see it with your own bookings."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Saudi agencies need Arabic, SAR and e-invoicing in the same system as bookings",
+          "ZATCA Phase 2 affects every invoice, including refunds as credit notes",
+          "Umrah operators need group, room, transport and document workflows",
+          "Corporate clients make receivables and statements as important as bookings",
+          "Ask vendors to show real bookings in Arabic and state what is live today"
+        ],
+        "faqs": [
+          [
+            "What should travel agency software in Saudi Arabia include?",
+            "It should cover the services you sell, such as flights, hotels, tours, visas and Umrah, with an Arabic interface, pricing and invoices in SAR, ZATCA e-invoicing, customer and supplier accounts, partner agents if you sell B2B, and reports that show profit and receivables."
+          ],
+          [
+            "Do Saudi travel agencies need ZATCA e-invoicing?",
+            "ZATCA's e-invoicing applies to taxpayers in the Kingdom in two phases, with Phase 2 integration rolled out in waves. Check ZATCA's official announcements or a qualified adviser for your obligations and deadline, and confirm with each software vendor what is live today."
+          ],
+          [
+            "Is there travel agency software in Arabic?",
+            "Yes. Look for software with Arabic staff screens in a right-to-left layout and documents such as invoices and vouchers in Arabic or both Arabic and English. Ask for a full booking demonstration in Arabic, not just a translated menu."
+          ],
+          [
+            "What do Umrah operators in Saudi Arabia need from software?",
+            "Packages with Makkah and Madinah hotels and transport, pilgrim registration with passport details, room allocation, document and visa status, transport plans for transfers and ziyarat, manifests and rooming lists, and profit per package and group."
+          ],
+          [
+            "Can TravelSuite ERP price in SAR?",
+            "Yes. TravelSuite ERP supports pricing in SAR, AED, QAR and other Gulf currencies."
+          ],
+          [
+            "Does TravelSuite ERP support ZATCA e-invoicing?",
+            "ZATCA FATOORA e-invoicing is being added to TravelSuite ERP, and Business plan customers in Saudi Arabia get it as part of setup. Ask our team for the go-live date."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
       "slug": "hotel-contracting-tour-operators",
       "cat": "B2B",
       "icon": "i-hotel",
@@ -21937,6 +22661,11 @@
           "/blog/phptravels-vs-travelopro-vs-travelsuite-erp"
         ],
         [
+          "read",
+          "Travel agency software in Saudi Arabia: what to look for",
+          "/blog/travel-agency-software-saudi-arabia"
+        ],
+        [
           "h2",
           "Where TravelSuite ERP fits among the best travel agency software"
         ],
@@ -25012,6 +25741,11 @@
           "read",
           "Checklist: how to choose the right travel ERP for your agency",
           "/blog/choosing-a-travel-erp"
+        ],
+        [
+          "read",
+          "Travel agency software in Saudi Arabia: what to look for",
+          "/blog/travel-agency-software-saudi-arabia"
         ],
         [
           "cta",
