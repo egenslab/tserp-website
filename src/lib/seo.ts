@@ -47,10 +47,7 @@ export const ORG_LD = {
   address: ["US", "MY", "BD"].map((c) => ({ "@type": "PostalAddress", addressCountry: c })),
 };
 
-/** The product itself, for search engines and AI assistants. Prices: keep in step with components/Plans.tsx. No rating: add one only from real reviews. */
-const plan = (name: string, price: number) => ({
-  "@type": "Offer", name: `${name} plan, lifetime license`, price, priceCurrency: "USD", url: SITE + "/pricing",
-});
+/** The product itself, for search engines and AI assistants. No prices: plans are quoted. No rating: add one only from real reviews. */
 export const SOFTWARE_LD = {
   "@context": "https://schema.org", "@type": "SoftwareApplication", name: "TravelSuite ERP", url: SITE + "/",
   applicationCategory: "BusinessApplication", applicationSubCategory: "Travel agency software", operatingSystem: "Web",
@@ -60,6 +57,5 @@ export const SOFTWARE_LD = {
     "Visa processing", "Tour packages", "Transport", "B2B agent portal with commission and payouts", "B2C booking website",
     "CRM and quotations", "Finance and accounting", "HR and help desk", "AI agents and AI trip planner", "WhatsApp, Messenger and Instagram inbox",
   ],
-  offers: [plan("Starter", 599), plan("Growth", 799), plan("Business", 1499)],
   publisher: { "@type": "Organization", name: "TravelSuite ERP", url: SITE + "/" },
 };

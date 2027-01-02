@@ -1,14 +1,14 @@
 import Link from "next/link";
 import Compare from "@/components/Compare";
-import Plans from "@/components/Plans";
+import Plans, { QuoteSteps } from "@/components/Plans";
 import { LifetimeIncludes, GoLive, PlanFinder, PricingProof } from "@/components/PricingSections";
 import { FaqSection, JsonLd } from "@/components/ui";
-import type { Faq } from "@/lib/content";
+import { WA, type Faq } from "@/lib/content";
 import { breadcrumbLd, faqLd, pageMeta, type Crumb } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Travel ERP Pricing & Plans — TravelSuite ERP",
-  description: "TravelSuite ERP plans for travel agencies, Hajj & Umrah operators and B2B consolidators: a one-time lifetime license with lifetime updates, priced in USD.",
+  description: "TravelSuite ERP plans for travel agencies, Hajj & Umrah operators and B2B consolidators: a one-time lifetime license with free setup and lifetime updates, quoted for your agency.",
   path: "/pricing",
 });
 
@@ -16,7 +16,8 @@ const FAQS: Faq[] = [
   ["What is a lifetime license?", "A one-time payment for your plan. Our team installs TravelSuite ERP free of charge, sets up backups and SSL, and you receive lifetime updates, installed by our team."],
   ["Which plan should I start with?", "Small agencies selling two services usually start on Starter. Agencies with a sales team and accounts start on Growth. Hajj & Umrah operators, B2B consolidators and online travel agencies usually need Business. Our team can recommend a plan in a short call."],
   ["Can I change plans later?", "Yes. You can upgrade at any time and pay only the difference between the two licenses. Your data stays exactly where it is."],
-  ["How do I buy and pay?", "Click Buy now on a plan and our team confirms the details with you on WhatsApp, then sends an invoice with the payment options for your country. Plans are priced in USD."],
+  ["Why are prices not shown on the website?", "Every agency needs a different mix of modules, users, branches and integrations. Instead of a price list, we send a written quote for the plan and add-ons that fit your agency."],
+  ["How do I get a quote and pay?", "Click Get a quote on a plan and tell our team about your agency on WhatsApp. We send a written quote, then an invoice with the payment options for your country. Quotes are in USD."],
   ["Is setup really free?", "Yes. Every plan includes setup of your domain, branding, modules and payment methods, import of your existing data from Excel and live training for your staff."],
   ["How long does it take to go live?", "Most agencies go live in 7 to 14 days. Larger setups, extra modules or custom development can take longer."],
   ["Are GDS and supplier fees included?", "No. Amadeus, Sabre, Travelport, Galileo and other suppliers charge their own fees under your contract with them. We quote separately for connecting and maintaining the integration."],
@@ -32,16 +33,21 @@ export default function PricingPage() {
       <section className="page-hero">
         <div className="container">
           <span className="pill">Pricing</span>
-          <h1>Simple plans that <span className="hl">grow with you</span></h1>
-          <p className="lead">Pay once and own a lifetime license, with lifetime updates. Every plan includes setup and training.</p>
+          <h1>Plans that fit <span className="hl">your agency</span></h1>
+          <p className="lead">Choose the plan that matches how you work and get a written quote for your agency. Every plan is a one-time lifetime license with free setup, training and lifetime updates.</p>
+          <div className="hero-ctas">
+            <a href={WA + "?text=" + encodeURIComponent("Hi, I would like a quote for TravelSuite ERP.")} target="_blank" rel="noopener" className="btn btn-lime btn-lg"><svg className="ic fill"><use href="#i-wa" /></svg>Get a quote</a>
+            <Link href="/contact" className="btn btn-outline btn-lg">Book a free demo</Link>
+          </div>
         </div>
       </section>
       <section className="section pricing-page" id="pricing">
         <div className="container">
           <Plans />
+          <QuoteSteps />
           {" "}
           <Compare />
-          <p className="note">Prices are indicative and exclude supplier fees and VAT. Lifetime licenses include free installation and lifetime updates.</p>
+          <p className="note">Quotes are in USD and exclude supplier fees and VAT. Lifetime licenses include free installation and lifetime updates.</p>
         </div>
       </section>
       <PlanFinder />

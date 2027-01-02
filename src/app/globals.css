@@ -2254,3 +2254,26 @@ button.ai-card { border: 0; font: inherit; color: inherit; text-align: start; cu
 @media (max-width: 760px) {
   .ei-cta { grid-template-columns: 1fr; padding: 28px 22px; }
 }
+
+/* Quote-based plans */
+.plan-trust { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 22px; padding: 0; margin: 0 0 34px; }
+.plan-trust li { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; font-size: .92rem; color: var(--ink); }
+.plan-trust .ic { width: 16px; height: 16px; color: var(--forest-2); }
+.plan-top { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+.plan-top h3 { margin: 0; }
+.plan-ico { flex: none; margin: 0; }
+.plan.featured .plan-ico { background: rgba(146, 239, 89, .16); }
+.plan.featured .plan-ico svg { stroke: var(--lime); }
+.plan-scale { font-size: .82rem; font-weight: 700; color: var(--forest-2); background: rgba(146, 239, 89, .14); border-radius: 999px; padding: 5px 12px; align-self: flex-start; margin: 4px 0 18px; }
+.plan.featured .plan-scale { color: var(--lime); background: rgba(146, 239, 89, .12); }
+.plan-demo { display: block; text-align: center; font-weight: 700; font-size: .9rem; color: var(--forest); margin-top: 10px; text-decoration: underline; text-underline-offset: 3px; }
+.plan.featured .plan-demo { color: var(--lime); }
+.plan li.plan-lead { padding-left: 0; font-weight: 700; color: var(--ink); }
+.plan li.plan-lead::before { display: none; }
+.plan.featured li.plan-lead { color: var(--white); }
+.quote-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
+.quote-step { position: relative; background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 24px 22px; }
+.quote-step h4 { margin: 12px 0 6px; }
+.quote-step p { margin: 0; color: var(--muted); font-size: .92rem; }
+.qs-num { position: absolute; top: 18px; right: 20px; font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; color: rgba(12, 59, 46, .12); }
+@media (max-width: 860px) { .quote-steps { grid-template-columns: 1fr; } }

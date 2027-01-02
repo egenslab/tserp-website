@@ -18,8 +18,8 @@ export function GET() {
     "",
     "TravelSuite ERP is a division of Egens Lab Limited, with offices in the USA, Malaysia and Bangladesh, and serves agencies " +
       "in Bangladesh, Malaysia, Indonesia, the Gulf (Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain), Egypt, Jordan, Türkiye, the UK and the USA. " +
-      "Plans are one-time lifetime licences with free installation and lifetime updates: Starter $599, " +
-      "Growth $799, Business $1,499, Enterprise custom. Most agencies go live in 7 to 14 days. GDS API integration is part of the Enterprise plan. " +
+      "Plans (Starter, Growth, Business, Enterprise) are one-time lifetime licences with free installation and lifetime updates, quoted for each agency. " +
+      "Most agencies go live in 7 to 14 days. GDS API integration is part of the Enterprise plan. " +
       "E-invoicing for 8 countries is being added on the Business plan. The website is available in English, Arabic, Bangla, Chinese, " +
       "Indonesian, Malay, Thai, Turkish and Urdu.",
     "",
@@ -39,7 +39,7 @@ export function GET() {
     ...POSTS.map((p) => link(p.title, `/blog/${p.slug}`, p.metaDescription ?? p.excerpt)),
     "",
     "## Company",
-    link("Pricing", "/pricing", "Plans, yearly discount, lifetime licence and what is included."),
+    link("Pricing", "/pricing", "Plans, add-ons, lifetime licence and how to get a quote."),
     link("Success stories", "/success-stories", "Agency websites built on TravelSuite ERP."),
     link("Contact", "/contact", "Request a demo; the team replies within one business day."),
     "",
