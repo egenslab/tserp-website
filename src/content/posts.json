@@ -9,6 +9,899 @@
   ],
   "items": [
     {
+      "slug": "travel-supplier-management",
+      "cat": "Guides",
+      "icon": "i-handshake",
+      "color": "#2f5d7a",
+      "cover": "/assets/img/blog/travel-supplier-management-guide.jpg",
+      "date": "2 January 2027",
+      "title": "Travel supplier management: from onboarding to payment",
+      "seoTitle": "Travel Supplier Management: A Guide for Travel Agencies",
+      "metaDescription": "Travel supplier management for agencies: onboarding, verification and expiry, contracts, commission, paying suppliers on time, ratings and software.",
+      "excerpt": "How travel agencies manage suppliers: onboarding and checks, document expiry, linking suppliers to bookings, commission, payments, ratings and KPIs.",
+      "tags": [
+        "Travel Supplier Management",
+        "Vendor Management",
+        "Supplier Payments",
+        "Travel Agency Operations",
+        "Supplier KYC",
+        "Tour Operators"
+      ],
+      "body": [
+        [
+          "p",
+          "Travel supplier management is how an agency chooses, checks, books, pays and reviews the hotels, tour operators, transport companies, guides, visa partners and service providers it works with. Suppliers deliver almost everything your customers experience, so weak supplier control shows up as service failures, missed payments and margins that are lower than you thought. This guide explains how to manage travel suppliers from onboarding to payment and review."
+        ],
+        [
+          "p",
+          "It is written for owners, operations managers and accounts teams at travel agencies, tour operators and Umrah operators who work with dozens of suppliers and track them in spreadsheets, email and chat."
+        ],
+        [
+          "h2",
+          "Why supplier management matters"
+        ],
+        [
+          "p",
+          "A travel agency sells promises that other companies keep. The hotel provides the room, the transport company sends the car, the guide meets the group. When a supplier fails, the customer blames you, not them."
+        ],
+        [
+          "ul",
+          [
+            "Service quality depends on suppliers you do not control day to day.",
+            "Most of the money you collect passes to suppliers, so payables are your largest cost.",
+            "Expired contracts or documents can leave you selling services you cannot deliver.",
+            "Without records, you keep using suppliers who cause problems and forget those who perform well.",
+            "Margins are only accurate when every supplier cost is linked to its booking."
+          ]
+        ],
+        [
+          "p",
+          "Good supplier management does not need a procurement department. It needs a clear process and one place where supplier information, bookings and payments meet."
+        ],
+        [
+          "h2",
+          "Types of travel suppliers"
+        ],
+        [
+          "table",
+          [
+            "Supplier type",
+            "Examples",
+            "What to track"
+          ],
+          [
+            [
+              "Accommodation",
+              "Hotels, resorts, apartments",
+              "Contracts, rates, allotments, cancellation terms"
+            ],
+            [
+              "Ground services",
+              "Transport companies, drivers, guides",
+              "Vehicles, licences, prices per route or day"
+            ],
+            [
+              "Tour and activity providers",
+              "Local operators, attractions, excursions",
+              "Prices, schedules, group sizes, terms"
+            ],
+            [
+              "Visa and document partners",
+              "Visa centres, document services",
+              "Fees, processing times, requirements"
+            ],
+            [
+              "Religious tourism providers",
+              "Umrah and Hajj service providers",
+              "Agreements, packages, documents, payments"
+            ],
+            [
+              "Flight suppliers",
+              "Airlines, consolidators, GDS",
+              "Fares, credit terms, settlement"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Each type needs slightly different information, but the lifecycle is the same: onboard, verify, assign, book, pay and review."
+        ],
+        [
+          "h2",
+          "The supplier lifecycle"
+        ],
+        [
+          "ol",
+          [
+            [
+              "Add the supplier:",
+              "profile with type, contacts and onboarding status."
+            ],
+            [
+              "Verify and approve:",
+              "check documents and contracts against your rules before the supplier goes active."
+            ],
+            [
+              "Assign services:",
+              "link the supplier to the hotel, tour, visa or Umrah services they provide."
+            ],
+            [
+              "Take bookings:",
+              "each booking records the supplier, the cost and what you owe."
+            ],
+            [
+              "Pay the supplier:",
+              "track payable, paid and due amounts against due dates."
+            ],
+            [
+              "Review:",
+              "rate the supplier and decide who to keep, grow or replace."
+            ]
+          ]
+        ],
+        [
+          "flow",
+          [
+            "Add",
+            "Verify",
+            "Assign",
+            "Book",
+            "Pay",
+            "Review"
+          ],
+          "From onboarding to review."
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-supplier-management-lifecycle.jpg",
+          "Travel supplier lifecycle: add, verify, assign, book, pay and review",
+          "The same six steps for every supplier."
+        ],
+        [
+          "h2",
+          "Onboarding new suppliers"
+        ],
+        [
+          "p",
+          "Onboarding is where most problems can be prevented. A supplier added in a hurry, without checks, is the one that causes trouble in peak season."
+        ],
+        [
+          "table",
+          [
+            "Item",
+            "Why it matters"
+          ],
+          [
+            [
+              "Legal name and registration",
+              "Confirms who you are contracting with"
+            ],
+            [
+              "Contacts for sales, operations and accounts",
+              "Gets the right person quickly when something goes wrong"
+            ],
+            [
+              "Licences and permits",
+              "Ensures the supplier is allowed to operate"
+            ],
+            [
+              "Insurance, where relevant",
+              "Protects customers and your agency"
+            ],
+            [
+              "Bank and payment details",
+              "Prevents payment errors and fraud"
+            ],
+            [
+              "Contract and price list",
+              "Sets what was agreed and for how long"
+            ],
+            [
+              "Cancellation and refund terms",
+              "Decides who pays when plans change"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Required documents vary by country and supplier type. Follow local rules and your own policy."
+        ],
+        [
+          "p",
+          "Keep onboarding status separate from operating status. A supplier can be approved but not yet used, active, temporarily paused or ended. Staff should only be able to assign suppliers who are approved and active."
+        ],
+        [
+          "h2",
+          "Verification and document expiry"
+        ],
+        [
+          "p",
+          "Supplier documents expire: licences, insurance policies, vehicle permits and contracts all have end dates. An expired document can make a service illegal or leave you without cover when something goes wrong."
+        ],
+        [
+          "ul",
+          [
+            "Record the expiry date of every important document and contract.",
+            "Set rules for which documents each supplier type must have.",
+            "Get alerts before documents and contracts expire, not after.",
+            "Pause suppliers automatically or manually when required documents lapse.",
+            "Keep an approval queue for new suppliers, so nobody is activated without a check."
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-supplier-management-kyc.jpg",
+          "Supplier verification checklist: registration, licences, insurance, bank details, contract and expiry dates",
+          "Check before activating and watch expiry dates."
+        ],
+        [
+          "h2",
+          "Contracts and prices"
+        ],
+        [
+          "p",
+          "Supplier contracts set prices, validity, payment terms and cancellation rules. When contracts live in email attachments, staff quote old prices, miss renewals and forget terms that would have saved money."
+        ],
+        [
+          "ul",
+          [
+            "Store each contract with its validity dates and key terms.",
+            "Record net prices or commission per service.",
+            "Note payment terms: deposit, credit period and due dates.",
+            "Review contracts before renewal with data on what you sold and how the supplier performed."
+          ]
+        ],
+        [
+          "read",
+          "Hotel contracting for tour operators: rates, allotments and software",
+          "/blog/hotel-contracting-tour-operators"
+        ],
+        [
+          "h2",
+          "Assigning suppliers to services"
+        ],
+        [
+          "p",
+          "Every service you sell should know which supplier delivers it. When staff create a hotel, tour, visa or Umrah booking, the supplier should be selected on the booking itself, not written in a note."
+        ],
+        [
+          "p",
+          "This single step is what connects operations and accounts. Once the supplier is on the booking, the cost, the payable and the supplier's booking list all follow without anyone retyping them."
+        ],
+        [
+          "table",
+          [
+            "On the booking",
+            "What follows automatically"
+          ],
+          [
+            [
+              "Supplier selected",
+              "Booking appears in the supplier's list"
+            ],
+            [
+              "Cost or commission recorded",
+              "Margin on the booking is accurate"
+            ],
+            [
+              "Payable created",
+              "Accounts know what is due and when"
+            ],
+            [
+              "Travel date",
+              "Operations see upcoming services per supplier"
+            ]
+          ]
+        ],
+        [
+          "h2",
+          "Commission and net pricing"
+        ],
+        [
+          "p",
+          "Suppliers pay you in one of two ways. With net pricing, the supplier gives you a net cost and you add your margin. With commission, the supplier sets the selling price and pays you a percentage or fixed amount."
+        ],
+        [
+          "table",
+          [
+            "Model",
+            "Example",
+            "What to record"
+          ],
+          [
+            [
+              "Net pricing",
+              "Net cost $400, you sell at $460",
+              "Net cost, selling price, margin"
+            ],
+            [
+              "Percentage commission",
+              "Selling price $500, 10% commission",
+              "Selling price, commission, payout to supplier"
+            ],
+            [
+              "Fixed commission",
+              "Selling price $500, $40 commission",
+              "Selling price, commission, payout to supplier"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data."
+        ],
+        [
+          "p",
+          "Save the commission and payable on each booking at the time it is made. If rates change later, past bookings keep the terms that applied when they were sold, and reports stay correct."
+        ],
+        [
+          "h2",
+          "Agency mode and marketplace mode"
+        ],
+        [
+          "p",
+          "Some agencies buy from suppliers and resell under their own name. Others also let suppliers offer their own services through the agency's channels, taking a commission on each sale. The second model works like a marketplace."
+        ],
+        [
+          "ul",
+          [
+            [
+              "Agency mode:",
+              "you sell your own products, with suppliers delivering behind the scenes."
+            ],
+            [
+              "Marketplace mode:",
+              "suppliers own some services, and your default commission applies to their bookings, while your in-house products remain available."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Decide which model fits your business before you set up suppliers, because it affects commission, payouts and who the customer sees as the seller."
+        ],
+        [
+          "cta",
+          "Tracking suppliers in spreadsheets?",
+          "Book a free demo and bring your supplier list. We will show onboarding, bookings and payables for your suppliers in TravelSuite ERP."
+        ],
+        [
+          "h2",
+          "Paying suppliers on time"
+        ],
+        [
+          "p",
+          "Late payments damage supplier relationships faster than anything else. Early payments strain your cash. The aim is to pay exactly when due, with a clear record of what was paid for which booking."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Create the payable from the booking:",
+              "amount, supplier and due date from the payment terms."
+            ],
+            [
+              "Review upcoming payables weekly:",
+              "against expected customer collections."
+            ],
+            [
+              "Approve and pay:",
+              "recording the method and reference."
+            ],
+            [
+              "Match payments to bookings:",
+              "so partial payments and balances are clear."
+            ],
+            [
+              "Flag overdue payables:",
+              "and agree dates with the supplier before they chase you."
+            ]
+          ]
+        ],
+        [
+          "table",
+          [
+            "Supplier",
+            "Bookings",
+            "Payable",
+            "Paid",
+            "Due",
+            "Status"
+          ],
+          [
+            [
+              "Hotel 01",
+              "12",
+              "$8,400",
+              "$6,000",
+              "$2,400",
+              "Due this week"
+            ],
+            [
+              "Transport 01",
+              "9",
+              "$1,350",
+              "$1,350",
+              "$0",
+              "Paid"
+            ],
+            [
+              "Guide 01",
+              "4",
+              "$600",
+              "$0",
+              "$600",
+              "Overdue"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Example data."
+        ],
+        [
+          "read",
+          "Travel agency accounting software: what it should do and how to choose",
+          "/blog/travel-agency-accounting-software"
+        ],
+        [
+          "h2",
+          "When a supplier fails"
+        ],
+        [
+          "p",
+          "Even good suppliers fail sometimes: a hotel overbooks, a car does not arrive, a guide falls ill. How you respond decides whether the customer remembers the problem or the rescue."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Act for the customer first:",
+              "find an alternative quickly, even at extra cost."
+            ],
+            [
+              "Record what happened:",
+              "date, booking, supplier, impact and what you did."
+            ],
+            [
+              "Agree who pays:",
+              "check the contract and discuss compensation with the supplier."
+            ],
+            [
+              "Update the supplier's rating:",
+              "so the incident is remembered in future decisions."
+            ],
+            [
+              "Review patterns:",
+              "one incident is bad luck; repeated incidents need action."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Keep a short list of backup suppliers for each destination and service. When the main hotel or transport company cannot deliver, staff should know who to call without searching."
+        ],
+        [
+          "h2",
+          "Peak season and supplier capacity"
+        ],
+        [
+          "p",
+          "Peak periods such as school holidays, Ramadan and Umrah seasons, and major events test every supplier at once. Rooms, vehicles and guides run short, and suppliers favour the partners who planned early and pay reliably."
+        ],
+        [
+          "ul",
+          [
+            "Confirm capacity with key suppliers weeks before peak dates.",
+            "Share expected volumes so suppliers can plan staff and vehicles.",
+            "Clear overdue payables before peak season starts.",
+            "Agree how last-minute changes and extra services will be priced."
+          ]
+        ],
+        [
+          "h2",
+          "Rating and reviewing suppliers"
+        ],
+        [
+          "p",
+          "Memory is a poor way to judge suppliers. The transport company that was late twice last season, the hotel that upgraded your customers without being asked, the guide customers keep praising: record it while it is fresh."
+        ],
+        [
+          "ul",
+          [
+            "Rate suppliers after services, with a score and short feedback.",
+            "Note quality signals such as punctuality, communication and problem handling.",
+            "Moderate reviews before they are shared, so they stay fair and factual.",
+            "Rank suppliers by ratings and completed services.",
+            "Use ratings in contract reviews and when choosing suppliers for important groups."
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-supplier-management-review.jpg",
+          "Supplier review: ratings, feedback, completed services and ranking",
+          "Record performance while it is fresh."
+        ],
+        [
+          "h2",
+          "Supplier KPIs"
+        ],
+        [
+          "table",
+          [
+            "KPI",
+            "What it shows"
+          ],
+          [
+            [
+              "Bookings and spend per supplier",
+              "Where your money goes"
+            ],
+            [
+              "Average rating",
+              "Service quality as customers and staff see it"
+            ],
+            [
+              "Complaints or issues",
+              "Problems to address or suppliers to replace"
+            ],
+            [
+              "Payables overdue",
+              "Relationship risk and cash planning"
+            ],
+            [
+              "Documents expiring soon",
+              "Compliance risk"
+            ],
+            [
+              "Margin per supplier",
+              "Which partners are most profitable to work with"
+            ]
+          ]
+        ],
+        [
+          "read",
+          "Travel agency KPIs: the numbers that show if your business is healthy",
+          "/blog/travel-agency-kpis"
+        ],
+        [
+          "h2",
+          "Suppliers for Umrah and group operations"
+        ],
+        [
+          "p",
+          "Umrah and group operators depend on a few critical suppliers: hotels near the Haram, transport companies for transfers and ziyarat, and service providers who handle arrangements on the ground. One failure affects a whole group."
+        ],
+        [
+          "ul",
+          [
+            "Keep service provider and guide records with contacts and agreements.",
+            "Link hotels and transport to each group, with costs posted against the group.",
+            "Check documents and agreements before each season.",
+            "Review supplier performance after each group returns."
+          ]
+        ],
+        [
+          "read",
+          "Group booking management: a guide for travel agencies",
+          "/blog/group-booking-management-travel-agency"
+        ],
+        [
+          "h2",
+          "A daily supplier dashboard"
+        ],
+        [
+          "p",
+          "Managers do not need to see every supplier every day. They need to see the exceptions: what needs a decision or action today. A good dashboard shows only those."
+        ],
+        [
+          "table",
+          [
+            "Exception",
+            "Action"
+          ],
+          [
+            [
+              "New suppliers waiting for approval",
+              "Check documents and approve or reject"
+            ],
+            [
+              "Contracts expiring soon",
+              "Start renewal or find alternatives"
+            ],
+            [
+              "Documents expiring soon",
+              "Request updated documents"
+            ],
+            [
+              "Payables due this week",
+              "Approve payments"
+            ],
+            [
+              "Open supplier bookings for upcoming travel",
+              "Confirm services are arranged"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "When the list is empty, nothing needs attention. When it grows, the right person knows exactly what to do."
+        ],
+        [
+          "h2",
+          "Communicating with suppliers"
+        ],
+        [
+          "p",
+          "Clear communication prevents most supplier problems. Send booking details in a consistent format, confirm changes in writing and keep every message linked to the booking, not lost in a personal chat."
+        ],
+        [
+          "ul",
+          [
+            "Send confirmations with names, dates, services and special requests.",
+            "Confirm every change and cancellation in writing.",
+            "Send rooming lists, manifests and transport lists before the supplier's deadline.",
+            "Share feedback, good and bad, after services."
+          ]
+        ],
+        [
+          "h2",
+          "Negotiating with suppliers"
+        ],
+        [
+          "p",
+          "Supplier data is your strongest negotiating tool. When you can show a hotel how many room nights you sold last year, how quickly you paid and how few problems your customers caused, you negotiate from facts instead of hopes."
+        ],
+        [
+          "ul",
+          [
+            "Bring volume by supplier, season and service to every negotiation.",
+            "Show your payment record: on-time payments earn better rates and terms.",
+            "Ask for better cancellation terms or credit periods, not only lower prices.",
+            "Compare offers from two or three suppliers for the same service.",
+            "Agree how rates change if your volume grows or falls."
+          ]
+        ],
+        [
+          "p",
+          "Good negotiations are repeated every season. Keep notes of what was agreed and whether the supplier delivered it."
+        ],
+        [
+          "h2",
+          "Common supplier management mistakes"
+        ],
+        [
+          "ul",
+          [
+            "Activating suppliers without checking licences, insurance or bank details.",
+            "Missing document and contract expiry dates.",
+            "Writing the supplier in a note instead of on the booking.",
+            "Tracking payables in a separate spreadsheet.",
+            "Relying on memory instead of ratings when choosing suppliers.",
+            "Renewing contracts without looking at what was sold and how the supplier performed."
+          ]
+        ],
+        [
+          "h2",
+          "Who owns supplier management"
+        ],
+        [
+          "p",
+          "In small agencies the owner often handles suppliers personally. As the agency grows, that knowledge must move into a system and be shared across teams, or it leaves when a key person does."
+        ],
+        [
+          "table",
+          [
+            "Team",
+            "Responsibility"
+          ],
+          [
+            [
+              "Operations",
+              "Assign suppliers to bookings, confirm services and report issues"
+            ],
+            [
+              "Accounts",
+              "Record payables, pay on time and reconcile balances"
+            ],
+            [
+              "Compliance or admin",
+              "Check documents, approve new suppliers and watch expiry dates"
+            ],
+            [
+              "Management",
+              "Negotiate contracts, review performance and choose strategic partners"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Give each team the access it needs and no more. Operations staff do not need bank details, and accounts staff do not need to change contracts."
+        ],
+        [
+          "h2",
+          "Moving from spreadsheets"
+        ],
+        [
+          "p",
+          "Most agencies start with a spreadsheet of supplier names and phone numbers. Moving to a proper system is easier than it looks if you do it in steps."
+        ],
+        [
+          "ol",
+          [
+            [
+              "Clean the list:",
+              "remove duplicates and suppliers you no longer use."
+            ],
+            [
+              "Add the essentials first:",
+              "name, type, contacts, payment terms and active status."
+            ],
+            [
+              "Add documents and expiry dates:",
+              "starting with your most-used suppliers."
+            ],
+            [
+              "Link new bookings to suppliers:",
+              "from the day you switch, so payables build up automatically."
+            ],
+            [
+              "Add ratings as services complete:",
+              "so performance data grows over time."
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Within a season, you will have a supplier record that shows who you work with, what you owe and who performs best."
+        ],
+        [
+          "h2",
+          "What supplier management software should do"
+        ],
+        [
+          "table",
+          [
+            "Capability",
+            "Why it matters"
+          ],
+          [
+            [
+              "Supplier profiles with type and status",
+              "One source of truth for every supplier"
+            ],
+            [
+              "Verification rules and expiry alerts",
+              "Prevents working with unverified suppliers"
+            ],
+            [
+              "Suppliers selected on booking forms",
+              "Connects operations, costs and payables"
+            ],
+            [
+              "Commission and payable saved per booking",
+              "Keeps margins and reports accurate"
+            ],
+            [
+              "Supplier payments with due dates",
+              "On-time payments and clear balances"
+            ],
+            [
+              "Ratings, reviews and ranking",
+              "Better choices and stronger negotiations"
+            ],
+            [
+              "A dashboard of exceptions",
+              "Shows only what needs action today"
+            ]
+          ]
+        ],
+        [
+          "image",
+          "/assets/img/blog/travel-supplier-management-checklist.jpg",
+          "Checklist for choosing travel supplier management software",
+          "Ask each vendor to show these with your own suppliers."
+        ],
+        [
+          "h2",
+          "How TravelSuite ERP handles suppliers"
+        ],
+        [
+          "p",
+          "We make TravelSuite ERP, so judge this section as you would any vendor's claims. The vendor management module covers the whole supplier lifecycle."
+        ],
+        [
+          "ul",
+          [
+            "Vendor profiles with reusable types, contacts, onboarding status and operation status.",
+            "KYC verification and expiry rules, an approval queue for new vendors and alerts for contracts and documents expiring soon.",
+            "Vendors selected on hotel, tour, visa and Hajj & Umrah forms, creating vendor services with price, commission and payout.",
+            "Vendor bookings that save a snapshot of commission and payable, and vendor payments with due dates and balances from the shared accounts records.",
+            "Agency mode or marketplace mode, with a default commission as a percentage or fixed amount.",
+            "Moderated reviews with ratings and a vendor leaderboard.",
+            "A vendor dashboard showing active vendors, pending onboarding, pending payables and the exceptions that need action."
+          ]
+        ],
+        [
+          "p",
+          "Supplier costs also flow into expenses and the profit and loss report. Most agencies go live in 7 to 14 days."
+        ],
+        [
+          "cta",
+          "See your suppliers in one system",
+          "Book a free demo and we will set up a few of your suppliers in TravelSuite ERP, from onboarding to payment."
+        ],
+        [
+          "links",
+          [
+            [
+              "Vendor management",
+              "/features/vendors"
+            ],
+            [
+              "Hotel booking",
+              "/features/hotels"
+            ],
+            [
+              "Expenses",
+              "/features/expenses"
+            ],
+            [
+              "Finance & accounts",
+              "/features/finance"
+            ],
+            [
+              "Tour operators",
+              "/solutions/tour-operators"
+            ],
+            [
+              "Pricing",
+              "/pricing"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Strong supplier management means checked partners, services linked to bookings, payments made on time and performance you can measure. Book a free demo of TravelSuite ERP and see your suppliers managed from one place."
+        ]
+      ],
+      "extra": {
+        "takeaways": [
+          "Suppliers deliver what customers experience, so control them like your own service",
+          "Verify suppliers before activating them and watch every expiry date",
+          "Select the supplier on the booking so costs and payables follow automatically",
+          "Pay exactly when due, with payments matched to bookings",
+          "Rate suppliers after services and use the data in contract reviews"
+        ],
+        "faqs": [
+          [
+            "What is travel supplier management?",
+            "Travel supplier management is the process of choosing, verifying, booking, paying and reviewing the hotels, transport companies, guides, tour operators, visa partners and service providers a travel agency works with, so services are delivered well and costs are accurate."
+          ],
+          [
+            "How should a travel agency onboard a new supplier?",
+            "Record the supplier's legal details and contacts, check licences, insurance and bank details, store the contract and price list with validity dates, and approve the supplier before staff can assign it to bookings."
+          ],
+          [
+            "Why link suppliers to bookings?",
+            "When the supplier is selected on the booking, its cost, commission and payable follow automatically. Margins are accurate, accounts know what is due and operations can see upcoming services for each supplier."
+          ],
+          [
+            "What is the difference between net pricing and commission?",
+            "With net pricing, the supplier gives you a net cost and you add your margin. With commission, the supplier sets the selling price and you earn a percentage or fixed amount on each sale."
+          ],
+          [
+            "How do you measure supplier performance?",
+            "Track bookings and spend per supplier, ratings and feedback after services, complaints, overdue payables, documents expiring soon and margin per supplier, and review them before renewing contracts."
+          ],
+          [
+            "Does TravelSuite ERP include supplier management?",
+            "Yes. Vendor management includes vendor profiles, KYC verification and expiry rules, vendors selected on hotel, tour, visa and Hajj & Umrah bookings, commission and payable snapshots, vendor payments, and moderated reviews with a leaderboard."
+          ]
+        ]
+      },
+      "read": 14
+    },
+    {
       "slug": "travel-agency-software-saudi-arabia",
       "cat": "Guides",
       "icon": "i-globe",
@@ -1317,6 +2210,11 @@
           "read",
           "Travel agency KPIs: the numbers that show if your business is healthy",
           "/blog/travel-agency-kpis"
+        ],
+        [
+          "read",
+          "Travel supplier management: from onboarding to payment",
+          "/blog/travel-supplier-management"
         ],
         [
           "h2",
@@ -9266,6 +10164,11 @@
           "read",
           "Travel agency accounting software: what it should do and how to choose",
           "/blog/travel-agency-accounting-software"
+        ],
+        [
+          "read",
+          "Travel supplier management: from onboarding to payment",
+          "/blog/travel-supplier-management"
         ],
         [
           "h2",
