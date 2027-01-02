@@ -5504,11 +5504,11 @@
           [
             [
               "Hajj and Umrah module with accounting",
-              "Growth, $799 one-time"
+              "Growth"
             ],
             [
               "Partner agents with commission and payouts",
-              "Business, $1,499 one-time"
+              "Business"
             ],
             [
               "Coretax e-Faktur connection, being added",
@@ -5609,7 +5609,7 @@
           ],
           [
             "How much does Umrah software cost in Indonesia?",
-            "Vendors charge by subscription, licence, user or booking. Compare the total over three years, including users, branches, partner agents and support. In TravelSuite ERP, the Growth plan with the Hajj and Umrah module and accounting is a one-time licence of $799, excluding supplier fees and tax."
+            "Vendors charge by subscription, licence, user or booking. Compare the total over three years, including users, branches, partner agents and support. In TravelSuite ERP, the Hajj and Umrah module with accounting is on the Growth plan, sold as a one-time licence and quoted for your agency, excluding supplier fees and tax."
           ],
           [
             "Can partner agents use the system?",
@@ -6742,32 +6742,27 @@
           "table",
           [
             "Plan",
-            "Price",
             "Users and branches",
             "Main contents"
           ],
           [
             [
               "Starter",
-              "$599",
               "3 users, 1 branch",
               "Website, any 2 booking modules, CRM, invoices"
             ],
             [
               "Growth",
-              "$799",
               "10 users, 2 branches",
               "All booking modules, accounting, expenses"
             ],
             [
               "Business",
-              "$1,499",
               "Unlimited users, 5 branches",
               "B2B agents, HR, help desk, AI agents"
             ],
             [
               "Enterprise",
-              "Custom",
               "Tailored",
               "GDS integration, mobile apps, custom work"
             ]
@@ -7192,7 +7187,7 @@
           ],
           [
             "How much does travel agency software cost in Bangladesh?",
-            "It depends on whether you pay a subscription, a one-time licence or a custom development fee. Compare the total for three years, including users, branches, connections and support. TravelSuite ERP is sold as a one-time licence starting at $599 for the Starter plan, excluding supplier fees and VAT."
+            "It depends on whether you pay a subscription, a one-time licence or a custom development fee. Compare the total for three years, including users, branches, connections and support. TravelSuite ERP is sold as a one-time licence, quoted for the plan and modules you need, excluding supplier fees and VAT."
           ],
           [
             "Can a small agency use travel software without IATA accreditation?",
@@ -7343,7 +7338,7 @@
               "TravelSuite ERP",
               "Booking and back office in one database",
               "One-time licence",
-              "$599 to $1,499, Enterprise custom"
+              "By quote, one-time licence"
             ]
           ]
         ],
@@ -7614,9 +7609,9 @@
           ],
           [
             [
-              "Published price",
+              "Price",
               "By quote",
-              "$599, $799 and $1,499"
+              "By quote, one-time licence"
             ],
             [
               "Source code",
@@ -8012,7 +8007,7 @@
         ],
         [
           "p",
-          "TravelSuite ERP is the stronger fit when one system has to cover several services, branches and teams, and when a published price and a short setup matter more than custom development."
+          "TravelSuite ERP is the stronger fit when one system has to cover several services, branches and teams, and when a one-time licence and a short setup matter more than custom development."
         ],
         [
           "sources",
@@ -8843,11 +8838,11 @@
           [
             [
               "Hajj and Umrah module with accounting",
-              "Growth, $799 one-time"
+              "Growth"
             ],
             [
               "Sub-agents with commission and payouts",
-              "Business, $1,499 one-time"
+              "Business"
             ],
             [
               "Direct GDS integration",
@@ -8956,7 +8951,7 @@
           ],
           [
             "How much does Umrah software cost in Malaysia?",
-            "Vendors charge by subscription, licence, user or booking. Compare the three-year total including users, branches and support. In TravelSuite ERP, the Growth plan with the Hajj and Umrah module and accounting is a one-time licence of $799, excluding supplier fees and tax."
+            "Vendors charge by subscription, licence, user or booking. Compare the three-year total including users, branches and support. In TravelSuite ERP, the Hajj and Umrah module with accounting is on the Growth plan, sold as a one-time licence and quoted for your agency, excluding supplier fees and tax."
           ],
           [
             "How long does setup take?",
@@ -23584,19 +23579,19 @@
           "ul",
           [
             [
-              "Starter, $599 one-time:",
+              "Starter:",
               "agency website with B2C booking, any two booking modules, CRM, invoices and payments, a WhatsApp inbox, 3 staff users and 1 branch."
             ],
             [
-              "Growth, $799 one-time:",
+              "Growth:",
               "all booking modules, finance and accounting, expenses, a Messenger and Instagram inbox, 10 staff users and 2 branches."
             ],
             [
-              "Business, $1,499 one-time:",
+              "Business:",
               "B2B agents with commission and payouts, HR, help desk and workflows, AI agents and an AI trip planner, unlimited users and 5 branches."
             ],
             [
-              "Enterprise, custom price:",
+              "Enterprise:",
               "GDS API integrations, Android and iOS apps, source code and custom development, and a dedicated account manager."
             ]
           ]
@@ -24844,7 +24839,7 @@
         ],
         [
           "p",
-          "TravelSuite ERP is sold as one-time lifetime licenses with no monthly fee: Starter at $599, Growth at $799 and Business at $1,499, with Enterprise on a custom contract. Starter includes any two booking modules, Growth includes all booking modules with finance and accounting, and Business adds B2B agents with commission and payouts."
+          "TravelSuite ERP is sold as one-time lifetime licenses with no monthly fee, in four plans: Starter, Growth, Business and Enterprise, each quoted for your agency. Starter includes any two booking modules, Growth includes all booking modules with finance and accounting, and Business adds B2B agents with commission and payouts."
         ],
         [
           "h2",
@@ -24945,7 +24940,7 @@
           ],
           [
             "How much does TravelSuite ERP cost for a tour operator?",
-            "TravelSuite ERP is sold as one-time lifetime licenses, not monthly subscriptions. Starter costs $599 and includes any two booking modules, Growth costs $799 and includes all booking modules with finance and accounting, and Business costs $1,499 and adds B2B agents with commission and payouts. Enterprise is on a custom contract. Book a free demo to see which plan fits your packages, team and agent network."
+            "TravelSuite ERP is sold as one-time lifetime licenses, not monthly subscriptions. Starter includes any two booking modules, Growth includes all booking modules with finance and accounting, Business adds B2B agents with commission and payouts, and Enterprise is on a custom contract. Every plan is quoted for your agency. Book a free demo to see which plan fits your packages, team and agent network."
           ]
         ]
       },
@@ -25439,7 +25434,7 @@
         ],
         [
           "p",
-          "TravelSuite ERP is sold as a one-time lifetime license with lifetime updates: Starter at $599, Growth at $799 and Business at $1,499, with Enterprise on a custom contract. Starter includes any two booking modules, Growth includes all of them, and Business adds B2B agents with commission and payouts. Every plan includes setup and training."
+          "TravelSuite ERP is sold as a one-time lifetime license with lifetime updates: four plans, Starter, Growth, Business and Enterprise, each quoted for your agency. Starter includes any two booking modules, Growth includes all of them, and Business adds B2B agents with commission and payouts. Every plan includes setup and training."
         ],
         [
           "read",
@@ -32857,7 +32852,7 @@
         ],
         [
           "p",
-          "TravelSuite ERP is sold as a one-time lifetime licence: at the time of writing, $599 for Starter, $799 for Growth and $1,499 for Business, with lifetime updates installed by our team; Enterprise is quoted individually. Every plan includes setup, data import from Excel and live staff training, and most agencies go live in 7 to 14 days. Prices can change, so check the pricing page for current figures."
+          "TravelSuite ERP is sold as a one-time lifetime licence: four plans, Starter, Growth, Business and Enterprise, each quoted for your agency, with lifetime updates installed by our team. Every plan includes setup, data import from Excel and live staff training, and most agencies go live in 7 to 14 days. Ask our team for a written quote."
         ],
         [
           "read",

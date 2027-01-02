@@ -1,4 +1,3 @@
-import AffiliateCalc from "@/components/AffiliateCalc";
 import AffiliateForm from "@/components/AffiliateForm";
 import { FaqSection, Icon, JsonLd } from "@/components/ui";
 import { AFFILIATE } from "@/lib/affiliate";
@@ -72,12 +71,11 @@ export default function AffiliatePage() {
             <p className="lead">Recommend TravelSuite ERP to travel agencies, tour operators and Hajj & Umrah operators, and earn commission on every plan they buy. Free to join, with marketing materials and a partner manager to help you sell.</p>
             <div className="hero-ctas">
               <a href="#apply" className="btn btn-lime btn-lg">Become an affiliate <Icon name="i-arrow" /></a>
-              <a href="#calculator" className="btn btn-ghost-light btn-lg">Estimate your earnings</a>
             </div>
           </div>
           <div className="about-stats">
             <div><strong>{commission}%</strong><span>commission</span></div>
-            <div><strong>${Math.round(1499 * commission / 100)}</strong><span>per Business license</span></div>
+            <div><strong>Free</strong><span>to join</span></div>
             <div><strong>{cookieDays}</strong><span>day referral cookie</span></div>
             <div><strong>${minPayout}</strong><span>minimum payout</span></div>
           </div>
@@ -110,17 +108,6 @@ export default function AffiliatePage() {
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section className="section" id="calculator">
-        <div className="container">
-          <div className="section-head">
-            <span className="eyebrow">Earnings calculator</span>
-            <h2>See how much you could earn</h2>
-            <p>Based on our list prices in USD. Your actual commission depends on the plan and billing each agency chooses.</p>
-          </div>
-          <AffiliateCalc />
         </div>
       </section>
 
